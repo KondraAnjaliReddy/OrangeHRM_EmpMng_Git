@@ -1,0 +1,61 @@
+{
+	"entries": [
+		{
+				"message": "Running MainWorkFlow.script",
+				"identifier": "START",
+				"timestamp": "2026-11-04 09:53:21.386 +0530"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-04 09:53:21.523 +0530",
+				"message": "[windowsAltKey][F4]",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 3,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-04 09:53:23.575 +0530",
+				"message": "[windowsKey]r",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 7,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-04 09:53:27.494 +0530",
+				"message": "chrome --incognito https://opensource-demo.orangehrmlive.com/",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 11,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-04 09:53:28.241 +0530",
+				"message": "[return]",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 12,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-04 09:54:39.422 +0530",
+				"scriptName": "LaunchApplication.script",
+				"message": "Unable To Find Any Image On Screen \"Username\" within 30.00 seconds",
+				"image": "Username",
+				"handlerLine": 15,
+				"identifier": "Exception"
+			},
+		{
+				"message": "(Duration:\"78.102\", Errors:\"1\", Exceptions:\"1\", StartTime:\"2026-11-04 09:53:21 +0530\", Successes:\"0\", TestCase:\"MainWorkFlow.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-04 09:54:39.492 +0530"
+			},
+		{
+				"message": "Execution Time 0:01:18 MainWorkFlow.script",
+				"identifier": "ABORTED",
+				"timestamp": "2026-11-04 09:54:39.500 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-04 09:53:21.388 +0530"
+}

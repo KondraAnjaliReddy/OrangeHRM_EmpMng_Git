@@ -1,0 +1,1549 @@
+{
+	"entries": [
+		{
+				"message": "Running MainScript.script",
+				"identifier": "START",
+				"timestamp": "2026-11-18 14:54:42.537 +0530"
+			},
+		{
+				"handlerName": "on_mainscript",
+				"timestamp": "2026-11-18 14:54:42.683 +0530",
+				"message": "Reading external JSON test data",
+				"scriptName": "MainScript.script",
+				"handlerLine": 9,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_mainscript",
+				"timestamp": "2026-11-18 14:54:42.716 +0530",
+				"message": "Test data loaded successfully",
+				"scriptName": "MainScript.script",
+				"handlerLine": 11,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_mainscript",
+				"timestamp": "2026-11-18 14:54:42.716 +0530",
+				"message": "Launching OrangeHRM",
+				"scriptName": "MainScript.script",
+				"handlerLine": 14,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-18 14:54:45.368 +0530",
+				"scriptName": "OrangeHRMAccess.script",
+				"message": "Unable to Find Image Postman",
+				"image": "Postman",
+				"handlerLine": 4,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-18 14:54:45.432 +0530",
+				"message": "[windowsAltKey][F4]",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 8,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-18 14:54:47.575 +0530",
+				"scriptName": "OrangeHRMAccess.script",
+				"message": "found at (270, 131)",
+				"image": "Postman",
+				"handlerLine": 4,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-18 14:54:47.703 +0530",
+				"scriptName": "OrangeHRMAccess.script",
+				"message": "found at (270, 131)",
+				"image": "Postman",
+				"handlerLine": 12,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-18 14:54:47.712 +0530",
+				"message": "Assertion Succeeded: Browser windows could not be closed(true: ImageFound(Image:\"Postman\"))",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 12,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-18 14:54:47.797 +0530",
+				"message": "[windowsKey]r",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 15,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_validatepage",
+				"timestamp": "2026-11-18 14:54:50.494 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "found at (54, 829)",
+				"image": "(TEXT:\"Run\")",
+				"handlerLine": 2,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_validatepage",
+				"timestamp": "2026-11-18 14:54:50.496 +0530",
+				"message": "Assertion Succeeded: Run not displayed(true: ImageFound(Text:pageElement))",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 2,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-18 14:54:52.582 +0530",
+				"message": "chrome --incognito  https://opensource-demo.orangehrmlive.com/[return]",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 19,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_validatepage",
+				"timestamp": "2026-11-18 14:55:07.020 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "found at (586, 472)",
+				"image": "(TEXT:\"Username\")",
+				"handlerLine": 2,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_validatepage",
+				"timestamp": "2026-11-18 14:55:07.023 +0530",
+				"message": "Assertion Succeeded: Username not displayed(true: ImageFound(Text:pageElement))",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 2,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_mainscript",
+				"timestamp": "2026-11-18 14:55:07.073 +0530",
+				"message": "Performing admin login",
+				"scriptName": "MainScript.script",
+				"handlerLine": 18,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-18 14:55:08.213 +0530",
+				"scriptName": "OrangeHRMAccess.script",
+				"message": "found at (586, 472)",
+				"image": "(TEXT:\"Username\")",
+				"handlerLine": 3,
+				"identifier": "waitfor"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-18 14:55:10.823 +0530",
+				"scriptName": "OrangeHRMAccess.script",
+				"message": "found 2 images",
+				"image": "(TEXT:\"Username\")",
+				"handlerLine": 8,
+				"identifier": "EveryImageLocation"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-18 14:55:15.174 +0530",
+				"scriptName": "OrangeHRMAccess.script",
+				"message": "found 3 images",
+				"image": "(TEXT:\"Username\")",
+				"handlerLine": 13,
+				"identifier": "EveryImageLocation"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-18 14:55:15.417 +0530",
+				"message": "at (561, 594)",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 21,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-18 14:55:16.276 +0530",
+				"message": "Admin",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 22,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-18 14:55:21.243 +0530",
+				"scriptName": "OrangeHRMAccess.script",
+				"message": "found 4 images",
+				"image": "(TEXT:\"Password\")",
+				"handlerLine": 26,
+				"identifier": "EveryImageLocation"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-18 14:55:21.402 +0530",
+				"message": "at (560, 680)",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 39,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-18 14:55:22.329 +0530",
+				"message": "admin123",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 40,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_commonclick",
+				"timestamp": "2026-11-18 14:55:22.706 +0530",
+				"message": "SEARCHRECTANGLE = [[0,540],[1920,1080]]",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 9,
+				"identifier": "set"
+			},
+		{
+				"handlerName": "on_commonclick",
+				"timestamp": "2026-11-18 14:55:24.075 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (750, 751)",
+				"image": "(TEXT:\"Login\")",
+				"handlerLine": 11,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_commonclick",
+				"timestamp": "2026-11-18 14:55:24.088 +0530",
+				"message": "SEARCHRECTANGLE = ",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 12,
+				"identifier": "set"
+			},
+		{
+				"handlerName": "on_validatepage",
+				"timestamp": "2026-11-18 14:55:32.113 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "found at (528, 62)",
+				"image": "(TEXT:\"Dashboard\")",
+				"handlerLine": 2,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_validatepage",
+				"timestamp": "2026-11-18 14:55:32.121 +0530",
+				"message": "Assertion Succeeded: Dashboard not displayed(true: ImageFound(Text:pageElement))",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 2,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-18 14:55:32.187 +0530",
+				"message": "Login successful",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 48,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_captureevidence",
+				"timestamp": "2026-11-18 14:55:32.576 +0530",
+				"scriptName": "CommonHandlers.script",
+				"image": "Dashboard.png",
+				"handlerLine": 2,
+				"identifier": "capturescreen"
+			},
+		{
+				"handlerName": "on_captureevidence",
+				"timestamp": "2026-11-18 14:55:32.596 +0530",
+				"message": "Screenshot saved: Dashboard",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 3,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_commonclick",
+				"timestamp": "2026-11-18 14:55:32.871 +0530",
+				"message": "SEARCHRECTANGLE = [[0,0],[1920,540]]",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 9,
+				"identifier": "set"
+			},
+		{
+				"handlerName": "on_commonclick",
+				"timestamp": "2026-11-18 14:55:34.958 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (61, 296)",
+				"image": "(TEXT:\"PIM\")",
+				"handlerLine": 11,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_commonclick",
+				"timestamp": "2026-11-18 14:55:34.970 +0530",
+				"message": "SEARCHRECTANGLE = ",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 12,
+				"identifier": "set"
+			},
+		{
+				"handlerName": "on_commonclick",
+				"timestamp": "2026-11-18 14:55:53.371 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (558, 174)",
+				"image": "(TEXT:\"Add Employee\")",
+				"handlerLine": 11,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_commonclick",
+				"timestamp": "2026-11-18 14:55:53.387 +0530",
+				"message": "SEARCHRECTANGLE = ",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 12,
+				"identifier": "set"
+			},
+		{
+				"handlerName": "on_validatepage",
+				"timestamp": "2026-11-18 14:56:00.969 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "found at (597, 179)",
+				"image": "(TEXT:\"Add Employee\")",
+				"handlerLine": 2,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_validatepage",
+				"timestamp": "2026-11-18 14:56:00.977 +0530",
+				"message": "Assertion Succeeded: Add Employee not displayed(true: ImageFound(Text:pageElement))",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 2,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_entertextinfield",
+				"timestamp": "2026-11-18 14:56:04.574 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (761, 358)",
+				"image": "(TEXT:\"First Name\")",
+				"handlerLine": 2,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_entertextinfield",
+				"timestamp": "2026-11-18 14:56:05.520 +0530",
+				"message": "Aaryahi",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 6,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_entertextinfield",
+				"timestamp": "2026-11-18 14:56:05.529 +0530",
+				"message": "Text entered successfully",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_entertextinfield",
+				"timestamp": "2026-11-18 14:56:09.996 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (1129, 358)",
+				"image": "(TEXT:\"Middle Name\")",
+				"handlerLine": 2,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_entertextinfield",
+				"timestamp": "2026-11-18 14:56:10.839 +0530",
+				"message": "Reddy",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 6,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_entertextinfield",
+				"timestamp": "2026-11-18 14:56:10.845 +0530",
+				"message": "Text entered successfully",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_entertextinfield",
+				"timestamp": "2026-11-18 14:56:15.356 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (1497, 358)",
+				"image": "(TEXT:\"Last Name\")",
+				"handlerLine": 2,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_entertextinfield",
+				"timestamp": "2026-11-18 14:56:16.246 +0530",
+				"message": "Kondra",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 6,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_entertextinfield",
+				"timestamp": "2026-11-18 14:56:16.253 +0530",
+				"message": "Text entered successfully",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "function_commonreadtext",
+				"timestamp": "2026-11-18 14:56:19.058 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (764, 405)",
+				"image": "(TEXT:\"Employee Id\")",
+				"handlerLine": 4,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "function_commonreadtext",
+				"timestamp": "2026-11-18 14:56:19.137 +0530",
+				"message": "(719,425,1084,485)",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 11,
+				"identifier": "readtext"
+			},
+		{
+				"handlerName": "function_commonreadtext",
+				"timestamp": "2026-11-18 14:56:19.137 +0530",
+				"message": "Text read: 0517",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 13,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "function_addemployee",
+				"timestamp": "2026-11-18 14:56:19.169 +0530",
+				"message": "Existing Employee ID: 0517",
+				"scriptName": "EmployeeManagement.script",
+				"handlerLine": 16,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "function_addemployee",
+				"timestamp": "2026-11-18 14:56:19.185 +0530",
+				"message": "New Employee ID: 617",
+				"scriptName": "EmployeeManagement.script",
+				"handlerLine": 20,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_entertextinfield",
+				"timestamp": "2026-11-18 14:56:21.418 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (752, 440)",
+				"image": "(TEXT:\"Employee ID\")",
+				"handlerLine": 2,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_entertextinfield",
+				"timestamp": "2026-11-18 14:56:22.183 +0530",
+				"message": "[controlKey]a[backspace]",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 4,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_entertextinfield",
+				"timestamp": "2026-11-18 14:56:22.963 +0530",
+				"message": "617",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 6,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_entertextinfield",
+				"timestamp": "2026-11-18 14:56:22.969 +0530",
+				"message": "Text entered successfully",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_commonclick",
+				"timestamp": "2026-11-18 14:56:26.306 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (875, 517)",
+				"image": "(TEXT:\"Create Login Details\")",
+				"handlerLine": 11,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_commonclick",
+				"timestamp": "2026-11-18 14:56:26.316 +0530",
+				"message": "SEARCHRECTANGLE = ",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 12,
+				"identifier": "set"
+			},
+		{
+				"handlerName": "on_validatepage",
+				"timestamp": "2026-11-18 14:56:29.743 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "found at (759, 554)",
+				"image": "(TEXT:\"Username\")",
+				"handlerLine": 2,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_validatepage",
+				"timestamp": "2026-11-18 14:56:29.749 +0530",
+				"message": "Assertion Succeeded: Username not displayed(true: ImageFound(Text:pageElement))",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 2,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_entertextinfield",
+				"timestamp": "2026-11-18 14:56:32.448 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (752, 590)",
+				"image": "(TEXT:\"Username\")",
+				"handlerLine": 2,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_entertextinfield",
+				"timestamp": "2026-11-18 14:56:33.495 +0530",
+				"message": "Aaryahi 617",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 6,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_entertextinfield",
+				"timestamp": "2026-11-18 14:56:33.501 +0530",
+				"message": "Text entered successfully",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_entertextinfield",
+				"timestamp": "2026-11-18 14:56:36.858 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (762, 684)",
+				"image": "(TEXT:\"Password\")",
+				"handlerLine": 2,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_entertextinfield",
+				"timestamp": "2026-11-18 14:56:37.806 +0530",
+				"message": "Test@123",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 6,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_entertextinfield",
+				"timestamp": "2026-11-18 14:56:37.808 +0530",
+				"message": "Text entered successfully",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_entertextinfield",
+				"timestamp": "2026-11-18 14:56:40.948 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (1315, 684)",
+				"image": "(TEXT:\"Confirm Password\")",
+				"handlerLine": 2,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_entertextinfield",
+				"timestamp": "2026-11-18 14:56:41.875 +0530",
+				"message": "Test@123",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 6,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_entertextinfield",
+				"timestamp": "2026-11-18 14:56:41.891 +0530",
+				"message": "Text entered successfully",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_commonclick",
+				"timestamp": "2026-11-18 14:56:44.962 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (1771, 792)",
+				"image": "(TEXT:\"Save\")",
+				"handlerLine": 11,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_commonclick",
+				"timestamp": "2026-11-18 14:56:44.970 +0530",
+				"message": "SEARCHRECTANGLE = ",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 12,
+				"identifier": "set"
+			},
+		{
+				"handlerName": "on_validatepage",
+				"timestamp": "2026-11-18 14:56:54.252 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "found at (387, 459)",
+				"image": "(TEXT:\"Personal Details\")",
+				"handlerLine": 2,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_validatepage",
+				"timestamp": "2026-11-18 14:56:54.260 +0530",
+				"message": "Assertion Succeeded: Personal Details not displayed(true: ImageFound(Text:pageElement))",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 2,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "function_addemployee",
+				"timestamp": "2026-11-18 14:56:54.292 +0530",
+				"message": "Employee created successfully",
+				"scriptName": "EmployeeManagement.script",
+				"handlerLine": 48,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_mainscript",
+				"timestamp": "2026-11-18 14:56:54.324 +0530",
+				"message": "Searching for created employee",
+				"scriptName": "MainScript.script",
+				"handlerLine": 26,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_commonclick",
+				"timestamp": "2026-11-18 14:56:54.403 +0530",
+				"message": "SEARCHRECTANGLE = [[0,194.4],[192,810]]",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 9,
+				"identifier": "set"
+			},
+		{
+				"handlerName": "on_commonclick",
+				"timestamp": "2026-11-18 14:56:55.180 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (61, 296)",
+				"image": "(TEXT:\"PIM\")",
+				"handlerLine": 11,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_commonclick",
+				"timestamp": "2026-11-18 14:56:55.189 +0530",
+				"message": "SEARCHRECTANGLE = ",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 12,
+				"identifier": "set"
+			},
+		{
+				"handlerName": "on_validatepage",
+				"timestamp": "2026-11-18 14:57:03.512 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "found at (400, 280)",
+				"image": "(TEXT:\"Employee Information\")",
+				"handlerLine": 2,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_validatepage",
+				"timestamp": "2026-11-18 14:57:03.523 +0530",
+				"message": "Assertion Succeeded: Employee Information not displayed(true: ImageFound(Text:pageElement))",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 2,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_employeesearch",
+				"timestamp": "2026-11-18 14:57:03.544 +0530",
+				"message": "617",
+				"scriptName": "EmployeeManagement.script",
+				"handlerLine": 10,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_entertextinfield",
+				"timestamp": "2026-11-18 14:57:06.800 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (733, 352)",
+				"image": "(TEXT:\"Employee ID\")",
+				"handlerLine": 2,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_entertextinfield",
+				"timestamp": "2026-11-18 14:57:07.580 +0530",
+				"message": "[controlKey]a[backspace]",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 4,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_entertextinfield",
+				"timestamp": "2026-11-18 14:57:08.370 +0530",
+				"message": "617",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 6,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_entertextinfield",
+				"timestamp": "2026-11-18 14:57:08.376 +0530",
+				"message": "Text entered successfully",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_commonclick",
+				"timestamp": "2026-11-18 14:57:08.478 +0530",
+				"message": "SEARCHRECTANGLE = [[960,0],[1920,540]]",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 9,
+				"identifier": "set"
+			},
+		{
+				"handlerName": "on_commonclick",
+				"timestamp": "2026-11-18 14:57:09.729 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (1761, 502)",
+				"image": "(TEXT:\"Search\")",
+				"handlerLine": 11,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_commonclick",
+				"timestamp": "2026-11-18 14:57:09.729 +0530",
+				"message": "SEARCHRECTANGLE = ",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 12,
+				"identifier": "set"
+			},
+		{
+				"handlerName": "on_validatepage",
+				"timestamp": "2026-11-18 14:57:13.399 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "found at (573, 781)",
+				"image": "(TEXT:\"Aaryahi\")",
+				"handlerLine": 2,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_validatepage",
+				"timestamp": "2026-11-18 14:57:13.399 +0530",
+				"message": "Assertion Succeeded: Aaryahi not displayed(true: ImageFound(Text:pageElement))",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 2,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_employeesearch",
+				"timestamp": "2026-11-18 14:57:13.448 +0530",
+				"message": "Employee search successful",
+				"scriptName": "EmployeeManagement.script",
+				"handlerLine": 19,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_mainscript",
+				"timestamp": "2026-11-18 14:57:13.467 +0530",
+				"message": "Updating employee details",
+				"scriptName": "MainScript.script",
+				"handlerLine": 30,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_commonclick",
+				"timestamp": "2026-11-18 14:57:16.416 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (553, 776)",
+				"image": "(TEXT:\"Aaryahi\")",
+				"handlerLine": 11,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_commonclick",
+				"timestamp": "2026-11-18 14:57:16.433 +0530",
+				"message": "SEARCHRECTANGLE = ",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 12,
+				"identifier": "set"
+			},
+		{
+				"handlerName": "on_validatepage",
+				"timestamp": "2026-11-18 14:57:21.194 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "found at (387, 459)",
+				"image": "(TEXT:\"Personal Details\")",
+				"handlerLine": 2,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_validatepage",
+				"timestamp": "2026-11-18 14:57:21.207 +0530",
+				"message": "Assertion Succeeded: Personal Details not displayed(true: ImageFound(Text:pageElement))",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 2,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_entertextinfield",
+				"timestamp": "2026-11-18 14:57:23.323 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (1008, 457)",
+				"image": "(TEXT:\"Other Id\")",
+				"handlerLine": 2,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_entertextinfield",
+				"timestamp": "2026-11-18 14:57:24.094 +0530",
+				"message": "[controlKey]a[backspace]",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 4,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_entertextinfield",
+				"timestamp": "2026-11-18 14:57:25.401 +0530",
+				"message": "ORH-UPDATED-001",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 6,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_entertextinfield",
+				"timestamp": "2026-11-18 14:57:25.407 +0530",
+				"message": "Text entered successfully",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_commonclick",
+				"timestamp": "2026-11-18 14:57:29.014 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (1009, 641)",
+				"image": "(TEXT:\"Marital Status\")",
+				"handlerLine": 11,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_commonclick",
+				"timestamp": "2026-11-18 14:57:29.014 +0530",
+				"message": "SEARCHRECTANGLE = ",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 12,
+				"identifier": "set"
+			},
+		{
+				"handlerName": "on_validatepage",
+				"timestamp": "2026-11-18 14:57:31.951 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "found at (1012, 728)",
+				"image": "(TEXT:\"Single\")",
+				"handlerLine": 2,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_validatepage",
+				"timestamp": "2026-11-18 14:57:31.969 +0530",
+				"message": "Assertion Succeeded: Single not displayed(true: ImageFound(Text:pageElement))",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 2,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_entertextinfield",
+				"timestamp": "2026-11-18 14:57:34.229 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (572, 724)",
+				"image": "(TEXT:\"Date of Birth\")",
+				"handlerLine": 2,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_entertextinfield",
+				"timestamp": "2026-11-18 14:57:35.003 +0530",
+				"message": "[controlKey]a[backspace]",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 4,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_entertextinfield",
+				"timestamp": "2026-11-18 14:57:35.996 +0530",
+				"message": "2024-12-20",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 6,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_entertextinfield",
+				"timestamp": "2026-11-18 14:57:35.996 +0530",
+				"message": "Text entered successfully",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_commonclick",
+				"timestamp": "2026-11-18 14:57:40.307 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (572, 641)",
+				"image": "(TEXT:\"Nationality\")",
+				"handlerLine": 11,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_commonclick",
+				"timestamp": "2026-11-18 14:57:40.308 +0530",
+				"message": "SEARCHRECTANGLE = ",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 12,
+				"identifier": "set"
+			},
+		{
+				"handlerName": "on_commonmoveto",
+				"timestamp": "2026-11-18 14:57:43.368 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (561, 723)",
+				"image": "(TEXT:\"Afghan\")",
+				"handlerLine": 5,
+				"identifier": "moveto"
+			},
+		{
+				"handlerName": "on_commonmoveto",
+				"timestamp": "2026-11-18 14:57:43.385 +0530",
+				"message": "SEARCHRECTANGLE = ",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 6,
+				"identifier": "set"
+			},
+		{
+				"handlerName": "on_updateemployee",
+				"timestamp": "2026-11-18 14:57:51.886 +0530",
+				"scriptName": "EmployeeManagement.script",
+				"message": "Unable to Find Image (TEXT:\"Indian\"). Text not found.",
+				"image": "(TEXT:\"Indian\")",
+				"handlerLine": 26,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_commonscroll",
+				"timestamp": "2026-11-18 14:57:51.934 +0530",
+				"message": "moved 1",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "scrollwheeldown"
+			},
+		{
+				"handlerName": "on_commonscroll",
+				"timestamp": "2026-11-18 14:57:52.635 +0530",
+				"message": "moved 1",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "scrollwheeldown"
+			},
+		{
+				"handlerName": "on_updateemployee",
+				"timestamp": "2026-11-18 14:58:02.363 +0530",
+				"scriptName": "EmployeeManagement.script",
+				"message": "Unable to Find Image (TEXT:\"Indian\"). Text not found.",
+				"image": "(TEXT:\"Indian\")",
+				"handlerLine": 26,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_commonscroll",
+				"timestamp": "2026-11-18 14:58:02.411 +0530",
+				"message": "moved 1",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "scrollwheeldown"
+			},
+		{
+				"handlerName": "on_commonscroll",
+				"timestamp": "2026-11-18 14:58:03.124 +0530",
+				"message": "moved 1",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "scrollwheeldown"
+			},
+		{
+				"handlerName": "on_updateemployee",
+				"timestamp": "2026-11-18 14:58:12.138 +0530",
+				"scriptName": "EmployeeManagement.script",
+				"message": "Unable to Find Image (TEXT:\"Indian\"). Text not found.",
+				"image": "(TEXT:\"Indian\")",
+				"handlerLine": 26,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_commonscroll",
+				"timestamp": "2026-11-18 14:58:12.185 +0530",
+				"message": "moved 1",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "scrollwheeldown"
+			},
+		{
+				"handlerName": "on_commonscroll",
+				"timestamp": "2026-11-18 14:58:12.890 +0530",
+				"message": "moved 1",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "scrollwheeldown"
+			},
+		{
+				"handlerName": "on_updateemployee",
+				"timestamp": "2026-11-18 14:58:22.040 +0530",
+				"scriptName": "EmployeeManagement.script",
+				"message": "Unable to Find Image (TEXT:\"Indian\"). Text not found.",
+				"image": "(TEXT:\"Indian\")",
+				"handlerLine": 26,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_commonscroll",
+				"timestamp": "2026-11-18 14:58:22.088 +0530",
+				"message": "moved 1",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "scrollwheeldown"
+			},
+		{
+				"handlerName": "on_commonscroll",
+				"timestamp": "2026-11-18 14:58:22.794 +0530",
+				"message": "moved 1",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "scrollwheeldown"
+			},
+		{
+				"handlerName": "on_updateemployee",
+				"timestamp": "2026-11-18 14:58:31.759 +0530",
+				"scriptName": "EmployeeManagement.script",
+				"message": "Unable to Find Image (TEXT:\"Indian\"). Text not found.",
+				"image": "(TEXT:\"Indian\")",
+				"handlerLine": 26,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_commonscroll",
+				"timestamp": "2026-11-18 14:58:31.799 +0530",
+				"message": "moved 1",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "scrollwheeldown"
+			},
+		{
+				"handlerName": "on_commonscroll",
+				"timestamp": "2026-11-18 14:58:32.500 +0530",
+				"message": "moved 1",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "scrollwheeldown"
+			},
+		{
+				"handlerName": "on_updateemployee",
+				"timestamp": "2026-11-18 14:58:41.638 +0530",
+				"scriptName": "EmployeeManagement.script",
+				"message": "Unable to Find Image (TEXT:\"Indian\"). Text not found.",
+				"image": "(TEXT:\"Indian\")",
+				"handlerLine": 26,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_commonscroll",
+				"timestamp": "2026-11-18 14:58:41.685 +0530",
+				"message": "moved 1",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "scrollwheeldown"
+			},
+		{
+				"handlerName": "on_commonscroll",
+				"timestamp": "2026-11-18 14:58:42.391 +0530",
+				"message": "moved 1",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "scrollwheeldown"
+			},
+		{
+				"handlerName": "on_updateemployee",
+				"timestamp": "2026-11-18 14:58:52.576 +0530",
+				"scriptName": "EmployeeManagement.script",
+				"message": "Unable to Find Image (TEXT:\"Indian\"). Text not found.",
+				"image": "(TEXT:\"Indian\")",
+				"handlerLine": 26,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_commonscroll",
+				"timestamp": "2026-11-18 14:58:52.618 +0530",
+				"message": "moved 1",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "scrollwheeldown"
+			},
+		{
+				"handlerName": "on_commonscroll",
+				"timestamp": "2026-11-18 14:58:53.328 +0530",
+				"message": "moved 1",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "scrollwheeldown"
+			},
+		{
+				"handlerName": "on_updateemployee",
+				"timestamp": "2026-11-18 14:59:02.690 +0530",
+				"scriptName": "EmployeeManagement.script",
+				"message": "Unable to Find Image (TEXT:\"Indian\"). Text not found.",
+				"image": "(TEXT:\"Indian\")",
+				"handlerLine": 26,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_commonscroll",
+				"timestamp": "2026-11-18 14:59:02.720 +0530",
+				"message": "moved 1",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "scrollwheeldown"
+			},
+		{
+				"handlerName": "on_commonscroll",
+				"timestamp": "2026-11-18 14:59:03.421 +0530",
+				"message": "moved 1",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "scrollwheeldown"
+			},
+		{
+				"handlerName": "on_updateemployee",
+				"timestamp": "2026-11-18 14:59:13.027 +0530",
+				"scriptName": "EmployeeManagement.script",
+				"message": "Unable to Find Image (TEXT:\"Indian\"). Text not found.",
+				"image": "(TEXT:\"Indian\")",
+				"handlerLine": 26,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_commonscroll",
+				"timestamp": "2026-11-18 14:59:13.049 +0530",
+				"message": "moved 1",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "scrollwheeldown"
+			},
+		{
+				"handlerName": "on_commonscroll",
+				"timestamp": "2026-11-18 14:59:13.764 +0530",
+				"message": "moved 1",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "scrollwheeldown"
+			},
+		{
+				"handlerName": "on_updateemployee",
+				"timestamp": "2026-11-18 14:59:23.000 +0530",
+				"scriptName": "EmployeeManagement.script",
+				"message": "Unable to Find Image (TEXT:\"Indian\"). Text not found.",
+				"image": "(TEXT:\"Indian\")",
+				"handlerLine": 26,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_commonscroll",
+				"timestamp": "2026-11-18 14:59:23.048 +0530",
+				"message": "moved 1",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "scrollwheeldown"
+			},
+		{
+				"handlerName": "on_commonscroll",
+				"timestamp": "2026-11-18 14:59:23.755 +0530",
+				"message": "moved 1",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "scrollwheeldown"
+			},
+		{
+				"handlerName": "on_updateemployee",
+				"timestamp": "2026-11-18 14:59:33.175 +0530",
+				"scriptName": "EmployeeManagement.script",
+				"message": "Unable to Find Image (TEXT:\"Indian\"). Text not found.",
+				"image": "(TEXT:\"Indian\")",
+				"handlerLine": 26,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_commonscroll",
+				"timestamp": "2026-11-18 14:59:33.222 +0530",
+				"message": "moved 1",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "scrollwheeldown"
+			},
+		{
+				"handlerName": "on_commonscroll",
+				"timestamp": "2026-11-18 14:59:33.934 +0530",
+				"message": "moved 1",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "scrollwheeldown"
+			},
+		{
+				"handlerName": "on_updateemployee",
+				"timestamp": "2026-11-18 14:59:42.980 +0530",
+				"scriptName": "EmployeeManagement.script",
+				"message": "Unable to Find Image (TEXT:\"Indian\"). Text not found.",
+				"image": "(TEXT:\"Indian\")",
+				"handlerLine": 26,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_commonscroll",
+				"timestamp": "2026-11-18 14:59:43.011 +0530",
+				"message": "moved 1",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "scrollwheeldown"
+			},
+		{
+				"handlerName": "on_commonscroll",
+				"timestamp": "2026-11-18 14:59:43.712 +0530",
+				"message": "moved 1",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "scrollwheeldown"
+			},
+		{
+				"handlerName": "on_updateemployee",
+				"timestamp": "2026-11-18 14:59:53.026 +0530",
+				"scriptName": "EmployeeManagement.script",
+				"message": "Unable to Find Image (TEXT:\"Indian\"). Text not found.",
+				"image": "(TEXT:\"Indian\")",
+				"handlerLine": 26,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_commonscroll",
+				"timestamp": "2026-11-18 14:59:53.058 +0530",
+				"message": "moved 1",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "scrollwheeldown"
+			},
+		{
+				"handlerName": "on_commonscroll",
+				"timestamp": "2026-11-18 14:59:53.761 +0530",
+				"message": "moved 1",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "scrollwheeldown"
+			},
+		{
+				"handlerName": "on_updateemployee",
+				"timestamp": "2026-11-18 15:00:02.751 +0530",
+				"scriptName": "EmployeeManagement.script",
+				"message": "Unable to Find Image (TEXT:\"Indian\"). Text not found.",
+				"image": "(TEXT:\"Indian\")",
+				"handlerLine": 26,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_commonscroll",
+				"timestamp": "2026-11-18 15:00:02.793 +0530",
+				"message": "moved 1",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "scrollwheeldown"
+			},
+		{
+				"handlerName": "on_commonscroll",
+				"timestamp": "2026-11-18 15:00:03.500 +0530",
+				"message": "moved 1",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "scrollwheeldown"
+			},
+		{
+				"handlerName": "on_updateemployee",
+				"timestamp": "2026-11-18 15:00:06.244 +0530",
+				"scriptName": "EmployeeManagement.script",
+				"message": "found at (576, 843)",
+				"image": "(TEXT:\"Indian\")",
+				"handlerLine": 26,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_validatepage",
+				"timestamp": "2026-11-18 15:00:08.572 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "found at (576, 843)",
+				"image": "(TEXT:\"Indian\")",
+				"handlerLine": 2,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_validatepage",
+				"timestamp": "2026-11-18 15:00:08.576 +0530",
+				"message": "Assertion Succeeded: Indian not displayed(true: ImageFound(Text:pageElement))",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 2,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_commonclick",
+				"timestamp": "2026-11-18 15:00:10.891 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (561, 839)",
+				"image": "(TEXT:\"Indian\")",
+				"handlerLine": 11,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_commonclick",
+				"timestamp": "2026-11-18 15:00:10.900 +0530",
+				"message": "SEARCHRECTANGLE = ",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 12,
+				"identifier": "set"
+			},
+		{
+				"handlerName": "on_commonclick",
+				"timestamp": "2026-11-18 15:00:14.062 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (1226, 717)",
+				"image": "(TEXT:\"Female\")",
+				"handlerLine": 11,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_commonclick",
+				"timestamp": "2026-11-18 15:00:14.071 +0530",
+				"message": "SEARCHRECTANGLE = ",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 12,
+				"identifier": "set"
+			},
+		{
+				"handlerName": "on_updateemployee",
+				"timestamp": "2026-11-18 15:00:16.169 +0530",
+				"scriptName": "EmployeeManagement.script",
+				"message": "found at (1786, 794)",
+				"image": "(TEXT:\"Save\")",
+				"handlerLine": 44,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_commonclick",
+				"timestamp": "2026-11-18 15:00:18.604 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (1771, 789)",
+				"image": "(TEXT:\"Save\")",
+				"handlerLine": 11,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_commonclick",
+				"timestamp": "2026-11-18 15:00:18.610 +0530",
+				"message": "SEARCHRECTANGLE = ",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 12,
+				"identifier": "set"
+			},
+		{
+				"handlerName": "on_updateemployee",
+				"timestamp": "2026-11-18 15:00:18.658 +0530",
+				"message": "Employee details updated successfully",
+				"scriptName": "EmployeeManagement.script",
+				"handlerLine": 55,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_captureevidence",
+				"timestamp": "2026-11-18 15:00:18.916 +0530",
+				"scriptName": "CommonHandlers.script",
+				"image": "EmployeeUpdated.png",
+				"handlerLine": 2,
+				"identifier": "capturescreen"
+			},
+		{
+				"handlerName": "on_captureevidence",
+				"timestamp": "2026-11-18 15:00:18.924 +0530",
+				"message": "Screenshot saved: EmployeeUpdated",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 3,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_mainscript",
+				"timestamp": "2026-11-18 15:00:18.947 +0530",
+				"message": "Deleting employee",
+				"scriptName": "MainScript.script",
+				"handlerLine": 41,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_commonclick",
+				"timestamp": "2026-11-18 15:00:19.040 +0530",
+				"message": "SEARCHRECTANGLE = [[0,194.4],[192,810]]",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 9,
+				"identifier": "set"
+			},
+		{
+				"handlerName": "on_commonclick",
+				"timestamp": "2026-11-18 15:00:20.029 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (61, 296)",
+				"image": "(TEXT:\"PIM\")",
+				"handlerLine": 11,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_commonclick",
+				"timestamp": "2026-11-18 15:00:20.038 +0530",
+				"message": "SEARCHRECTANGLE = ",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 12,
+				"identifier": "set"
+			},
+		{
+				"handlerName": "on_validatepage",
+				"timestamp": "2026-11-18 15:00:27.800 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "found at (400, 280)",
+				"image": "(TEXT:\"Employee Information\")",
+				"handlerLine": 2,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_validatepage",
+				"timestamp": "2026-11-18 15:00:27.803 +0530",
+				"message": "Assertion Succeeded: Employee Information not displayed(true: ImageFound(Text:pageElement))",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 2,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_entertextinfield",
+				"timestamp": "2026-11-18 15:00:30.984 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (733, 352)",
+				"image": "(TEXT:\"Employee ID\")",
+				"handlerLine": 2,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_entertextinfield",
+				"timestamp": "2026-11-18 15:00:31.767 +0530",
+				"message": "[controlKey]a[backspace]",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 4,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_entertextinfield",
+				"timestamp": "2026-11-18 15:00:32.558 +0530",
+				"message": "617",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 6,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_entertextinfield",
+				"timestamp": "2026-11-18 15:00:32.563 +0530",
+				"message": "Text entered successfully",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 7,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_commonclick",
+				"timestamp": "2026-11-18 15:00:36.313 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (61, 209)",
+				"image": "(TEXT:\"Search\")",
+				"handlerLine": 11,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_commonclick",
+				"timestamp": "2026-11-18 15:00:36.322 +0530",
+				"message": "SEARCHRECTANGLE = ",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 12,
+				"identifier": "set"
+			},
+		{
+				"handlerName": "on_validatepage",
+				"timestamp": "2026-11-18 15:00:40.405 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "found at (573, 832)",
+				"image": "(TEXT:\"Aaryahi\")",
+				"handlerLine": 2,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_validatepage",
+				"timestamp": "2026-11-18 15:00:40.412 +0530",
+				"message": "Assertion Succeeded: Aaryahi not displayed(true: ImageFound(Text:pageElement))",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 2,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_employeedeletion",
+				"timestamp": "2026-11-18 15:00:43.594 +0530",
+				"scriptName": "EmployeeManagement.script",
+				"message": "at (573, 832)",
+				"image": "(TEXT:\"Aaryahi\")",
+				"handlerLine": 15,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_employeedeletion",
+				"timestamp": "2026-11-18 15:00:43.759 +0530",
+				"message": "at (308, 832)",
+				"scriptName": "EmployeeManagement.script",
+				"handlerLine": 16,
+				"identifier": "click"
+			},
+		{
+				"message": "(Duration:\"639.419\", Errors:\"1\", Exceptions:\"0\", StartTime:\"2026-11-18 14:54:42 +0530\", Successes:\"14\", TestCase:\"MainScript.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-18 15:05:21.961 +0530"
+			},
+		{
+				"message": "Execution Time 0:10:39 MainScript.script",
+				"identifier": "ABORTED",
+				"timestamp": "2026-11-18 15:05:21.976 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-18 14:54:42.538 +0530"
+}

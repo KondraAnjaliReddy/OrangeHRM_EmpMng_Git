@@ -1,0 +1,9 @@
+﻿2026-11-18 15:05:25.954 +0530	START		Running MainScript.script
+2026-11-18 15:05:26.438 +0530	Log		Reading external JSON test data	9	on_mainscript	MainScript.script
+2026-11-18 15:05:27.103 +0530	Log		Test data loaded successfully	11	on_mainscript	MainScript.script
+2026-11-18 15:05:27.158 +0530	Log		Launching OrangeHRM	14	on_mainscript	MainScript.script
+2026-11-18 15:05:27.453 +0530	Exception		Remote Connection Unavailable	4	on_launchapplication	OrangeHRMAccess.script
+2026-11-18 15:05:27.536 +0530	LogError		E2E workflow failed	52	on_mainscript	MainScript.script
+2026-11-18 15:05:27.558 +0530	LogError		Runtime Error at line 4: No Remote Connection - ImageFound Error - Remote Connection Unavailable	53	on_mainscript	MainScript.script
+2026-11-18 15:05:27.649 +0530	EndTestCase		(Duration:"1.685", Errors:"2", Exceptions:"1", StartTime:"2026-11-18 15:05:25 +0530", Successes:"0", TestCase:"MainScript.script", Warnings:"0")
+2026-11-18 15:05:27.885 +0530	FAILURE		Script Error: Number of Errors logged: 2 -- Execution Time 0:00:01 MainScript.script

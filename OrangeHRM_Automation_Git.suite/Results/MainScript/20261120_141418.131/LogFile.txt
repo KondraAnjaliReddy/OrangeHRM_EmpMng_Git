@@ -1,0 +1,20 @@
+﻿2026-11-20 14:14:18.137 +0530	START		Running MainScript.script
+2026-11-20 14:14:18.301 +0530	Log		Reading external JSON test data	8	on_mainscript	MainScript.script
+2026-11-20 14:14:18.327 +0530	Log		Loaded username: Admin	5	on_readtestdata	CommonHandlers.script
+2026-11-20 14:14:18.358 +0530	Log		Test data loaded successfully	10	on_mainscript	MainScript.script
+2026-11-20 14:14:18.358 +0530	Log		Launching OrangeHRM	13	on_mainscript	MainScript.script
+2026-11-20 14:14:19.571 +0530	ImageFound	Recycle Bin	Unable to Find Image Recycle Bin	4	on_launchapplication	OrangeHRMAccess.script
+2026-11-20 14:14:19.624 +0530	typetext		[windowsAltKey][F4]	5	on_launchapplication	OrangeHRMAccess.script
+2026-11-20 14:14:21.732 +0530	ImageFound	Recycle Bin	found at (37, 32)	8	on_launchapplication	OrangeHRMAccess.script
+2026-11-20 14:14:21.856 +0530	ImageFound	Recycle Bin	found at (37, 32)	9	on_launchapplication	OrangeHRMAccess.script
+2026-11-20 14:14:21.856 +0530	LogSuccess		Assertion Succeeded: Browser windows could not be closed(true: ImageFound(Image:"Recycle Bin"))	9	on_launchapplication	OrangeHRMAccess.script
+2026-11-20 14:14:21.951 +0530	typetext		[windowsKey]r	10	on_launchapplication	OrangeHRMAccess.script
+2026-11-20 14:14:24.108 +0530	waitfor	(TEXT:"Run")	found at (54, 829)	2	on_validatepage	CommonHandlers.script
+2026-11-20 14:14:25.951 +0530	ImageFound	(TEXT:"Run")	found at (54, 829)	3	on_validatepage	CommonHandlers.script
+2026-11-20 14:14:25.951 +0530	LogSuccess		Assertion Succeeded: Run not displayed(true: ImageFound(Text:pageElement))	3	on_validatepage	CommonHandlers.script
+2026-11-20 14:14:28.055 +0530	typetext		chrome --incognito  https://opensource-demo.orangehrmlive.com/[return]	12	on_launchapplication	OrangeHRMAccess.script
+2026-11-20 14:14:40.255 +0530	Exception		Searching For Image: [TSCasePreservingDictionary-countByEnumeratingWithState:objects:count:] should be overridden by subclass	2	on_validatepage	CommonHandlers.script
+2026-11-20 14:14:40.770 +0530	LogError		LaunchApplication failed: WaitFor Error - Searching For Image: [TSCasePreservingDictionary-countByEnumeratingWithState:objects:count:] should be overridden by subclass	16	on_launchapplication	OrangeHRMAccess.script
+2026-11-20 14:14:40.784 +0530	Throw		Image Search Error - WaitFor Error - Searching For Image: [TSCasePreservingDictionary-countByEnumeratingWithState:objects:count:] should be overridden by subclass	17	on_launchapplication	OrangeHRMAccess.script
+2026-11-20 14:14:40.818 +0530	EndTestCase		(Duration:"22.678", Errors:"2", Exceptions:"2", StartTime:"2026-11-20 14:14:18 +0530", Successes:"2", TestCase:"MainScript.script", Warnings:"0")
+2026-11-20 14:14:41.078 +0530	FAILURE	Screen_Error.png	Image Search Error: WaitFor Error - Searching For Image: [TSCasePreservingDictionary-countByEnumeratingWithState:objects:count:] should be overridden by subclass -- Execution Time 0:00:22 MainScript.script

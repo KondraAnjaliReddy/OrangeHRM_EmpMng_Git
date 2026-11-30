@@ -1,0 +1,87 @@
+{
+	"entries": [
+		{
+				"message": "Running MainWorkFlow.script",
+				"identifier": "START",
+				"timestamp": "2026-11-09 14:54:45.032 +0530"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-09 14:54:45.143 +0530",
+				"message": "[windowsAltKey][F4]",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 3,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-09 14:54:47.200 +0530",
+				"message": "[windowsKey]r",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 7,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-09 14:54:51.126 +0530",
+				"message": "chrome --incognito https://opensource-demo.orangehrmlive.com/",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 11,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-09 14:54:51.869 +0530",
+				"message": "[return]",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 12,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-09 14:54:56.929 +0530",
+				"message": "[windowsKey][upArrow]",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 15,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-09 14:55:04.949 +0530",
+				"scriptName": "LaunchApplication.script",
+				"message": "found at (582, 325)",
+				"image": "(TEXT:\"Username\")",
+				"handlerLine": 19,
+				"identifier": "waitfor"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-09 14:55:07.044 +0530",
+				"scriptName": "LaunchApplication.script",
+				"message": "found at (582, 325)",
+				"image": "(TEXT:\"Username\")",
+				"handlerLine": 22,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-09 14:55:07.053 +0530",
+				"message": "Assertion Succeeded: OrangeHRM login page not loaded(true: ImageFound(Text:\"Username\"))",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 22,
+				"identifier": "LogSuccess"
+			},
+		{
+				"message": "(Duration:\"22.118\", Errors:\"1\", Exceptions:\"0\", StartTime:\"2026-11-09 14:54:45 +0530\", Successes:\"1\", TestCase:\"MainWorkFlow.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-09 14:55:07.156 +0530"
+			},
+		{
+				"image": "Screen_Error.png",
+				"message": "STUnknownMessage: ERROR: 'searchrectangle' was called as a Command, but is only available as a Function -- Execution Time 0:00:22 MainWorkFlow.script",
+				"identifier": "FAILURE",
+				"timestamp": "2026-11-09 14:55:07.872 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-09 14:54:45.036 +0530"
+}

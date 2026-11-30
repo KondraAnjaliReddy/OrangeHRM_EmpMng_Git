@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="MainWorkFlow_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-04 14:27:30.261 +0530"
+ tests="1"  failures="1" errors="0" time="25.610000">
+  <properties>
+   <property name="RunDate" value="2026-11-04 14:27:30.261 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="MainWorkFlow.script" assertions="2" status="failure"  time="25.592">
+    <failure type="FAILURE" message="STUnknownMessage: ERROR: No Such Function: &apos;imagelocations&apos; -- Execution Time 0:00:25 MainWorkFlow.script" />
+  </testcase>
+ </testsuite>
+</testsuites>

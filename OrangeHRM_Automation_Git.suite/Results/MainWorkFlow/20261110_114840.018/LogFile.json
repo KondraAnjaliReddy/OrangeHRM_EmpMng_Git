@@ -1,0 +1,573 @@
+{
+	"entries": [
+		{
+				"message": "Running MainWorkFlow.script",
+				"identifier": "START",
+				"timestamp": "2026-11-10 11:48:40.036 +0530"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-10 11:48:40.227 +0530",
+				"message": "[windowsAltKey][F4]",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 4,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-10 11:48:42.296 +0530",
+				"message": "[windowsKey]r",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 8,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-10 11:48:46.387 +0530",
+				"message": "chrome --incognito  https://opensource-demo.orangehrmlive.com/",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 12,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-10 11:48:47.130 +0530",
+				"message": "[return]",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 13,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-10 11:48:47.887 +0530",
+				"message": "[windowsKey][upArrow]",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 15,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-10 11:48:48.642 +0530",
+				"message": "[windowsKey][upArrow]",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 16,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-10 11:48:49.387 +0530",
+				"message": "[windowsKey][upArrow]",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 17,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-10 11:48:50.154 +0530",
+				"message": "[windowsKey][downArrow]",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 18,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-10 11:48:50.908 +0530",
+				"message": "[windowsKey][upArrow]",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 19,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-10 11:48:55.545 +0530",
+				"scriptName": "LaunchApplication.script",
+				"message": "found at (587, 502)",
+				"image": "(TEXT:\"Username\")",
+				"handlerLine": 23,
+				"identifier": "waitfor"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-10 11:48:57.029 +0530",
+				"scriptName": "LaunchApplication.script",
+				"message": "found at (103, 21)",
+				"image": "(TEXT:\"OrangeHRM\")",
+				"handlerLine": 26,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-10 11:48:57.033 +0530",
+				"message": "Assertion Succeeded: OrangeHRM login page not loaded(true: ImageFound(Text:\"OrangeHRM\"))",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 26,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-10 11:48:58.555 +0530",
+				"scriptName": "Login.script",
+				"message": "found at (586, 495)",
+				"image": "(TEXT:\"Username\")",
+				"handlerLine": 3,
+				"identifier": "waitfor"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-10 11:49:01.862 +0530",
+				"scriptName": "Login.script",
+				"message": "found 3 images",
+				"image": "(TEXT:\"Username\")",
+				"handlerLine": 4,
+				"identifier": "EveryImageLocation"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-10 11:49:04.988 +0530",
+				"scriptName": "Login.script",
+				"message": "found 3 images",
+				"image": "(TEXT:\"Username\")",
+				"handlerLine": 8,
+				"identifier": "EveryImageLocation"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-10 11:49:05.102 +0530",
+				"message": "at (561, 617)",
+				"scriptName": "Login.script",
+				"handlerLine": 9,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-10 11:49:05.955 +0530",
+				"message": "Admin",
+				"scriptName": "Login.script",
+				"handlerLine": 10,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-10 11:49:07.474 +0530",
+				"scriptName": "Login.script",
+				"message": "found at (585, 517)",
+				"image": "(TEXT:\"Password\")",
+				"handlerLine": 12,
+				"identifier": "waitfor"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-10 11:49:10.143 +0530",
+				"scriptName": "Login.script",
+				"message": "found 3 images",
+				"image": "(TEXT:\"Password\")",
+				"handlerLine": 13,
+				"identifier": "EveryImageLocation"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-10 11:49:12.646 +0530",
+				"scriptName": "Login.script",
+				"message": "found 3 images",
+				"image": "(TEXT:\"Password\")",
+				"handlerLine": 17,
+				"identifier": "EveryImageLocation"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-10 11:49:12.766 +0530",
+				"message": "at (560, 703)",
+				"scriptName": "Login.script",
+				"handlerLine": 18,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-10 11:49:13.689 +0530",
+				"message": "admin123",
+				"scriptName": "Login.script",
+				"handlerLine": 19,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-10 11:49:14.496 +0530",
+				"message": "at (773, 780)",
+				"scriptName": "Login.script",
+				"handlerLine": 21,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-10 11:49:18.221 +0530",
+				"scriptName": "Login.script",
+				"message": "found at (528, 62)",
+				"image": "(TEXT:\"Dashboard\")",
+				"handlerLine": 23,
+				"identifier": "waitfor"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-10 11:49:20.514 +0530",
+				"scriptName": "Login.script",
+				"message": "found at (528, 62)",
+				"image": "(TEXT:\"Dashboard\")",
+				"handlerLine": 24,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-10 11:49:20.524 +0530",
+				"message": "Assertion Succeeded: Login Failed(true: ImageFound(Text:\"Dashboard\"))",
+				"scriptName": "Login.script",
+				"handlerLine": 24,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-10 11:49:20.530 +0530",
+				"message": "Login successful",
+				"scriptName": "Login.script",
+				"handlerLine": 26,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_addemployee",
+				"timestamp": "2026-11-10 11:49:20.864 +0530",
+				"scriptName": "AddEmployee.script",
+				"message": "at (72, 301)",
+				"image": "(TEXT:\"PIM\")",
+				"handlerLine": 6,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_addemployee",
+				"timestamp": "2026-11-10 11:49:20.963 +0530",
+				"message": "at (72, 301)",
+				"scriptName": "AddEmployee.script",
+				"handlerLine": 7,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_addemployee",
+				"timestamp": "2026-11-10 11:49:30.885 +0530",
+				"scriptName": "AddEmployee.script",
+				"message": "found at (597, 179)",
+				"image": "(TEXT:\"Add Employee\")",
+				"handlerLine": 9,
+				"identifier": "waitfor"
+			},
+		{
+				"handlerName": "on_addemployee",
+				"timestamp": "2026-11-10 11:49:33.718 +0530",
+				"scriptName": "AddEmployee.script",
+				"message": "at (597, 179)",
+				"image": "(TEXT:\"Add Employee\")",
+				"handlerLine": 10,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_addemployee",
+				"timestamp": "2026-11-10 11:49:33.824 +0530",
+				"message": "at (597, 179)",
+				"scriptName": "AddEmployee.script",
+				"handlerLine": 11,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_addemployee",
+				"timestamp": "2026-11-10 11:49:41.460 +0530",
+				"scriptName": "AddEmployee.script",
+				"message": "found at (382, 279)",
+				"image": "(TEXT:\"Add Employee\")",
+				"handlerLine": 13,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_addemployee",
+				"timestamp": "2026-11-10 11:49:41.464 +0530",
+				"message": "Assertion Succeeded: (true: ImageFound(Text:\"Add Employee\", WaitFor:5))",
+				"scriptName": "AddEmployee.script",
+				"handlerLine": 13,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_addemployee",
+				"timestamp": "2026-11-10 11:49:43.574 +0530",
+				"scriptName": "AddEmployee.script",
+				"message": "at (769, 357)",
+				"image": "(TEXT:\"First Name\")",
+				"handlerLine": 16,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_addemployee",
+				"timestamp": "2026-11-10 11:49:44.486 +0530",
+				"message": "Rohith",
+				"scriptName": "AddEmployee.script",
+				"handlerLine": 17,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_addemployee",
+				"timestamp": "2026-11-10 11:49:47.526 +0530",
+				"scriptName": "AddEmployee.script",
+				"message": "at (1143, 357)",
+				"image": "(TEXT:\"Middle Name\")",
+				"handlerLine": 19,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_addemployee",
+				"timestamp": "2026-11-10 11:49:48.404 +0530",
+				"message": "Reddy",
+				"scriptName": "AddEmployee.script",
+				"handlerLine": 20,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_addemployee",
+				"timestamp": "2026-11-10 11:49:51.626 +0530",
+				"scriptName": "AddEmployee.script",
+				"message": "at (1504, 357)",
+				"image": "(TEXT:\"Last Name\")",
+				"handlerLine": 22,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_addemployee",
+				"timestamp": "2026-11-10 11:49:52.533 +0530",
+				"message": "Kondra",
+				"scriptName": "AddEmployee.script",
+				"handlerLine": 23,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_addemployee",
+				"timestamp": "2026-11-10 11:49:55.493 +0530",
+				"scriptName": "AddEmployee.script",
+				"message": "at (752, 440)",
+				"image": "(TEXT:\"Employee ID\")",
+				"handlerLine": 26,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_addemployee",
+				"timestamp": "2026-11-10 11:49:56.242 +0530",
+				"message": "[controlKey]a",
+				"scriptName": "AddEmployee.script",
+				"handlerLine": 27,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_addemployee",
+				"timestamp": "2026-11-10 11:49:57.002 +0530",
+				"message": "[controlKey]c",
+				"scriptName": "AddEmployee.script",
+				"handlerLine": 28,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_addemployee",
+				"timestamp": "2026-11-10 11:49:57.004 +0530",
+				"message": "0436",
+				"scriptName": "AddEmployee.script",
+				"handlerLine": 31,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_addemployee",
+				"timestamp": "2026-11-10 11:49:57.004 +0530",
+				"message": "536",
+				"scriptName": "AddEmployee.script",
+				"handlerLine": 34,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_addemployee",
+				"timestamp": "2026-11-10 11:49:57.767 +0530",
+				"message": "[controlKey]a",
+				"scriptName": "AddEmployee.script",
+				"handlerLine": 37,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_addemployee",
+				"timestamp": "2026-11-10 11:49:58.504 +0530",
+				"message": "[backspace]",
+				"scriptName": "AddEmployee.script",
+				"handlerLine": 38,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_addemployee",
+				"timestamp": "2026-11-10 11:49:59.299 +0530",
+				"message": "536",
+				"scriptName": "AddEmployee.script",
+				"handlerLine": 39,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_addemployee",
+				"timestamp": "2026-11-10 11:50:00.106 +0530",
+				"message": "at (873, 521)",
+				"scriptName": "AddEmployee.script",
+				"handlerLine": 42,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_addemployee",
+				"timestamp": "2026-11-10 11:50:04.977 +0530",
+				"scriptName": "AddEmployee.script",
+				"message": "at (759, 554)",
+				"image": "(TEXT:\"username\")",
+				"handlerLine": 45,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_addemployee",
+				"timestamp": "2026-11-10 11:50:05.103 +0530",
+				"message": "at (879, 599)",
+				"scriptName": "AddEmployee.script",
+				"handlerLine": 46,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_addemployee",
+				"timestamp": "2026-11-10 11:50:06.127 +0530",
+				"message": "Rohith 536",
+				"scriptName": "AddEmployee.script",
+				"handlerLine": 49,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_addemployee",
+				"timestamp": "2026-11-10 11:50:09.643 +0530",
+				"scriptName": "AddEmployee.script",
+				"message": "at (768, 648)",
+				"image": "(TEXT:\"password\")",
+				"handlerLine": 51,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_addemployee",
+				"timestamp": "2026-11-10 11:50:09.763 +0530",
+				"message": "at (888, 693)",
+				"scriptName": "AddEmployee.script",
+				"handlerLine": 52,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_addemployee",
+				"timestamp": "2026-11-10 11:50:10.722 +0530",
+				"message": "Test@123",
+				"scriptName": "AddEmployee.script",
+				"handlerLine": 55,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_addemployee",
+				"timestamp": "2026-11-10 11:50:14.419 +0530",
+				"scriptName": "AddEmployee.script",
+				"message": "at (1344, 648)",
+				"image": "(TEXT:\"Confirm Password\")",
+				"handlerLine": 57,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_addemployee",
+				"timestamp": "2026-11-10 11:50:14.531 +0530",
+				"message": "at (1464, 693)",
+				"scriptName": "AddEmployee.script",
+				"handlerLine": 58,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_addemployee",
+				"timestamp": "2026-11-10 11:50:15.517 +0530",
+				"message": "Test@123",
+				"scriptName": "AddEmployee.script",
+				"handlerLine": 59,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_addemployee",
+				"timestamp": "2026-11-10 11:50:18.919 +0530",
+				"scriptName": "AddEmployee.script",
+				"message": "at (1786, 797)",
+				"image": "(TEXT:\"Save\")",
+				"handlerLine": 62,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_addemployee",
+				"timestamp": "2026-11-10 11:50:46.027 +0530",
+				"scriptName": "AddEmployee.script",
+				"message": "found at (387, 459)",
+				"image": "(TEXT:\"Personal Details\")",
+				"handlerLine": 64,
+				"identifier": "waitfor"
+			},
+		{
+				"handlerName": "on_addemployee",
+				"timestamp": "2026-11-10 11:50:48.324 +0530",
+				"scriptName": "AddEmployee.script",
+				"message": "found at (387, 459)",
+				"image": "(TEXT:\"Personal Details\")",
+				"handlerLine": 65,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_addemployee",
+				"timestamp": "2026-11-10 11:50:48.329 +0530",
+				"message": "Assertion Succeeded: Employee details page not displayed(true: ImageFound(Text:\"Personal Details\"))",
+				"scriptName": "AddEmployee.script",
+				"handlerLine": 65,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_addemployee",
+				"timestamp": "2026-11-10 11:50:48.329 +0530",
+				"message": "Employee created successfully",
+				"scriptName": "AddEmployee.script",
+				"handlerLine": 67,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_employeesearch",
+				"timestamp": "2026-11-10 11:50:48.691 +0530",
+				"scriptName": "EmployeeSearch.script",
+				"message": "at (72, 301)",
+				"image": "(TEXT:\"PIM\")",
+				"handlerLine": 4,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_employeesearch",
+				"timestamp": "2026-11-10 11:50:48.810 +0530",
+				"message": "at (72, 301)",
+				"scriptName": "EmployeeSearch.script",
+				"handlerLine": 5,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_employeesearch",
+				"timestamp": "2026-11-10 11:52:11.215 +0530",
+				"message": "Searching For Image: OCR Error: Operation was aborted",
+				"scriptName": "EmployeeSearch.script",
+				"handlerLine": 7,
+				"identifier": "Exception"
+			},
+		{
+				"message": "(Duration:\"211.252\", Errors:\"1\", Exceptions:\"1\", StartTime:\"2026-11-10 11:48:40 +0530\", Successes:\"4\", TestCase:\"MainWorkFlow.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-10 11:52:11.293 +0530"
+			},
+		{
+				"message": "Execution Time 0:03:31 MainWorkFlow.script",
+				"identifier": "ABORTED",
+				"timestamp": "2026-11-10 11:52:11.310 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-10 11:48:40.039 +0530"
+}

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="TestJSON_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-12 12:25:35.821 +0530"
+ tests="1"  failures="1" errors="0" time="0.128000">
+  <properties>
+   <property name="RunDate" value="2026-11-12 12:25:35.821 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="TestJSON.script" assertions="1" status="failure"  time="0.118">
+    <failure type="FAILURE" message="STUnknownMessage: ERROR: No Such Function: &apos;resourepath&apos; -- Execution Time 0:00:00 TestJSON.script" />
+  </testcase>
+ </testsuite>
+</testsuites>

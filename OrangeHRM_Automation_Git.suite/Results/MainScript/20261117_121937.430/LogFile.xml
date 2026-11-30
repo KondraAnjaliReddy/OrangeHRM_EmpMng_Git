@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="MainScript_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-17 12:19:37.430 +0530"
+ tests="1"  failures="3" errors="1" time="37.805000">
+  <properties>
+   <property name="RunDate" value="2026-11-17 12:19:37.430 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="MainScript.script" assertions="5" status="error"  time="37.785">
+    <failure type="LogError" message="E2E workflow failed" />
+    <failure type="LogError" message="Runtime Error at line 7 (line 53 of script): Image Search Error - click Error - Searching For Image: Bad value for &lt;Unknown Context&gt;.  Looking for a point, got &apos;&apos;." />
+    <failure type="FAILURE" message="Script Error: Number of Errors logged: 2 -- Execution Time 0:00:37 MainScript.script" />
+    <error type="Exception" message="Searching For Image: Bad value for &lt;Unknown Context&gt;.  Looking for a point, got &apos;&apos;." />
+  </testcase>
+ </testsuite>
+</testsuites>

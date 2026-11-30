@@ -1,0 +1,181 @@
+{
+	"entries": [
+		{
+				"message": "Running MainWorkflow.script",
+				"identifier": "START",
+				"timestamp": "2026-11-03 15:47:30.602 +0530"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-03 15:47:30.756 +0530",
+				"message": "[windowsKey]r",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 4,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-03 15:47:34.391 +0530",
+				"message": "chrome https://opensource-demo.orangehrmlive.com/",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 8,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-03 15:47:35.154 +0530",
+				"message": "[return]",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 9,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-03 15:47:45.348 +0530",
+				"scriptName": "LaunchApplication.script",
+				"message": "found at (770, 596)",
+				"image": "Username",
+				"handlerLine": 16,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-03 15:47:45.352 +0530",
+				"message": "Assertion Succeeded: OrangeHRM login page not loaded(true: ImageFound(\"Username\"))",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 16,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-03 15:47:45.621 +0530",
+				"scriptName": "Login.script",
+				"message": "at (770, 596)",
+				"image": "Username",
+				"handlerLine": 2,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-03 15:47:46.493 +0530",
+				"message": "Admin",
+				"scriptName": "Login.script",
+				"handlerLine": 3,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-03 15:47:47.430 +0530",
+				"scriptName": "Login.script",
+				"message": "at (763, 678)",
+				"image": "Password",
+				"handlerLine": 5,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-03 15:47:48.382 +0530",
+				"message": "admin123",
+				"scriptName": "Login.script",
+				"handlerLine": 6,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-03 15:47:49.345 +0530",
+				"scriptName": "Login.script",
+				"message": "at (768, 757)",
+				"image": "Login",
+				"handlerLine": 8,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-03 15:47:52.293 +0530",
+				"scriptName": "Login.script",
+				"message": "found at (337, 122)",
+				"image": "Dashboard",
+				"handlerLine": 10,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-03 15:47:52.299 +0530",
+				"message": "Assertion Succeeded: Login Failed(true: ImageFound(\"Dashboard\"))",
+				"scriptName": "Login.script",
+				"handlerLine": 10,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_pimnavigation",
+				"timestamp": "2026-11-03 15:47:55.382 +0530",
+				"scriptName": "PIMNavigation.script",
+				"message": "at (72, 301)",
+				"image": "(TEXT:\"PIM\")",
+				"handlerLine": 2,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_pimnavigation",
+				"timestamp": "2026-11-03 15:47:56.854 +0530",
+				"scriptName": "PIMNavigation.script",
+				"message": "found at (485, 180)",
+				"image": "EmployeeList",
+				"handlerLine": 3,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_pimnavigation",
+				"timestamp": "2026-11-03 15:47:56.860 +0530",
+				"message": "Assertion Succeeded: (true: ImageFound(Image:\"EmployeeList\", waitFor: 10))",
+				"scriptName": "PIMNavigation.script",
+				"handlerLine": 3,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_pimnavigation",
+				"timestamp": "2026-11-03 15:47:57.012 +0530",
+				"scriptName": "PIMNavigation.script",
+				"message": "found at (485, 180)",
+				"image": "EmployeeList",
+				"handlerLine": 4,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_pimnavigation",
+				"timestamp": "2026-11-03 15:47:57.018 +0530",
+				"message": "EmployeeList if Found",
+				"scriptName": "PIMNavigation.script",
+				"handlerLine": 5,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_pimnavigation",
+				"timestamp": "2026-11-03 15:47:57.980 +0530",
+				"scriptName": "PIMNavigation.script",
+				"message": "found at (428, 688)",
+				"image": "RecordsFound",
+				"handlerLine": 9,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_pimnavigation",
+				"timestamp": "2026-11-03 15:47:57.984 +0530",
+				"message": "Assertion Succeeded: (true: ImageFound(Image:\"RecordsFound\", WaitFor:5))",
+				"scriptName": "PIMNavigation.script",
+				"handlerLine": 9,
+				"identifier": "LogSuccess"
+			},
+		{
+				"message": "(Duration:\"27.422\", Errors:\"0\", Exceptions:\"0\", StartTime:\"2026-11-03 15:47:30 +0530\", Successes:\"4\", TestCase:\"MainWorkflow.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-03 15:47:58.029 +0530"
+			},
+		{
+				"message": "Execution Time 0:00:27 MainWorkflow.script",
+				"identifier": "SUCCESS",
+				"timestamp": "2026-11-03 15:47:58.106 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-03 15:47:30.605 +0530"
+}

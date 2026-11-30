@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="trialscript_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-25 16:13:15.207 +0530"
+ tests="1"  failures="2" errors="2" time="0.391000">
+  <properties>
+   <property name="RunDate" value="2026-11-25 16:13:15.207 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="trialscript.script" assertions="2" status="error"  time="0.373">
+    <failure type="LogError" message="LaunchApplication failed: ImageFound Error - Remote Connection Unavailable" />
+    <failure type="FAILURE" message="No Remote Connection: ImageFound Error - Remote Connection Unavailable -- Execution Time 0:00:00 trialscript.script" />
+    <error type="Throw" message="No Remote Connection - ImageFound Error - Remote Connection Unavailable" />
+  </testcase>
+ </testsuite>
+</testsuites>

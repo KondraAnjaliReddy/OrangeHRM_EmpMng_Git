@@ -1,0 +1,84 @@
+{
+	"entries": [
+		{
+				"message": "Running trialscript.script",
+				"identifier": "START",
+				"timestamp": "2026-11-25 16:13:15.225 +0530"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-25 16:13:15.354 +0530",
+				"message": "LAUNCH HANDLER UPDATED VERSION",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 4,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-25 16:13:15.366 +0530",
+				"message": "Loading test data for: TC_001",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 5,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_readtestdata",
+				"timestamp": "2026-11-25 16:13:15.431 +0530",
+				"message": "Loaded username: Admin",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 9,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-25 16:13:15.484 +0530",
+				"message": "JSON username: ",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 7,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-25 16:13:15.509 +0530",
+				"message": "JSON firstName: ",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 8,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-25 16:13:15.515 +0530",
+				"message": "Remote Connection Unavailable",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 11,
+				"identifier": "Exception"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-25 16:13:15.541 +0530",
+				"message": "LaunchApplication failed: ImageFound Error - Remote Connection Unavailable",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 23,
+				"identifier": "LogError"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-25 16:13:15.548 +0530",
+				"message": "No Remote Connection - ImageFound Error - Remote Connection Unavailable",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 24,
+				"identifier": "Throw"
+			},
+		{
+				"message": "(Duration:\"0.373\", Errors:\"2\", Exceptions:\"2\", StartTime:\"2026-11-25 16:13:15 +0530\", Successes:\"0\", TestCase:\"trialscript.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-25 16:13:15.599 +0530"
+			},
+		{
+				"message": "No Remote Connection: ImageFound Error - Remote Connection Unavailable -- Execution Time 0:00:00 trialscript.script",
+				"identifier": "FAILURE",
+				"timestamp": "2026-11-25 16:13:15.691 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-25 16:13:15.225 +0530"
+}

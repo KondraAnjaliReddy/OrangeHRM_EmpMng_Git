@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="MainWorkFlow_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-13 16:35:52.338 +0530"
+ tests="1"  failures="3" errors="0" time="118.366000">
+  <properties>
+   <property name="RunDate" value="2026-11-13 16:35:52.338 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="MainWorkFlow.script" assertions="4" status="failure"  time="118.35">
+    <failure type="LogError" message="Workflow failed at: Admin Login" />
+    <failure type="LogError" message="Runtime Error at line 3: AssertionFailed - Dashboard not displayed(false: ImageFound(Text:pageElement))" />
+    <failure type="FAILURE" message="Script Error: Number of Errors logged: 2 -- Execution Time 0:01:58 MainWorkFlow.script" />
+  </testcase>
+ </testsuite>
+</testsuites>

@@ -1,0 +1,8 @@
+﻿2026-11-11 14:45:52.991 +0530	START		Running MainWorkFlow.script
+2026-11-11 14:45:53.194 +0530	typetext		[windowsAltKey][F4]	4	on_launchapplication	LaunchApplication.script
+2026-11-11 14:45:55.257 +0530	typetext		[windowsKey]r	8	on_launchapplication	LaunchApplication.script
+2026-11-11 14:45:59.197 +0530	typetext		chrome --incognito  https://opensource-demo.orangehrmlive.com/	12	on_launchapplication	LaunchApplication.script
+2026-11-11 14:45:59.936 +0530	typetext		[return]	13	on_launchapplication	LaunchApplication.script
+2026-11-11 14:46:08.424 +0530	Exception		Searching For Image: OCR Error: Operation was aborted	16	on_launchapplication	LaunchApplication.script
+2026-11-11 14:46:08.454 +0530	EndTestCase		(Duration:"15.457", Errors:"1", Exceptions:"1", StartTime:"2026-11-11 14:45:52 +0530", Successes:"0", TestCase:"MainWorkFlow.script", Warnings:"0")
+2026-11-11 14:46:08.463 +0530	ABORTED		Execution Time 0:00:15 MainWorkFlow.script

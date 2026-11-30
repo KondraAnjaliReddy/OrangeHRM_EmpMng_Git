@@ -1,0 +1,164 @@
+{
+	"entries": [
+		{
+				"message": "Running MainWorkFlow.script",
+				"identifier": "START",
+				"timestamp": "2026-11-11 15:02:41.571 +0530"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-11 15:02:41.804 +0530",
+				"message": "[windowsAltKey][F4]",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 4,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-11 15:02:43.875 +0530",
+				"message": "[windowsKey]r",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 8,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-11 15:02:47.810 +0530",
+				"message": "chrome --incognito  https://opensource-demo.orangehrmlive.com/",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 12,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-11 15:02:48.557 +0530",
+				"message": "[return]",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 13,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-11 15:03:02.904 +0530",
+				"scriptName": "LaunchApplication.script",
+				"message": "found at (586, 472)",
+				"image": "(TEXT:\"Username\")",
+				"handlerLine": 16,
+				"identifier": "waitfor"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-11 15:03:04.239 +0530",
+				"scriptName": "LaunchApplication.script",
+				"message": "found at (103, 21)",
+				"image": "(TEXT:\"OrangeHRM\")",
+				"handlerLine": 19,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-11 15:03:04.242 +0530",
+				"message": "Assertion Succeeded: OrangeHRM login page not loaded(true: ImageFound(Text:\"OrangeHRM\"))",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 19,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-11 15:03:05.714 +0530",
+				"scriptName": "Login.script",
+				"message": "found at (586, 472)",
+				"image": "(TEXT:\"Username\")",
+				"handlerLine": 5,
+				"identifier": "waitfor"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-11 15:03:05.936 +0530",
+				"scriptName": "Login.script",
+				"image": "LoginScreen.png",
+				"handlerLine": 7,
+				"identifier": "capturescreen"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-11 15:03:08.719 +0530",
+				"scriptName": "Login.script",
+				"message": "found 2 images",
+				"image": "(TEXT:\"Username\")",
+				"handlerLine": 9,
+				"identifier": "EveryImageLocation"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-11 15:03:12.333 +0530",
+				"scriptName": "Login.script",
+				"message": "found 3 images",
+				"image": "(TEXT:\"Username\")",
+				"handlerLine": 11,
+				"identifier": "EveryImageLocation"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-11 15:03:15.127 +0530",
+				"scriptName": "Login.script",
+				"message": "found 2 images",
+				"image": "(TEXT:\"Username\")",
+				"handlerLine": 13,
+				"identifier": "EveryImageLocation"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-11 15:03:15.278 +0530",
+				"message": "at current mouse point (681, 686)",
+				"scriptName": "Login.script",
+				"handlerLine": 14,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-11 15:03:16.153 +0530",
+				"message": "Admin",
+				"scriptName": "Login.script",
+				"handlerLine": 15,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-11 15:03:17.417 +0530",
+				"scriptName": "Login.script",
+				"message": "found at (585, 494)",
+				"image": "(TEXT:\"Password\")",
+				"handlerLine": 17,
+				"identifier": "waitfor"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-11 15:03:20.252 +0530",
+				"scriptName": "Login.script",
+				"message": "found 2 images",
+				"image": "(TEXT:\"Password\")",
+				"handlerLine": 18,
+				"identifier": "EveryImageLocation"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-11 15:03:21.892 +0530",
+				"message": "Searching For Image: OCR Error: Operation was aborted",
+				"scriptName": "Login.script",
+				"handlerLine": 20,
+				"identifier": "Exception"
+			},
+		{
+				"message": "(Duration:\"40.356\", Errors:\"1\", Exceptions:\"1\", StartTime:\"2026-11-11 15:02:41 +0530\", Successes:\"1\", TestCase:\"MainWorkFlow.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-11 15:03:21.932 +0530"
+			},
+		{
+				"message": "Execution Time 0:00:40 MainWorkFlow.script",
+				"identifier": "ABORTED",
+				"timestamp": "2026-11-11 15:03:21.942 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-11 15:02:41.573 +0530"
+}

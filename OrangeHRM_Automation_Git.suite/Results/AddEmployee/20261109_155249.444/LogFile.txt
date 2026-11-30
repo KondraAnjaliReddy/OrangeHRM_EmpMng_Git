@@ -1,0 +1,36 @@
+﻿2026-11-09 15:52:49.451 +0530	START		Running AddEmployee.script
+2026-11-09 15:52:52.758 +0530	click	(TEXT:"PIM")	at (72, 301)	3	on_addemployee	AddEmployee.script
+2026-11-09 15:53:02.840 +0530	click	(TEXT:"Add Employee")	at (597, 179)	5	on_addemployee	AddEmployee.script
+2026-11-09 15:53:10.365 +0530	ImageFound	(TEXT:"Add Employee")	found at (382, 279)	6	on_addemployee	AddEmployee.script
+2026-11-09 15:53:10.382 +0530	LogSuccess		Assertion Succeeded: (true: ImageFound(Text:"Add Employee", WaitFor:5))	6	on_addemployee	AddEmployee.script
+2026-11-09 15:53:12.437 +0530	click	(TEXT:"First Name")	at (769, 357)	13	on_addemployee	AddEmployee.script
+2026-11-09 15:53:13.359 +0530	typetext		Rohith	14	on_addemployee	AddEmployee.script
+2026-11-09 15:53:16.543 +0530	click	(TEXT:"Middle Name")	at (1143, 357)	16	on_addemployee	AddEmployee.script
+2026-11-09 15:53:17.425 +0530	typetext		Reddy	17	on_addemployee	AddEmployee.script
+2026-11-09 15:53:20.595 +0530	click	(TEXT:"Last Name")	at (1504, 357)	19	on_addemployee	AddEmployee.script
+2026-11-09 15:53:21.455 +0530	typetext		Kondra	20	on_addemployee	AddEmployee.script
+2026-11-09 15:53:24.304 +0530	click	(TEXT:"Employee ID")	at (752, 440)	23	on_addemployee	AddEmployee.script
+2026-11-09 15:53:25.067 +0530	typetext		[controlKey]a	24	on_addemployee	AddEmployee.script
+2026-11-09 15:53:25.829 +0530	typetext		[controlKey]c	25	on_addemployee	AddEmployee.script
+2026-11-09 15:53:25.835 +0530	Log		0594	28	on_addemployee	AddEmployee.script
+2026-11-09 15:53:25.835 +0530	Log		694	31	on_addemployee	AddEmployee.script
+2026-11-09 15:53:26.592 +0530	typetext		[controlKey]a	34	on_addemployee	AddEmployee.script
+2026-11-09 15:53:27.329 +0530	typetext		[backspace]	35	on_addemployee	AddEmployee.script
+2026-11-09 15:53:28.134 +0530	typetext		694	36	on_addemployee	AddEmployee.script
+2026-11-09 15:53:28.965 +0530	click		at (873, 521)	42	on_addemployee	AddEmployee.script
+2026-11-09 15:53:33.579 +0530	ImageLocation	(TEXT:"username")	at (759, 554)	46	on_addemployee	AddEmployee.script
+2026-11-09 15:53:33.703 +0530	click		at (879, 599)	47	on_addemployee	AddEmployee.script
+2026-11-09 15:53:34.734 +0530	typetext		Rohith 100	48	on_addemployee	AddEmployee.script
+2026-11-09 15:53:37.932 +0530	ImageLocation	(TEXT:"password")	at (768, 648)	50	on_addemployee	AddEmployee.script
+2026-11-09 15:53:38.045 +0530	click		at (888, 693)	51	on_addemployee	AddEmployee.script
+2026-11-09 15:53:39.015 +0530	typetext		Test@123	52	on_addemployee	AddEmployee.script
+2026-11-09 15:53:42.259 +0530	ImageLocation	(TEXT:"Confirm Password")	at (1344, 648)	54	on_addemployee	AddEmployee.script
+2026-11-09 15:53:42.364 +0530	click		at (1464, 693)	55	on_addemployee	AddEmployee.script
+2026-11-09 15:53:43.312 +0530	typetext		Test@123	56	on_addemployee	AddEmployee.script
+2026-11-09 15:53:46.938 +0530	click	(TEXT:"Save")	at (1786, 797)	59	on_addemployee	AddEmployee.script
+2026-11-09 15:53:56.185 +0530	waitfor	(TEXT:"Personal Details")	found at (387, 433)	61	on_addemployee	AddEmployee.script
+2026-11-09 15:53:58.270 +0530	ImageFound	(TEXT:"Personal Details")	found at (387, 459)	63	on_addemployee	AddEmployee.script
+2026-11-09 15:53:58.278 +0530	LogSuccess		Assertion Succeeded: Employee details page not displayed(true: ImageFound(Text:"Personal Details"))	63	on_addemployee	AddEmployee.script
+2026-11-09 15:53:58.282 +0530	Log		Employee created successfully	65	on_addemployee	AddEmployee.script
+2026-11-09 15:53:58.334 +0530	EndTestCase		(Duration:"68.874", Errors:"0", Exceptions:"0", StartTime:"2026-11-09 15:52:49 +0530", Successes:"2", TestCase:"AddEmployee.script", Warnings:"0")
+2026-11-09 15:53:58.448 +0530	SUCCESS		Execution Time 0:01:08 AddEmployee.script

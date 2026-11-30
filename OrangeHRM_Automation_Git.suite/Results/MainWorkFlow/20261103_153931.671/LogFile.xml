@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="MainWorkflow_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-03 15:39:31.671 +0530"
+ tests="1"  failures="1" errors="0" time="22.898000">
+  <properties>
+   <property name="RunDate" value="2026-11-03 15:39:31.671 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="MainWorkflow.script" assertions="2" status="failure"  time="22.888">
+    <failure type="FAILURE" message="AssertionFailed: Login Failed(false: ImageFound(&quot;Dashboard&quot;)) -- Execution Time 0:00:22 MainWorkflow.script" />
+  </testcase>
+ </testsuite>
+</testsuites>

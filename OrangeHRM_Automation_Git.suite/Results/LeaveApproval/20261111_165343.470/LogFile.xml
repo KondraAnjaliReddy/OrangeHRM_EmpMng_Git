@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="LeaveApproval_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-11 16:53:43.470 +0530"
+ tests="1"  failures="1" errors="1" time="42.440000">
+  <properties>
+   <property name="RunDate" value="2026-11-11 16:53:43.470 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="LeaveApproval.script" assertions="1" status="error"  time="42.43">
+    <failure type="FAILURE" message="Image Not Found: ImageFound Error - Image Property List did not contain &quot;ImageName&quot; property -- Execution Time 0:00:42 LeaveApproval.script" />
+    <error type="Exception" message="Image Property List did not contain &quot;ImageName&quot; property" />
+  </testcase>
+ </testsuite>
+</testsuites>

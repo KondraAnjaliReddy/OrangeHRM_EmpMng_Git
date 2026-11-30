@@ -1,0 +1,154 @@
+﻿//Validate Page
+to handle ValidatePage(pageElement, searchArea:[])
+	WaitFor 60, (Text:pageElement, SearchRectangle:ScreenPart(searchArea))
+	Log "Page element displayed: " & pageElement
+end ValidatePage
+
+//Capture Evidence
+to handle CaptureEvidence(fileName)
+	CaptureScreen (Name:fileName)
+	Log "Screenshot saved: " & fileName
+end CaptureEvidence
+
+//Screenpart
+function ScreenPart Portion
+	if Portion is empty then
+		return ((0,0), the remoteScreenSize)
+	end if
+	set screenPortions to {
+		TopRightHeader: ((.85,0), (1,.2)),
+		LeftNavigation: ((0,.18),(.1,.75)),
+		TopHalf: ((0,0),(1,.5)),
+		BottomHalf: ((0,.5),(1,1)),
+		LeftHalf: ((0,0),(.5,1)),
+		RightHalf: ((.5,0),(1,1)),
+		TopLeftQuadrant: ((0,0),(.5,.5)),
+		TopRightQuadrant: ((.5,0),(1,.5)),
+		BottomLeftQuadrant: ((0,.5),(.5,1)),
+		BottomRightQuadrant: ((.5,.5),(1,1)),
+		Center: ((.25,.25),(.75,.75)),
+		empty:((0,0),(1,1))
+	}
+	set multiplier to screenPortions.(Portion)
+	if multiplier is empty then
+		throw "Parameter error", Portion & " is not a recognized screen portion."
+	end if
+	return (the remoteScreenSize, the remoteScreenSize) * multiplier
+end ScreenPart
+log screenpart("empty")
+// Read Test Data
+to ReadTestData testcaseName
+	global testData
+	put JSONValue(file ResourcePath("TestData.json")) into Data
+	put Data.(testcaseName) into testData
+	if testData is empty then
+		throw "TestDataError", "Test case " & testcaseName & " not found"
+	end if
+	
+	Log "Loaded username: " & testData.username
+end ReadTestData
+
+// Reusable Text Click
+to handle CommonClick(clickTarget, hotspot:[0,0], waitTime:30, searchArea:empty, textDifference:0, ocrValidWords:empty, enhanceLocalContrast:Off)
+	if searchArea is empty then
+		Click Text:clickTarget, HotSpot:hotspot, WaitFor:waitTime, TextDifference:textDifference,ValidWords:ocrValidWords, EnhanceLocalContrast:enhanceLocalContrast
+	else
+		put ScreenPart(searchArea) into targetRectangle
+		Click Text:clickTarget, HotSpot:hotspot, WaitFor:waitTime, SearchRectangle:targetRectangle, TextDifference:textDifference, ValidWords:ocrValidWords, EnhanceLocalContrast: enhanceLocalContrast
+	end if
+	Log "Clicked successfully: " & clickTarget
+end CommonClick
+
+// Enter Text in Field
+to handle EnterTextInField(fieldTarget, textValue, clearExisting, hotspot:[20,40])
+	Click Text:fieldTarget, HotSpot:hotspot, WaitFor:5
+	TypeText ControlKey, "a"
+	TypeText textValue
+	Log "Text entered successfully"
+end EnterTextInField
+
+// Reusable Scroll Handler
+to handle CommonScroll(direction, targetText, maxAttempts:30)
+	if direction is not "Down" and direction is not "Up" then
+		throw "Parameter error", "Invalid scroll direction: " & direction
+	end if
+	Repeat Until ImageFound(Text:targetText, WaitFor:1) 
+		if direction is "Down" then
+			ScrollWheelDown 1
+		else
+			ScrollWheelUp 1
+		end if
+		if repeatIndex()>maxAttempts then 
+			exit repeat
+			throw "ScrollLimitExceeded", targetText & " was not found after " & maxAttempts & " scroll attempts"
+		end if
+		Wait 0.5
+	end Repeat
+end CommonScroll
+
+// Reusable Dynamic Read Text Handler
+function CommonReadText(anchorText, topLeftOffset, bottomRightOffset)
+	put ImageLocation(Text:anchorText, WaitFor:5) into anchorLocation
+	put anchorLocation + topLeftOffset into topLeft
+	put anchorLocation + bottomRightOffset into bottomRight
+	put ReadText(topLeft, bottomRight) into extractedText
+	Log "Text read: " & extractedText
+	return extractedText
+end CommonReadText
+
+// Reusable Mouse Move Handler
+to handle CommonMoveTo(moveTarget, hotspot:[0,0], searchArea:[])
+	MoveTo (Text:moveTarget, HotSpot:hotspot,SearchRectangle:searchArea)
+end CommonMoveTo
+
+// Refresh Browser and Validate Page
+to handle RefreshPage(pageElement, maxAttempts:3)
+	
+	Log "RefreshPage handler started for: " & pageElement
+	
+	repeat with attempt = 1 to maxAttempts
+		
+		Log "Validation attempt: " & attempt
+		
+		try
+			ValidatePage pageElement
+			
+			Log "Page successfully loaded: " & pageElement
+			return
+			
+		catch anException
+			
+			LogWarning "Validation failed: " & anException.reason
+			LogWarning "Refreshing browser. Attempt: " & attempt
+			
+			TypeText ControlKey, "r"
+			Wait 5
+			
+			Log "Browser refresh completed"
+			
+		end try
+		
+	end repeat
+	
+	throw "PageLoadError", pageElement & " not displayed after refresh attempts"
+	
+end RefreshPage
+
+-----------------------------------------------------------------------------------
+(*//Refresh Browser
+to handle RefreshPage(pageElement, maxAttempts:3)
+	repeat with attempt = 1 to maxAttempts
+		try
+			ValidatePage pageElement
+			return
+		catch anException
+			LogWarning "Page not loaded. Refresh attempt: " & attempt
+			TypeText ControlKey, "r"
+			Wait 5
+		end try
+	end repeat
+	
+	throw "PageLoadError", pageElement & " not displayed after refresh attempts"
+end RefreshPage*)
+
+

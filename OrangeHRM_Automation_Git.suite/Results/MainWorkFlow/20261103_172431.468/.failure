@@ -1,0 +1,1 @@
+2026-11-03 17:24:31.468 +0530,Failure,0:00:04,1,0,1,20261103_172431.468/LogFile.txt,"","Error Running Script Command -- WaitFor Error - Too Few Parameters, please use waitfor time, image1[, imageX]",0

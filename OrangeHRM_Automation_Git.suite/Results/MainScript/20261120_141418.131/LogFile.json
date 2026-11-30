@@ -1,0 +1,162 @@
+{
+	"entries": [
+		{
+				"message": "Running MainScript.script",
+				"identifier": "START",
+				"timestamp": "2026-11-20 14:14:18.137 +0530"
+			},
+		{
+				"handlerName": "on_mainscript",
+				"timestamp": "2026-11-20 14:14:18.301 +0530",
+				"message": "Reading external JSON test data",
+				"scriptName": "MainScript.script",
+				"handlerLine": 8,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_readtestdata",
+				"timestamp": "2026-11-20 14:14:18.327 +0530",
+				"message": "Loaded username: Admin",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 5,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_mainscript",
+				"timestamp": "2026-11-20 14:14:18.358 +0530",
+				"message": "Test data loaded successfully",
+				"scriptName": "MainScript.script",
+				"handlerLine": 10,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_mainscript",
+				"timestamp": "2026-11-20 14:14:18.358 +0530",
+				"message": "Launching OrangeHRM",
+				"scriptName": "MainScript.script",
+				"handlerLine": 13,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-20 14:14:19.571 +0530",
+				"scriptName": "OrangeHRMAccess.script",
+				"message": "Unable to Find Image Recycle Bin",
+				"image": "Recycle Bin",
+				"handlerLine": 4,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-20 14:14:19.624 +0530",
+				"message": "[windowsAltKey][F4]",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 5,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-20 14:14:21.732 +0530",
+				"scriptName": "OrangeHRMAccess.script",
+				"message": "found at (37, 32)",
+				"image": "Recycle Bin",
+				"handlerLine": 8,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-20 14:14:21.856 +0530",
+				"scriptName": "OrangeHRMAccess.script",
+				"message": "found at (37, 32)",
+				"image": "Recycle Bin",
+				"handlerLine": 9,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-20 14:14:21.856 +0530",
+				"message": "Assertion Succeeded: Browser windows could not be closed(true: ImageFound(Image:\"Recycle Bin\"))",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 9,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-20 14:14:21.951 +0530",
+				"message": "[windowsKey]r",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 10,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_validatepage",
+				"timestamp": "2026-11-20 14:14:24.108 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "found at (54, 829)",
+				"image": "(TEXT:\"Run\")",
+				"handlerLine": 2,
+				"identifier": "waitfor"
+			},
+		{
+				"handlerName": "on_validatepage",
+				"timestamp": "2026-11-20 14:14:25.951 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "found at (54, 829)",
+				"image": "(TEXT:\"Run\")",
+				"handlerLine": 3,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_validatepage",
+				"timestamp": "2026-11-20 14:14:25.951 +0530",
+				"message": "Assertion Succeeded: Run not displayed(true: ImageFound(Text:pageElement))",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 3,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-20 14:14:28.055 +0530",
+				"message": "chrome --incognito  https://opensource-demo.orangehrmlive.com/[return]",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 12,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_validatepage",
+				"timestamp": "2026-11-20 14:14:40.255 +0530",
+				"message": "Searching For Image: [TSCasePreservingDictionary-countByEnumeratingWithState:objects:count:] should be overridden by subclass",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 2,
+				"identifier": "Exception"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-20 14:14:40.770 +0530",
+				"message": "LaunchApplication failed: WaitFor Error - Searching For Image: [TSCasePreservingDictionary-countByEnumeratingWithState:objects:count:] should be overridden by subclass",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 16,
+				"identifier": "LogError"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-20 14:14:40.784 +0530",
+				"message": "Image Search Error - WaitFor Error - Searching For Image: [TSCasePreservingDictionary-countByEnumeratingWithState:objects:count:] should be overridden by subclass",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 17,
+				"identifier": "Throw"
+			},
+		{
+				"message": "(Duration:\"22.678\", Errors:\"2\", Exceptions:\"2\", StartTime:\"2026-11-20 14:14:18 +0530\", Successes:\"2\", TestCase:\"MainScript.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-20 14:14:40.818 +0530"
+			},
+		{
+				"image": "Screen_Error.png",
+				"message": "Image Search Error: WaitFor Error - Searching For Image: [TSCasePreservingDictionary-countByEnumeratingWithState:objects:count:] should be overridden by subclass -- Execution Time 0:00:22 MainScript.script",
+				"identifier": "FAILURE",
+				"timestamp": "2026-11-20 14:14:41.078 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-20 14:14:18.137 +0530"
+}

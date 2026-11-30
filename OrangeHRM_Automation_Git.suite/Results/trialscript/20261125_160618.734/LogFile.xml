@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="trialscript_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-25 16:06:18.734 +0530"
+ tests="1"  failures="2" errors="2" time="0.164000">
+  <properties>
+   <property name="RunDate" value="2026-11-25 16:06:18.734 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="trialscript.script" assertions="2" status="error"  time="0.151">
+    <failure type="LogError" message="LaunchApplication failed: Test case testcaseName not found" />
+    <failure type="FAILURE" message="TestDataError: Test case testcaseName not found -- Execution Time 0:00:00 trialscript.script" />
+    <error type="Throw" message="TestDataError - Test case testcaseName not found" />
+  </testcase>
+ </testsuite>
+</testsuites>

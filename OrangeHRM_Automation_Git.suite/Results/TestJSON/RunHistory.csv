@@ -1,0 +1,17 @@
+﻿Date Run,Status,Time,# of Errors,# of Warnings,# of Exceptions,Log File,Return Value,Error Message,# of Successes
+2026-11-12 12:24:43.070 +0530,"Failure",0:00:00,1,0,0,"20261112_122443.070/LogFile.txt","","STUnknownMessage -- ERROR: No Such Function: 'teadtestdata'",0
+2026-11-12 12:25:02.010 +0530,"Failure",0:00:00,1,0,0,"20261112_122502.010/LogFile.txt","","STUnknownMessage -- ERROR: No Such Function: 'resourepath'",0
+2026-11-12 12:25:13.840 +0530,"Failure",0:00:00,1,0,0,"20261112_122513.840/LogFile.txt","","STUnknownMessage -- ERROR: No Such Function: 'resourepath'",0
+2026-11-12 12:25:35.821 +0530,"Failure",0:00:00,1,0,0,"20261112_122535.821/LogFile.txt","","STUnknownMessage -- ERROR: No Such Function: 'resourepath'",0
+2026-11-12 12:25:43.567 +0530,"Failure",0:00:00,1,0,0,"20261112_122543.567/LogFile.txt","","STUnknownMessage -- ERROR: No Such Function: 'resourepath'",0
+2026-11-12 12:26:41.358 +0530,"Failure",0:00:00,1,0,0,"20261112_122641.358/LogFile.txt","","STUnknownMessage -- ERROR: No Such Function: 'resourepath'",0
+2026-11-12 12:28:35.847 +0530,"Success",0:00:00,0,0,0,"20261112_122835.847/LogFile.txt","","",1
+2026-11-12 12:40:32.144 +0530,"Failure",0:00:00,1,0,0,"20261112_124032.144/LogFile.txt","","BadValue -- Bad value for Object expression.  Looking for an object or script identifier, got 'log'.",0
+2026-11-12 12:40:39.818 +0530,"Failure",0:00:00,1,0,0,"20261112_124039.818/LogFile.txt","","BadValue -- Bad value for Object expression.  Looking for an object or script identifier, got 'log'.",0
+2026-11-12 12:41:07.442 +0530,"Success",0:00:00,0,0,0,"20261112_124107.442/LogFile.txt","","",1
+2026-11-12 12:43:50.986 +0530,"Success",0:00:00,0,0,0,"20261112_124350.986/LogFile.txt","","",1
+2026-11-12 12:44:10.361 +0530,"Success",0:00:00,0,0,0,"20261112_124410.361/LogFile.txt","","",1
+2026-11-12 12:44:58.771 +0530,"Success",0:00:00,0,0,0,"20261112_124458.771/LogFile.txt","","",1
+2026-11-12 12:48:14.298 +0530,"Success",0:00:00,0,0,0,"20261112_124814.298/LogFile.txt","","",1
+2026-11-12 12:48:32.300 +0530,"Success",0:00:00,0,0,0,"20261112_124832.300/LogFile.txt","","",1
+2026-11-12 14:42:47.812 +0530,"Success",0:00:00,0,0,0,"20261112_144247.812/LogFile.txt","","",1

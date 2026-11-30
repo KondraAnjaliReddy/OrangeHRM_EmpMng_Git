@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="MainWorkFlow_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-12 11:50:00.512 +0530"
+ tests="1"  failures="4" errors="1" time="413.279000">
+  <properties>
+   <property name="RunDate" value="2026-11-12 11:50:00.512 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="MainWorkFlow.script" assertions="14" status="error"  time="413.19">
+    <failure type="LogError" message="No available leave type found" />
+    <failure type="LogError" message="Workflow failed at: Apply Leave" />
+    <failure type="LogError" message="Runtime Error at line 15 (line 227 of script): Error Running Script Command - click Error - Image Property List did not contain &quot;ImageName&quot; property" />
+    <failure type="FAILURE" message="Script Error: Number of Errors logged: 3 -- Execution Time 0:06:53 MainWorkFlow.script" />
+    <error type="Exception" message="Image Property List did not contain &quot;ImageName&quot; property" />
+  </testcase>
+ </testsuite>
+</testsuites>

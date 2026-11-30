@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="MainScript_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-17 11:15:54.909 +0530"
+ tests="1"  failures="4" errors="1" time="437.423000">
+  <properties>
+   <property name="RunDate" value="2026-11-17 11:15:54.909 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="MainScript.script" assertions="16" status="error"  time="437.403">
+    <failure type="LogError" message="No available leave type found" />
+    <failure type="LogError" message="E2E workflow failed" />
+    <failure type="LogError" message="Runtime Error at line 23 (line 78 of script): Image Not Found - ImageFound Error - Image Property List did not contain &quot;ImageName&quot; property" />
+    <failure type="FAILURE" message="Script Error: Number of Errors logged: 3 -- Execution Time 0:07:17 MainScript.script" />
+    <error type="Exception" message="Image Property List did not contain &quot;ImageName&quot; property" />
+  </testcase>
+ </testsuite>
+</testsuites>

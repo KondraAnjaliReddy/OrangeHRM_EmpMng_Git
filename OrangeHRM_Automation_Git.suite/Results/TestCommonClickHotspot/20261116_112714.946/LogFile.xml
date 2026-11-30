@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="TestCommonClick_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-16 11:27:14.946 +0530"
+ tests="1"  failures="0" errors="0" time="12.660000">
+  <properties>
+   <property name="RunDate" value="2026-11-16 11:27:14.946 +0530"/>
+   <property name="Status" value="Success"/>
+  </properties>
+  <testcase name="TestCommonClick.script" assertions="1" status="success"  time="12.643">
+  </testcase>
+ </testsuite>
+</testsuites>

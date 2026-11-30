@@ -1,0 +1,23 @@
+﻿2026-11-10 13:01:35.917 +0530	START		Running ApplyLeave.script
+2026-11-10 13:01:37.581 +0530	click	(TEXT:"Leave")	at (322, 119)	2	on_applyleave	ApplyLeave.script
+2026-11-10 13:01:40.106 +0530	click	(TEXT:"Apply")	at (550, 63)	3	on_applyleave	ApplyLeave.script
+2026-11-10 13:01:42.823 +0530	imagerectangle	(TEXT:"Leave Type")	at [331,310,391,320]	5	on_applyleave	ApplyLeave.script
+2026-11-10 13:01:42.873 +0530	readtext		(331,340,431,380)	6	on_applyleave	ApplyLeave.script
+2026-11-10 13:01:44.868 +0530	click	(TEXT:"Leave Type")	at (351, 350)	7	on_applyleave	ApplyLeave.script
+2026-11-10 13:01:47.337 +0530	click	(TEXT:"CAN")	at (352, 351)	8	on_applyleave	ApplyLeave.script
+2026-11-10 13:01:50.018 +0530	click	(TEXT:"From Date")	at (351, 433)	11	on_applyleave	ApplyLeave.script
+2026-11-10 13:01:50.757 +0530	typetext		[controlKey]a	12	on_applyleave	ApplyLeave.script
+2026-11-10 13:01:51.487 +0530	typetext		[backspace]	13	on_applyleave	ApplyLeave.script
+2026-11-10 13:01:52.502 +0530	typetext		2026-11-11	14	on_applyleave	ApplyLeave.script
+2026-11-10 13:01:55.846 +0530	click	(TEXT:"To Date")	at (732, 433)	17	on_applyleave	ApplyLeave.script
+2026-11-10 13:01:56.585 +0530	typetext		[controlKey]a	18	on_applyleave	ApplyLeave.script
+2026-11-10 13:01:57.320 +0530	typetext		[backspace]	19	on_applyleave	ApplyLeave.script
+2026-11-10 13:01:58.348 +0530	typetext		2026-12-11	20	on_applyleave	ApplyLeave.script
+2026-11-10 13:02:01.778 +0530	click	(TEXT:"Comments")	at (351, 600)	22	on_applyleave	ApplyLeave.script
+2026-11-10 13:02:02.536 +0530	typetext		[controlKey]a	23	on_applyleave	ApplyLeave.script
+2026-11-10 13:02:03.282 +0530	typetext		[backspace]	24	on_applyleave	ApplyLeave.script
+2026-11-10 13:02:05.074 +0530	typetext		Leave request for testing purposes	25	on_applyleave	ApplyLeave.script
+2026-11-10 13:02:07.262 +0530	imagerectangle	(TEXT:"Apply")	at [534,57,567,70]	27	on_applyleave	ApplyLeave.script
+2026-11-10 13:02:07.273 +0530	Exception	534	Could Not Open Image: 534	27	on_applyleave	ApplyLeave.script
+2026-11-10 13:02:07.307 +0530	EndTestCase		(Duration:"31.389", Errors:"1", Exceptions:"1", StartTime:"2026-11-10 13:01:35 +0530", Successes:"0", TestCase:"ApplyLeave.script", Warnings:"0")
+2026-11-10 13:02:07.589 +0530	FAILURE	Screen_Error.png	File Not Found: click Error - Could Not Open Image: 534 -- Execution Time 0:00:31 ApplyLeave.script

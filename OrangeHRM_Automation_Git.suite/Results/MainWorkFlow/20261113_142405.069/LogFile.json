@@ -1,0 +1,208 @@
+{
+	"entries": [
+		{
+				"message": "Running MainWorkFlow.script",
+				"identifier": "START",
+				"timestamp": "2026-11-13 14:24:05.077 +0530"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-13 14:24:05.496 +0530",
+				"message": "[windowsKey]r",
+				"scriptName": "ApplicationHandlers.script",
+				"handlerLine": 4,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_validatepage",
+				"timestamp": "2026-11-13 14:24:09.443 +0530",
+				"scriptName": "CommonUtilities.script",
+				"message": "found at (54, 829)",
+				"image": "(TEXT:\"Run\")",
+				"handlerLine": 3,
+				"identifier": "waitfor"
+			},
+		{
+				"handlerName": "on_validatepage",
+				"timestamp": "2026-11-13 14:24:11.176 +0530",
+				"scriptName": "CommonUtilities.script",
+				"message": "found at (54, 829)",
+				"image": "(TEXT:\"Run\")",
+				"handlerLine": 5,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_validatepage",
+				"timestamp": "2026-11-13 14:24:11.176 +0530",
+				"message": "Assertion Succeeded: Run not displayed(true: ImageFound(Text:pageElement))",
+				"scriptName": "CommonUtilities.script",
+				"handlerLine": 5,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-13 14:24:12.130 +0530",
+				"message": "taskkill /F /IM chrome.exe[return]",
+				"scriptName": "ApplicationHandlers.script",
+				"handlerLine": 8,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-13 14:24:15.193 +0530",
+				"message": "[windowsKey]r",
+				"scriptName": "ApplicationHandlers.script",
+				"handlerLine": 12,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_validatepage",
+				"timestamp": "2026-11-13 14:24:17.599 +0530",
+				"scriptName": "CommonUtilities.script",
+				"message": "found at (54, 829)",
+				"image": "(TEXT:\"Run\")",
+				"handlerLine": 3,
+				"identifier": "waitfor"
+			},
+		{
+				"handlerName": "on_validatepage",
+				"timestamp": "2026-11-13 14:24:19.823 +0530",
+				"scriptName": "CommonUtilities.script",
+				"message": "found at (54, 829)",
+				"image": "(TEXT:\"Run\")",
+				"handlerLine": 5,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_validatepage",
+				"timestamp": "2026-11-13 14:24:19.829 +0530",
+				"message": "Assertion Succeeded: Run not displayed(true: ImageFound(Text:pageElement))",
+				"scriptName": "CommonUtilities.script",
+				"handlerLine": 5,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-13 14:24:21.910 +0530",
+				"message": "chrome --incognito  https://opensource-demo.orangehrmlive.com/[return]",
+				"scriptName": "ApplicationHandlers.script",
+				"handlerLine": 16,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-13 14:24:35.745 +0530",
+				"scriptName": "ApplicationHandlers.script",
+				"message": "found at (586, 472)",
+				"image": "(TEXT:\"Username\")",
+				"handlerLine": 19,
+				"identifier": "waitfor"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-13 14:24:36.992 +0530",
+				"scriptName": "ApplicationHandlers.script",
+				"message": "found at (103, 21)",
+				"image": "(TEXT:\"OrangeHRM\")",
+				"handlerLine": 22,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-13 14:24:36.995 +0530",
+				"message": "Assertion Succeeded: OrangeHRM login page not loaded(true: ImageFound(Text:\"OrangeHRM\"))",
+				"scriptName": "ApplicationHandlers.script",
+				"handlerLine": 22,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-13 14:24:38.467 +0530",
+				"scriptName": "ApplicationHandlers.script",
+				"message": "found at (586, 472)",
+				"image": "(TEXT:\"Username\")",
+				"handlerLine": 5,
+				"identifier": "waitfor"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-13 14:24:38.719 +0530",
+				"scriptName": "ApplicationHandlers.script",
+				"image": "LoginScreen.png",
+				"handlerLine": 7,
+				"identifier": "capturescreen"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-13 14:24:41.385 +0530",
+				"scriptName": "ApplicationHandlers.script",
+				"message": "found 2 images",
+				"image": "(TEXT:\"Username\")",
+				"handlerLine": 12,
+				"identifier": "EveryImageLocation"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-13 14:24:45.040 +0530",
+				"scriptName": "ApplicationHandlers.script",
+				"message": "found 3 images",
+				"image": "(TEXT:\"Username\")",
+				"handlerLine": 15,
+				"identifier": "EveryImageLocation"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-13 14:24:47.825 +0530",
+				"scriptName": "ApplicationHandlers.script",
+				"message": "found 2 images",
+				"image": "(TEXT:\"Username\")",
+				"handlerLine": 17,
+				"identifier": "EveryImageLocation"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-13 14:24:47.852 +0530",
+				"message": "Username field locations not detected",
+				"scriptName": "ApplicationHandlers.script",
+				"handlerLine": 18,
+				"identifier": "LogError"
+			},
+		{
+				"handlerName": "on_validatepage",
+				"timestamp": "2026-11-13 14:25:16.776 +0530",
+				"scriptName": "CommonUtilities.script",
+				"message": "Unable To Find Any Image On Screen \"(TEXT:\"Dashboard\")\" within 20.00 seconds. Text not found.",
+				"image": "(TEXT:\"Dashboard\")",
+				"handlerLine": 3,
+				"identifier": "Exception"
+			},
+		{
+				"handlerName": "on_mainworkflow",
+				"timestamp": "2026-11-13 14:25:16.875 +0530",
+				"message": "Workflow failed at: Admin Login",
+				"scriptName": "MainWorkFlow.script",
+				"handlerLine": 82,
+				"identifier": "LogError"
+			},
+		{
+				"handlerName": "on_mainworkflow",
+				"timestamp": "2026-11-13 14:25:16.883 +0530",
+				"message": "Runtime Error at line 3: Image Not Found - WaitFor Error - Unable To Find Any Image On Screen \"(TEXT:\"Dashboard\")\" within 20.00 seconds. Text not found.",
+				"scriptName": "MainWorkFlow.script",
+				"handlerLine": 83,
+				"identifier": "LogError"
+			},
+		{
+				"message": "(Duration:\"71.846\", Errors:\"3\", Exceptions:\"1\", StartTime:\"2026-11-13 14:24:05 +0530\", Successes:\"3\", TestCase:\"MainWorkFlow.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-13 14:25:16.928 +0530"
+			},
+		{
+				"image": "Screen_Error.png",
+				"message": "Script Error: Number of Errors logged: 3 -- Execution Time 0:01:11 MainWorkFlow.script",
+				"identifier": "FAILURE",
+				"timestamp": "2026-11-13 14:25:17.080 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-13 14:24:05.080 +0530"
+}

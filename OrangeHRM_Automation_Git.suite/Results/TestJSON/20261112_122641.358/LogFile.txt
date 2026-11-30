@@ -1,0 +1,3 @@
+﻿2026-11-12 12:26:41.374 +0530	START		Running TestJSON.script
+2026-11-12 12:26:41.519 +0530	EndTestCase		(Duration:"0.145", Errors:"1", Exceptions:"0", StartTime:"2026-11-12 12:26:41 +0530", Successes:"0", TestCase:"TestJSON.script", Warnings:"0")
+2026-11-12 12:26:41.807 +0530	FAILURE	Screen_Error.png	STUnknownMessage: ERROR: No Such Function: 'resourepath' -- Execution Time 0:00:00 TestJSON.script

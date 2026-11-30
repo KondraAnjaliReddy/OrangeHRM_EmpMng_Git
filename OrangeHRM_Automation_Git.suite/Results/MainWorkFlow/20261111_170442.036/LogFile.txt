@@ -1,0 +1,24 @@
+﻿2026-11-11 17:04:42.045 +0530	START		Running MainWorkFlow.script
+2026-11-11 17:04:42.272 +0530	typetext		[windowsAltKey][F4]	4	on_launchapplication	LaunchApplication.script
+2026-11-11 17:04:44.332 +0530	typetext		[windowsKey]r	8	on_launchapplication	LaunchApplication.script
+2026-11-11 17:04:48.316 +0530	typetext		chrome --incognito  https://opensource-demo.orangehrmlive.com/	12	on_launchapplication	LaunchApplication.script
+2026-11-11 17:04:49.063 +0530	typetext		[return]	13	on_launchapplication	LaunchApplication.script
+2026-11-11 17:05:08.117 +0530	waitfor	(TEXT:"Username")	found at (586, 472)	16	on_launchapplication	LaunchApplication.script
+2026-11-11 17:05:10.574 +0530	ImageFound	(TEXT:"OrangeHRM")	found at (103, 21)	19	on_launchapplication	LaunchApplication.script
+2026-11-11 17:05:10.577 +0530	LogSuccess		Assertion Succeeded: OrangeHRM login page not loaded(true: ImageFound(Text:"OrangeHRM"))	19	on_launchapplication	LaunchApplication.script
+2026-11-11 17:05:12.406 +0530	waitfor	(TEXT:"Username")	found at (586, 472)	5	on_login	Login.script
+2026-11-11 17:05:12.668 +0530	capturescreen	LoginScreen.png		7	on_login	Login.script
+2026-11-11 17:05:15.762 +0530	EveryImageLocation	(TEXT:"Username")	found 2 images	9	on_login	Login.script
+2026-11-11 17:05:19.354 +0530	EveryImageLocation	(TEXT:"Username")	found 2 images	11	on_login	Login.script
+2026-11-11 17:05:23.320 +0530	EveryImageLocation	(TEXT:"Username")	found 3 images	11	on_login	Login.script
+2026-11-11 17:05:26.077 +0530	EveryImageLocation	(TEXT:"Username")	found 2 images	13	on_login	Login.script
+2026-11-11 17:05:26.214 +0530	click		at current mouse point (1786, 794)	14	on_login	Login.script
+2026-11-11 17:05:27.083 +0530	typetext		Admin	15	on_login	Login.script
+2026-11-11 17:05:28.117 +0530	waitfor	(TEXT:"Password")	found at (572, 643)	17	on_login	Login.script
+2026-11-11 17:05:30.516 +0530	EveryImageLocation	(TEXT:"Password")	found 4 images	18	on_login	Login.script
+2026-11-11 17:05:32.873 +0530	EveryImageLocation	(TEXT:"Password")	found 4 images	22	on_login	Login.script
+2026-11-11 17:05:33.006 +0530	click		at (560, 680)	23	on_login	Login.script
+2026-11-11 17:05:33.967 +0530	typetext		admin123	24	on_login	Login.script
+2026-11-11 17:05:34.790 +0530	click		at (773, 780)	26	on_login	Login.script
+2026-11-11 17:08:33.008 +0530	EndTestCase		(Duration:"230.954", Errors:"1", Exceptions:"0", StartTime:"2026-11-11 17:04:42 +0530", Successes:"1", TestCase:"MainWorkFlow.script", Warnings:"0")
+2026-11-11 17:08:33.020 +0530	ABORTED		Execution Time 0:03:50 MainWorkFlow.script

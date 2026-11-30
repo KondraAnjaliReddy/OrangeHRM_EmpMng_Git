@@ -1,0 +1,44 @@
+{
+	"entries": [
+		{
+				"message": "Running MainWorkFlow.script",
+				"identifier": "START",
+				"timestamp": "2026-11-13 14:21:34.179 +0530"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-13 14:21:34.645 +0530",
+				"message": "Remote Connection Unavailable",
+				"scriptName": "ApplicationHandlers.script",
+				"handlerLine": 4,
+				"identifier": "Exception"
+			},
+		{
+				"handlerName": "on_mainworkflow",
+				"timestamp": "2026-11-13 14:21:34.676 +0530",
+				"message": "Workflow failed at: Launch Application",
+				"scriptName": "MainWorkFlow.script",
+				"handlerLine": 82,
+				"identifier": "LogError"
+			},
+		{
+				"handlerName": "on_mainworkflow",
+				"timestamp": "2026-11-13 14:21:34.684 +0530",
+				"message": "Runtime Error at line 4: No Remote Connection - typetext Error - Remote Connection Unavailable",
+				"scriptName": "MainWorkFlow.script",
+				"handlerLine": 83,
+				"identifier": "LogError"
+			},
+		{
+				"message": "(Duration:\"0.531\", Errors:\"2\", Exceptions:\"1\", StartTime:\"2026-11-13 14:21:34 +0530\", Successes:\"0\", TestCase:\"MainWorkFlow.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-13 14:21:34.718 +0530"
+			},
+		{
+				"message": "Script Error: Number of Errors logged: 2 -- Execution Time 0:00:00 MainWorkFlow.script",
+				"identifier": "FAILURE",
+				"timestamp": "2026-11-13 14:21:34.780 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-13 14:21:34.187 +0530"
+}

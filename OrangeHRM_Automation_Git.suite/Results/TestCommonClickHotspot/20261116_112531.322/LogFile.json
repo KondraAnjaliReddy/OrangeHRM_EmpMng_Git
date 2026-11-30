@@ -1,0 +1,21 @@
+{
+	"entries": [
+		{
+				"message": "Running TestCommonClick.script",
+				"identifier": "START",
+				"timestamp": "2026-11-16 11:25:31.331 +0530"
+			},
+		{
+				"message": "(Duration:\"0.141\", Errors:\"1\", Exceptions:\"0\", StartTime:\"2026-11-16 11:25:31 +0530\", Successes:\"0\", TestCase:\"TestCommonClick.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-16 11:25:31.485 +0530"
+			},
+		{
+				"image": "Screen_Error.png",
+				"message": "STUnknownMessage: ERROR: No Such Command: 'commonclick' -- Execution Time 0:00:00 TestCommonClick.script",
+				"identifier": "FAILURE",
+				"timestamp": "2026-11-16 11:25:31.756 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-16 11:25:31.339 +0530"
+}

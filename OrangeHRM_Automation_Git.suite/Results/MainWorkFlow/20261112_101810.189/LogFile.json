@@ -1,0 +1,37 @@
+{
+	"entries": [
+		{
+				"message": "Running MainWorkFlow.script",
+				"identifier": "START",
+				"timestamp": "2026-11-12 10:18:10.201 +0530"
+			},
+		{
+				"handlerName": "on_mainworkflow",
+				"timestamp": "2026-11-12 10:18:10.341 +0530",
+				"message": "Workflow failed at: Launch Application",
+				"scriptName": "MainWorkFlow.script",
+				"handlerLine": 62,
+				"identifier": "LogError"
+			},
+		{
+				"handlerName": "on_mainworkflow",
+				"timestamp": "2026-11-12 10:18:10.348 +0530",
+				"message": "Runtime Error at line 18: STUnknownMessage - ERROR: No Such Command: 'launchapplication'",
+				"scriptName": "MainWorkFlow.script",
+				"handlerLine": 63,
+				"identifier": "LogError"
+			},
+		{
+				"message": "(Duration:\"0.178\", Errors:\"2\", Exceptions:\"0\", StartTime:\"2026-11-12 10:18:10 +0530\", Successes:\"0\", TestCase:\"MainWorkFlow.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-12 10:18:10.383 +0530"
+			},
+		{
+				"image": "Screen_Error.png",
+				"message": "Script Error: Number of Errors logged: 2 -- Execution Time 0:00:00 MainWorkFlow.script",
+				"identifier": "FAILURE",
+				"timestamp": "2026-11-12 10:18:10.605 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-12 10:18:10.203 +0530"
+}

@@ -1,0 +1,20 @@
+﻿2026-11-11 14:15:02.159 +0530	START		Running MainWorkFlow.script
+2026-11-11 14:15:02.449 +0530	typetext		[windowsAltKey][F4]	4	on_launchapplication	LaunchApplication.script
+2026-11-11 14:15:04.547 +0530	typetext		[windowsKey]r	8	on_launchapplication	LaunchApplication.script
+2026-11-11 14:15:08.537 +0530	typetext		chrome --incognito  https://opensource-demo.orangehrmlive.com/	12	on_launchapplication	LaunchApplication.script
+2026-11-11 14:15:09.271 +0530	typetext		[return]	13	on_launchapplication	LaunchApplication.script
+2026-11-11 14:15:24.606 +0530	waitfor	(TEXT:"Username")	found at (586, 472)	16	on_launchapplication	LaunchApplication.script
+2026-11-11 14:15:25.754 +0530	ImageFound	(TEXT:"OrangeHRM")	found at (103, 21)	19	on_launchapplication	LaunchApplication.script
+2026-11-11 14:15:25.757 +0530	LogSuccess		Assertion Succeeded: OrangeHRM login page not loaded(true: ImageFound(Text:"OrangeHRM"))	19	on_launchapplication	LaunchApplication.script
+2026-11-11 14:15:27.203 +0530	waitfor	(TEXT:"Username")	found at (586, 472)	5	on_login	Login.script
+2026-11-11 14:15:27.423 +0530	capturescreen	LoginScreen.png		7	on_login	Login.script
+2026-11-11 14:15:30.546 +0530	EveryImageLocation	(TEXT:"Username")	found 2 images	9	on_login	Login.script
+2026-11-11 14:15:34.345 +0530	EveryImageLocation	(TEXT:"Username")	found 2 images	11	on_login	Login.script
+2026-11-11 14:15:38.050 +0530	EveryImageLocation	(TEXT:"Username")	found 3 images	11	on_login	Login.script
+2026-11-11 14:15:40.845 +0530	EveryImageLocation	(TEXT:"Username")	found 2 images	13	on_login	Login.script
+2026-11-11 14:15:40.987 +0530	click		at current mouse point (773, 780)	14	on_login	Login.script
+2026-11-11 14:15:41.858 +0530	typetext		Admin	15	on_login	Login.script
+2026-11-11 14:15:43.404 +0530	waitfor	(TEXT:"Password")	found at (585, 474)	17	on_login	Login.script
+2026-11-11 14:15:44.383 +0530	Exception		Searching For Image: OCR Error: Operation was aborted	18	on_login	Login.script
+2026-11-11 14:15:44.420 +0530	EndTestCase		(Duration:"42.258", Errors:"1", Exceptions:"1", StartTime:"2026-11-11 14:15:02 +0530", Successes:"1", TestCase:"MainWorkFlow.script", Warnings:"0")
+2026-11-11 14:15:44.430 +0530	ABORTED		Execution Time 0:00:42 MainWorkFlow.script

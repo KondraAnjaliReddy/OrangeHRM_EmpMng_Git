@@ -1,0 +1,45 @@
+{
+	"entries": [
+		{
+				"message": "Running TestCommonClickHotspot.script",
+				"identifier": "START",
+				"timestamp": "2026-11-16 11:32:57.727 +0530"
+			},
+		{
+				"handlerName": "on_commonclick",
+				"timestamp": "2026-11-16 11:33:00.531 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (733, 352)",
+				"image": "(TEXT:\"Employee ID\")",
+				"handlerLine": 2,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_testcommonclickhotspot",
+				"timestamp": "2026-11-16 11:33:01.324 +0530",
+				"message": "123",
+				"scriptName": "TestCommonClickHotspot.script",
+				"handlerLine": 5,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_testcommonclickhotspot",
+				"timestamp": "2026-11-16 11:33:01.326 +0530",
+				"message": "CommonClick with HotSpot tested successfully",
+				"scriptName": "TestCommonClickHotspot.script",
+				"handlerLine": 7,
+				"identifier": "Log"
+			},
+		{
+				"message": "(Duration:\"3.661\", Errors:\"0\", Exceptions:\"0\", StartTime:\"2026-11-16 11:32:57 +0530\", Successes:\"1\", TestCase:\"TestCommonClickHotspot.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-16 11:33:01.395 +0530"
+			},
+		{
+				"message": "Execution Time 0:00:03 TestCommonClickHotspot.script",
+				"identifier": "SUCCESS",
+				"timestamp": "2026-11-16 11:33:01.524 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-16 11:32:57.731 +0530"
+}

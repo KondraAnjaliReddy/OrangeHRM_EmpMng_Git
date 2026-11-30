@@ -1,0 +1,50 @@
+{
+	"originalcapturelocation": [
+		259,
+		113,
+		22,
+		37
+	],
+	"lastmodifieddate": 1795063512.131,
+	"createddate": 1794561131.392,
+	"name": "Postman",
+	"lastfounddate": 1795001379.3559999,
+	"ocrcapturestring": "/",
+	"lastfoundlocation": [
+		259,
+		113,
+		22,
+		37
+	],
+	"testlocationdata": [
+		{
+				"connectionportnum": 52934,
+				"deleted": true,
+				"properties": {
+					"CropRectangle": "[0,0,0,0]",
+					"Rotate": 0,
+					"Scale": "    1",
+					"HotSpot": "[11,18]",
+					"Tolerance": "_45",
+					"Discrepancy": "_0",
+					"SearchType": "Tolerant of Background"
+				},
+				"sutinfo": {
+					"epgw_path": "C:\\Program Files\\Eggplant\\Eggplant.app\\Resources\\epgw\\x64\\bin\\epgw.exe",
+					"Type": "Single System"
+				},
+				"name": "Postman.png",
+				"connectionname": "Single System",
+				"type": 1,
+				"connectionserverid": "127.0.0.1",
+				"capturerect": [
+					259,
+					113,
+					22,
+					37
+				],
+				"connectiontype": "Single System",
+				"capturedocrtext": "/"
+			}
+	]
+}

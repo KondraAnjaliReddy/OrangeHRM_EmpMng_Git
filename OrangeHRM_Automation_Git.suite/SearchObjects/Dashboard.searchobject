@@ -1,0 +1,50 @@
+{
+	"originalcapturelocation": [
+		288,
+		102,
+		99,
+		41
+	],
+	"lastmodifieddate": 1793791975.2150002,
+	"createddate": 1793698939.1210001,
+	"name": "Dashboard",
+	"lastfounddate": 1793768623.052,
+	"ocrcapturestring": "Dashboard",
+	"lastfoundlocation": [
+		288,
+		102,
+		99,
+		41
+	],
+	"testlocationdata": [
+		{
+				"connectionportnum": 60849,
+				"deleted": true,
+				"properties": {
+					"CropRectangle": "[0,0,0,0]",
+					"Rotate": 0,
+					"Scale": "    1",
+					"HotSpot": "[49,20]",
+					"Tolerance": "_72",
+					"Discrepancy": "_0",
+					"SearchType": "Smoothed for Text"
+				},
+				"sutinfo": {
+					"Type": "Single System",
+					"epgw_path": "C:\\Program Files\\Eggplant\\Eggplant.app\\Resources\\epgw\\x64\\bin\\epgw.exe"
+				},
+				"name": "Dashboard.png",
+				"connectionname": "Single System",
+				"type": 1,
+				"connectionserverid": "127.0.0.1",
+				"capturerect": [
+					288,
+					102,
+					99,
+					41
+				],
+				"connectiontype": "Single System",
+				"capturedocrtext": "Dashboard"
+			}
+	]
+}

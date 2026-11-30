@@ -1,0 +1,120 @@
+{
+	"entries": [
+		{
+				"message": "Running MainWorkFlow.script",
+				"identifier": "START",
+				"timestamp": "2026-11-03 16:06:24.142 +0530"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-03 16:06:24.315 +0530",
+				"message": "[windowsKey]r",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 4,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-03 16:06:28.022 +0530",
+				"message": "chrome https://opensource-demo.orangehrmlive.com/",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 8,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-03 16:06:28.771 +0530",
+				"message": "[return]",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 9,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-03 16:06:39.423 +0530",
+				"scriptName": "LaunchApplication.script",
+				"message": "found at (770, 596)",
+				"image": "Username",
+				"handlerLine": 16,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-03 16:06:39.428 +0530",
+				"message": "Assertion Succeeded: OrangeHRM login page not loaded(true: ImageFound(\"Username\"))",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 16,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-03 16:06:39.759 +0530",
+				"scriptName": "Login.script",
+				"message": "at (770, 596)",
+				"image": "Username",
+				"handlerLine": 2,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-03 16:06:40.635 +0530",
+				"message": "Admin",
+				"scriptName": "Login.script",
+				"handlerLine": 3,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-03 16:06:41.598 +0530",
+				"scriptName": "Login.script",
+				"message": "at (763, 678)",
+				"image": "Password",
+				"handlerLine": 5,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-03 16:06:42.562 +0530",
+				"message": "admin123",
+				"scriptName": "Login.script",
+				"handlerLine": 6,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-03 16:06:43.553 +0530",
+				"scriptName": "Login.script",
+				"message": "at (768, 757)",
+				"image": "Login",
+				"handlerLine": 8,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-03 16:06:47.822 +0530",
+				"scriptName": "Login.script",
+				"message": "Unable to Find Image Dashboard",
+				"image": "Dashboard",
+				"handlerLine": 10,
+				"identifier": "ImageFound"
+			},
+		{
+				"message": "(Duration:\"23.718\", Errors:\"1\", Exceptions:\"0\", StartTime:\"2026-11-03 16:06:24 +0530\", Successes:\"1\", TestCase:\"MainWorkFlow.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-03 16:06:47.868 +0530"
+			},
+		{
+				"image": "C:/Users/anjali.kondra/OneDrive - Ideabytes/Desktop/Eggplant/OrangeHRM_Automation.suite/Results/MainWorkFlow/20261103_160624.131/Screen_Error.png",
+				"message": "CapturedErrorScreenshot",
+				"identifier": "Error Screen",
+				"timestamp": "2026-11-03 16:06:48.176 +0530"
+			},
+		{
+				"image": "Screen_Error.png",
+				"message": "AssertionFailed: Login Failed(false: ImageFound(\"Dashboard\")) -- Execution Time 0:00:23 MainWorkFlow.script",
+				"identifier": "FAILURE",
+				"timestamp": "2026-11-03 16:06:48.184 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-03 16:06:24.146 +0530"
+}

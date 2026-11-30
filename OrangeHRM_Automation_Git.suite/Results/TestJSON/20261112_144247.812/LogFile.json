@@ -1,0 +1,100 @@
+{
+	"entries": [
+		{
+				"message": "Running TestJSON.script",
+				"identifier": "START",
+				"timestamp": "2026-11-12 14:42:47.831 +0530"
+			},
+		{
+				"handlerName": "on_testjson",
+				"timestamp": "2026-11-12 14:42:48.177 +0530",
+				"message": "Admin",
+				"scriptName": "TestJSON.script",
+				"handlerLine": 27,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_testjson",
+				"timestamp": "2026-11-12 14:42:48.187 +0530",
+				"message": "admin123",
+				"scriptName": "TestJSON.script",
+				"handlerLine": 28,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_testjson",
+				"timestamp": "2026-11-12 14:42:48.195 +0530",
+				"message": "Rohith",
+				"scriptName": "TestJSON.script",
+				"handlerLine": 29,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_testjson",
+				"timestamp": "2026-11-12 14:42:48.201 +0530",
+				"message": "ORH-UPDATED-001",
+				"scriptName": "TestJSON.script",
+				"handlerLine": 30,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_testjson",
+				"timestamp": "2026-11-12 14:42:48.210 +0530",
+				"message": "Indian",
+				"scriptName": "TestJSON.script",
+				"handlerLine": 31,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_testjson",
+				"timestamp": "2026-11-12 14:42:48.225 +0530",
+				"message": "Male",
+				"scriptName": "TestJSON.script",
+				"handlerLine": 32,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_testjson",
+				"timestamp": "2026-11-12 14:42:48.239 +0530",
+				"message": "2026-11-25",
+				"scriptName": "TestJSON.script",
+				"handlerLine": 33,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_testjson",
+				"timestamp": "2026-11-12 14:42:48.250 +0530",
+				"message": "Half Day - Morning",
+				"scriptName": "TestJSON.script",
+				"handlerLine": 34,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_testjson",
+				"timestamp": "2026-11-12 14:42:48.262 +0530",
+				"message": "leaveToData",
+				"scriptName": "TestJSON.script",
+				"handlerLine": 35,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_testjson",
+				"timestamp": "2026-11-12 14:42:48.275 +0530",
+				"message": "Leave request for testing purposes",
+				"scriptName": "TestJSON.script",
+				"handlerLine": 36,
+				"identifier": "Log"
+			},
+		{
+				"message": "(Duration:\"0.479\", Errors:\"0\", Exceptions:\"0\", StartTime:\"2026-11-12 14:42:47 +0530\", Successes:\"1\", TestCase:\"TestJSON.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-12 14:42:48.317 +0530"
+			},
+		{
+				"message": "Execution Time 0:00:00 TestJSON.script",
+				"identifier": "SUCCESS",
+				"timestamp": "2026-11-12 14:42:48.432 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-12 14:42:47.836 +0530"
+}

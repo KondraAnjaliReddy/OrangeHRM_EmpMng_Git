@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="MainScript_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-19 11:21:30.920 +0530"
+ tests="1"  failures="2" errors="1" time="7.572000">
+  <properties>
+   <property name="RunDate" value="2026-11-19 11:21:30.920 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="MainScript.script" assertions="2" status="error"  time="7.546">
+    <failure type="LogError" message="LaunchApplication failed: ERROR: &apos;imagefound&apos; was called as a Command, but is only available as a Function" />
+    <failure type="FAILURE" message="STUnknownMessage: ERROR: &apos;imagefound&apos; was called as a Command, but is only available as a Function -- Execution Time 0:00:07 MainScript.script" />
+    <error type="Throw" message="STUnknownMessage - ERROR: &apos;imagefound&apos; was called as a Command, but is only available as a Function" />
+  </testcase>
+ </testsuite>
+</testsuites>

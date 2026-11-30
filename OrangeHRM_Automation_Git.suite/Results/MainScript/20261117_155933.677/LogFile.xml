@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="MainScript_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-17 15:59:33.677 +0530"
+ tests="1"  failures="3" errors="0" time="436.336000">
+  <properties>
+   <property name="RunDate" value="2026-11-17 15:59:33.677 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="MainScript.script" assertions="14" status="failure"  time="436.319">
+    <failure type="LogError" message="E2E workflow failed" />
+    <failure type="LogError" message="Runtime Error at line 46 (line 47 of script): STInvalidParameters - Function readtext should be called with between 1 and 5 parameters" />
+    <failure type="FAILURE" message="Script Error: Number of Errors logged: 2 -- Execution Time 0:07:16 MainScript.script" />
+  </testcase>
+ </testsuite>
+</testsuites>

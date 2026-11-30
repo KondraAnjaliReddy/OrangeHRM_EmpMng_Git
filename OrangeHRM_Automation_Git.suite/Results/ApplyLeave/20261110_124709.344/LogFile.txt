@@ -1,0 +1,8 @@
+﻿2026-11-10 12:47:09.350 +0530	START		Running ApplyLeave.script
+2026-11-10 12:47:11.072 +0530	click	(TEXT:"Leave")	at (322, 119)	2	on_applyleave	ApplyLeave.script
+2026-11-10 12:47:13.507 +0530	click	(TEXT:"Apply")	at (350, 279)	3	on_applyleave	ApplyLeave.script
+2026-11-10 12:47:15.782 +0530	imagerectangle	(TEXT:"Leave Type")	at [331,310,391,320]	5	on_applyleave	ApplyLeave.script
+2026-11-10 12:47:15.903 +0530	readtext		(331,340,431,380)	6	on_applyleave	ApplyLeave.script
+2026-11-10 12:48:48.337 +0530	Exception	(TEXT:"--Select--")	No Text Found On Screen: "(TEXT:"--Select--")". Text not found.	7	on_applyleave	ApplyLeave.script
+2026-11-10 12:48:48.407 +0530	EndTestCase		(Duration:"99.052", Errors:"1", Exceptions:"1", StartTime:"2026-11-10 12:47:09 +0530", Successes:"0", TestCase:"ApplyLeave.script", Warnings:"0")
+2026-11-10 12:48:48.423 +0530	ABORTED		Execution Time 0:01:39 ApplyLeave.script

@@ -1,0 +1,13 @@
+﻿2026-11-03 14:58:25.108 +0530	START		Running MainWorkflow.script
+2026-11-03 14:58:25.256 +0530	typetext		[windowsKey]r	4	on_launchapplication	LaunchApplication.script
+2026-11-03 14:58:28.791 +0530	typetext		chrome https://opensource-demo.orangehrmlive.com/	8	on_launchapplication	LaunchApplication.script
+2026-11-03 14:58:29.539 +0530	typetext		[return]	9	on_launchapplication	LaunchApplication.script
+2026-11-03 14:58:39.694 +0530	ImageFound	Username	found at (560, 595)	15	on_launchapplication	LaunchApplication.script
+2026-11-03 14:58:39.698 +0530	LogSuccess		Assertion Succeeded: OrangeHRM login page not loaded(true: ImageFound("Username"))	15	on_launchapplication	LaunchApplication.script
+2026-11-03 14:58:39.948 +0530	click	Username	at (560, 595)	2	on_login	Login.script
+2026-11-03 14:58:40.836 +0530	typetext		Admin	3	on_login	Login.script
+2026-11-03 14:58:41.769 +0530	click	Password	at (574, 644)	4	on_login	Login.script
+2026-11-03 14:58:42.732 +0530	typetext		admin123	5	on_login	Login.script
+2026-11-03 14:58:43.712 +0530	click	Login	at (768, 757)	6	on_login	Login.script
+2026-11-03 14:58:43.734 +0530	EndTestCase		(Duration:"18.621", Errors:"0", Exceptions:"0", StartTime:"2026-11-03 14:58:25 +0530", Successes:"1", TestCase:"MainWorkflow.script", Warnings:"0")
+2026-11-03 14:58:43.773 +0530	SUCCESS		Execution Time 0:00:18 MainWorkflow.script

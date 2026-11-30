@@ -1,0 +1,1 @@
+2026-11-10 09:42:11.723 +0530,Failure,0:02:39,1,0,0,20261110_094211.723/LogFile.txt,"","AssertionFailed -- Employee not found(false: ImageFound(Text:firstName, WaitFor:10))",7

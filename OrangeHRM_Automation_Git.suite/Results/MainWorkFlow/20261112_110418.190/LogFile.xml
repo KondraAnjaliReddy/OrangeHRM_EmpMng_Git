@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="MainWorkFlow_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-12 11:04:18.190 +0530"
+ tests="1"  failures="3" errors="1" time="445.171000">
+  <properties>
+   <property name="RunDate" value="2026-11-12 11:04:18.190 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="MainWorkFlow.script" assertions="9" status="error"  time="445.159">
+    <failure type="LogError" message="Workflow failed at: Employee Search" />
+    <failure type="LogError" message="Runtime Error at line 27 (line 155 of script): Image Not Found - WaitFor Error - Unable To Find Any Image On Screen &quot;(TEXT:&quot;Rohith&quot;)&quot; within 10.00 seconds. Text not found." />
+    <failure type="FAILURE" message="Script Error: Number of Errors logged: 2 -- Execution Time 0:07:25 MainWorkFlow.script" />
+    <error type="Exception" message="Unable To Find Any Image On Screen &quot;(TEXT:&quot;Rohith&quot;)&quot; within 10.00 seconds. Text not found." />
+  </testcase>
+ </testsuite>
+</testsuites>

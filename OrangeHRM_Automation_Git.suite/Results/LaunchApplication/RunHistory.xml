@@ -1,0 +1,99 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<runHistory script="LaunchApplication">
+ <run>
+  <RunDate>2026-11-03 14:51:14.744 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>14.425000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>1</Exceptions>
+  <Successes>0</Successes>
+  <LogFile>20261103_145114.744/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>File Not Found -- ImageFound Error - Could Not Open Image: Username_Field</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-03 14:53:00.735 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>14.401000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>1</Exceptions>
+  <Successes>0</Successes>
+  <LogFile>20261103_145300.735/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>File Not Found -- ImageFound Error - Could Not Open Image: Username_Field</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-03 14:53:35.341 +0530</RunDate>
+  <Status>Success</Status>
+  <Duration>15.143000</Duration>
+  <Errors>0</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>1</Successes>
+  <LogFile>20261103_145335.341/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-04 14:11:25.025 +0530</RunDate>
+  <Status>Success</Status>
+  <Duration>21.955000</Duration>
+  <Errors>0</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>1</Successes>
+  <LogFile>20261104_141125.025/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-04 14:12:15.004 +0530</RunDate>
+  <Status>Success</Status>
+  <Duration>13.101000</Duration>
+  <Errors>0</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>1</Successes>
+  <LogFile>20261104_141215.004/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-11 10:44:20.503 +0530</RunDate>
+  <Status>Aborted</Status>
+  <Duration>11.370000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>1</Exceptions>
+  <Successes>0</Successes>
+  <LogFile>20261111_104420.503/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-11 10:45:16.280 +0530</RunDate>
+  <Status>Aborted</Status>
+  <Duration>20.576000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>1</Exceptions>
+  <Successes>0</Successes>
+  <LogFile>20261111_104516.280/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-11 10:45:38.181 +0530</RunDate>
+  <Status>Aborted</Status>
+  <Duration>10.594000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>1</Exceptions>
+  <Successes>0</Successes>
+  <LogFile>20261111_104538.181/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+</runHistory>

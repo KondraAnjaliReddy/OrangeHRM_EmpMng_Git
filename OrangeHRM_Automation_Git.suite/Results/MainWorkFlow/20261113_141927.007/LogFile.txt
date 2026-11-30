@@ -1,0 +1,14 @@
+﻿2026-11-13 14:19:27.013 +0530	START		Running MainWorkFlow.script
+2026-11-13 14:19:27.357 +0530	typetext		[windowsKey]r	4	on_launchapplication	ApplicationHandlers.script
+2026-11-13 14:19:29.005 +0530	waitfor	(TEXT:"Run")	found at (54, 829)	3	on_validatepage	CommonUtilities.script
+2026-11-13 14:19:30.393 +0530	ImageFound	(TEXT:"Run")	found at (54, 829)	5	on_validatepage	CommonUtilities.script
+2026-11-13 14:19:30.397 +0530	LogSuccess		Assertion Succeeded: Run not displayed(true: ImageFound(Text:pageElement))	5	on_validatepage	CommonUtilities.script
+2026-11-13 14:19:31.324 +0530	typetext		taskkill /F /IM chrome.exe[return]	8	on_launchapplication	ApplicationHandlers.script
+2026-11-13 14:19:34.383 +0530	typetext		[windowsKey]r	12	on_launchapplication	ApplicationHandlers.script
+2026-11-13 14:19:35.723 +0530	waitfor	(TEXT:"Run")	found at (54, 829)	3	on_validatepage	CommonUtilities.script
+2026-11-13 14:19:37.140 +0530	ImageFound	(TEXT:"Run")	found at (54, 829)	5	on_validatepage	CommonUtilities.script
+2026-11-13 14:19:37.143 +0530	LogSuccess		Assertion Succeeded: Run not displayed(true: ImageFound(Text:pageElement))	5	on_validatepage	CommonUtilities.script
+2026-11-13 14:19:39.159 +0530	typetext		chrome --incognito  https://opensource-demo.orangehrmlive.com/[return]	16	on_launchapplication	ApplicationHandlers.script
+2026-11-13 14:19:45.097 +0530	Exception		Searching For Image: OCR Error: Operation was aborted	19	on_launchapplication	ApplicationHandlers.script
+2026-11-13 14:19:45.203 +0530	EndTestCase		(Duration:"18.186", Errors:"1", Exceptions:"1", StartTime:"2026-11-13 14:19:27 +0530", Successes:"2", TestCase:"MainWorkFlow.script", Warnings:"0")
+2026-11-13 14:19:45.214 +0530	ABORTED		Execution Time 0:00:18 MainWorkFlow.script

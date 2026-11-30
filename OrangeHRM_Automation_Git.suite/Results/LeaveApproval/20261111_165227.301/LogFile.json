@@ -1,0 +1,172 @@
+{
+	"entries": [
+		{
+				"message": "Running LeaveApproval.script",
+				"identifier": "START",
+				"timestamp": "2026-11-11 16:52:27.309 +0530"
+			},
+		{
+				"handlerName": "on_leaveapproval",
+				"timestamp": "2026-11-11 16:52:30.260 +0530",
+				"scriptName": "LeaveApproval.script",
+				"message": "at (831, 178)",
+				"image": "(TEXT:\"Leave List\")",
+				"handlerLine": 7,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_leaveapproval",
+				"timestamp": "2026-11-11 16:52:34.145 +0530",
+				"scriptName": "LeaveApproval.script",
+				"message": "at (351, 352)",
+				"image": "(TEXT:\"From Date\")",
+				"handlerLine": 10,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_leaveapproval",
+				"timestamp": "2026-11-11 16:52:34.914 +0530",
+				"message": "[controlKey]a[backspace]",
+				"scriptName": "LeaveApproval.script",
+				"handlerLine": 11,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_leaveapproval",
+				"timestamp": "2026-11-11 16:52:35.937 +0530",
+				"message": "2026-11-25",
+				"scriptName": "LeaveApproval.script",
+				"handlerLine": 12,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_leaveapproval",
+				"timestamp": "2026-11-11 16:52:40.153 +0530",
+				"scriptName": "LeaveApproval.script",
+				"message": "at (732, 352)",
+				"image": "(TEXT:\"To Date\")",
+				"handlerLine": 16,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_leaveapproval",
+				"timestamp": "2026-11-11 16:52:40.942 +0530",
+				"message": "[controlKey]a[backspace]",
+				"scriptName": "LeaveApproval.script",
+				"handlerLine": 17,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_leaveapproval",
+				"timestamp": "2026-11-11 16:52:41.969 +0530",
+				"message": "2026-11-25",
+				"scriptName": "LeaveApproval.script",
+				"handlerLine": 19,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_leaveapproval",
+				"timestamp": "2026-11-11 16:52:43.303 +0530",
+				"scriptName": "LeaveApproval.script",
+				"message": "at (1497, 352)",
+				"image": "(TEXT:\"Leave Type\")",
+				"handlerLine": 24,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_leaveapproval",
+				"timestamp": "2026-11-11 16:52:43.448 +0530",
+				"message": "at (1497, 352)",
+				"scriptName": "LeaveApproval.script",
+				"handlerLine": 26,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_leaveapproval",
+				"timestamp": "2026-11-11 16:52:47.068 +0530",
+				"scriptName": "LeaveApproval.script",
+				"message": "Unable to Find Image (TEXT:\"selectedLeaveType\"). Text not found.",
+				"image": "(TEXT:\"selectedLeaveType\")",
+				"handlerLine": 31,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_leaveapproval",
+				"timestamp": "2026-11-11 16:52:47.090 +0530",
+				"message": "moved 1",
+				"scriptName": "LeaveApproval.script",
+				"handlerLine": 36,
+				"identifier": "scrollwheeldown"
+			},
+		{
+				"handlerName": "on_leaveapproval",
+				"timestamp": "2026-11-11 16:52:50.597 +0530",
+				"scriptName": "LeaveApproval.script",
+				"message": "Unable to Find Image (TEXT:\"selectedLeaveType\"). Text not found.",
+				"image": "(TEXT:\"selectedLeaveType\")",
+				"handlerLine": 31,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_leaveapproval",
+				"timestamp": "2026-11-11 16:52:50.606 +0530",
+				"message": "moved 1",
+				"scriptName": "LeaveApproval.script",
+				"handlerLine": 36,
+				"identifier": "scrollwheeldown"
+			},
+		{
+				"handlerName": "on_leaveapproval",
+				"timestamp": "2026-11-11 16:52:54.359 +0530",
+				"scriptName": "LeaveApproval.script",
+				"message": "Unable to Find Image (TEXT:\"selectedLeaveType\"). Text not found.",
+				"image": "(TEXT:\"selectedLeaveType\")",
+				"handlerLine": 31,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_leaveapproval",
+				"timestamp": "2026-11-11 16:52:54.370 +0530",
+				"message": "moved 1",
+				"scriptName": "LeaveApproval.script",
+				"handlerLine": 36,
+				"identifier": "scrollwheeldown"
+			},
+		{
+				"handlerName": "on_leaveapproval",
+				"timestamp": "2026-11-11 16:52:57.946 +0530",
+				"scriptName": "LeaveApproval.script",
+				"message": "Unable to Find Image (TEXT:\"selectedLeaveType\"). Text not found.",
+				"image": "(TEXT:\"selectedLeaveType\")",
+				"handlerLine": 31,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_leaveapproval",
+				"timestamp": "2026-11-11 16:52:57.956 +0530",
+				"message": "moved 1",
+				"scriptName": "LeaveApproval.script",
+				"handlerLine": 36,
+				"identifier": "scrollwheeldown"
+			},
+		{
+				"handlerName": "on_leaveapproval",
+				"timestamp": "2026-11-11 16:53:00.643 +0530",
+				"message": "Searching For Image: OCR Error: Operation was aborted",
+				"scriptName": "LeaveApproval.script",
+				"handlerLine": 31,
+				"identifier": "Exception"
+			},
+		{
+				"message": "(Duration:\"33.361\", Errors:\"1\", Exceptions:\"1\", StartTime:\"2026-11-11 16:52:27 +0530\", Successes:\"0\", TestCase:\"LeaveApproval.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-11 16:53:00.677 +0530"
+			},
+		{
+				"message": "Execution Time 0:00:33 LeaveApproval.script",
+				"identifier": "ABORTED",
+				"timestamp": "2026-11-11 16:53:00.687 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-11 16:52:27.312 +0530"
+}

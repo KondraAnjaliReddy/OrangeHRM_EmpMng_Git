@@ -1,0 +1,42 @@
+﻿2026-11-04 15:34:23.269 +0530	START		Running MainWorkFlow.script
+2026-11-04 15:34:23.728 +0530	typetext		[windowsAltKey][F4]	3	on_launchapplication	LaunchApplication.script
+2026-11-04 15:34:25.780 +0530	typetext		[windowsKey]r	7	on_launchapplication	LaunchApplication.script
+2026-11-04 15:34:29.723 +0530	typetext		chrome --incognito https://opensource-demo.orangehrmlive.com/	11	on_launchapplication	LaunchApplication.script
+2026-11-04 15:34:30.469 +0530	typetext		[return]	12	on_launchapplication	LaunchApplication.script
+2026-11-04 15:34:54.632 +0530	waitfor	(TEXT:"Username")	found at (586, 495)	15	on_launchapplication	LaunchApplication.script
+2026-11-04 15:34:55.473 +0530	ImageFound	(TEXT:"Username")	found at (586, 495)	18	on_launchapplication	LaunchApplication.script
+2026-11-04 15:34:55.476 +0530	LogSuccess		Assertion Succeeded: OrangeHRM login page not loaded(true: ImageFound(Text:"Username"))	18	on_launchapplication	LaunchApplication.script
+2026-11-04 15:34:57.399 +0530	EveryImageLocation	(TEXT:"Username")	found 3 images	3	on_login	Login.script
+2026-11-04 15:34:57.519 +0530	click		at (561, 617)	4	on_login	Login.script
+2026-11-04 15:34:58.394 +0530	typetext		Admin	5	on_login	Login.script
+2026-11-04 15:35:00.808 +0530	EveryImageLocation	(TEXT:"Password")	found 4 images	7	on_login	Login.script
+2026-11-04 15:35:00.919 +0530	click		at (560, 703)	8	on_login	Login.script
+2026-11-04 15:35:01.878 +0530	typetext		admin123	9	on_login	Login.script
+2026-11-04 15:35:02.703 +0530	click		at (773, 780)	11	on_login	Login.script
+2026-11-04 15:35:07.575 +0530	waitfor	(TEXT:"Dashboard")	found at (528, 62)	13	on_login	Login.script
+2026-11-04 15:35:10.836 +0530	ImageFound	(TEXT:"Dashboard")	found at (528, 62)	15	on_login	Login.script
+2026-11-04 15:35:10.842 +0530	LogSuccess		Assertion Succeeded: Login Failed(true: ImageFound(Text:"Dashboard"))	15	on_login	Login.script
+2026-11-04 15:35:13.533 +0530	click	(TEXT:"PIM")	at (72, 301)	3	on_pimnavigation	PIMNavigation.script
+2026-11-04 15:35:23.572 +0530	ImageFound	(TEXT:"Records Found")	found at (425, 684)	4	on_pimnavigation	PIMNavigation.script
+2026-11-04 15:35:23.579 +0530	LogSuccess		Assertion Succeeded: (true: ImageFound(text:"Records Found", waitFor:10))	4	on_pimnavigation	PIMNavigation.script
+2026-11-04 15:35:25.972 +0530	click	(TEXT:"Add")	at (569, 178)	3	on_addemployee	AddEmployee.script
+2026-11-04 15:35:28.134 +0530	ImageFound	(TEXT:"Add Employee")	found at (597, 179)	4	on_addemployee	AddEmployee.script
+2026-11-04 15:35:28.137 +0530	LogSuccess		Assertion Succeeded: (true: ImageFound(Text:"Add Employee", WaitFor:5))	4	on_addemployee	AddEmployee.script
+2026-11-04 15:35:30.391 +0530	click	(TEXT:"First Name")	at (769, 357)	7	on_addemployee	AddEmployee.script
+2026-11-04 15:35:31.305 +0530	typetext		Anjali	8	on_addemployee	AddEmployee.script
+2026-11-04 15:35:34.360 +0530	click	(TEXT:"Middle Name")	at (1143, 357)	10	on_addemployee	AddEmployee.script
+2026-11-04 15:35:35.236 +0530	typetext		Reddy	11	on_addemployee	AddEmployee.script
+2026-11-04 15:35:38.259 +0530	click	(TEXT:"Last Name")	at (1504, 357)	13	on_addemployee	AddEmployee.script
+2026-11-04 15:35:39.165 +0530	typetext		Kondra	14	on_addemployee	AddEmployee.script
+2026-11-04 15:35:39.915 +0530	readtext		(729,426,784,456)	17	on_addemployee	AddEmployee.script
+2026-11-04 15:35:39.919 +0530	Log		0380	18	on_addemployee	AddEmployee.script
+2026-11-04 15:35:39.923 +0530	Log		381	20	on_addemployee	AddEmployee.script
+2026-11-04 15:35:42.166 +0530	click	(TEXT:"Employee ID")	at (752, 440)	22	on_addemployee	AddEmployee.script
+2026-11-04 15:35:42.955 +0530	typetext		[controlKey]ac	23	on_addemployee	AddEmployee.script
+2026-11-04 15:35:43.266 +0530	Log		0380	24	on_addemployee	AddEmployee.script
+2026-11-04 15:35:43.719 +0530	typetext		[controlKey]a	26	on_addemployee	AddEmployee.script
+2026-11-04 15:35:44.462 +0530	typetext		[backspace]	27	on_addemployee	AddEmployee.script
+2026-11-04 15:35:46.448 +0530	typetext		0380	28	on_addemployee	AddEmployee.script
+2026-11-04 15:37:00.046 +0530	Exception	LoginCredentialsBtn	No Image Found On Screen: "LoginCredentialsBtn"	31	on_addemployee	AddEmployee.script
+2026-11-04 15:37:00.218 +0530	EndTestCase		(Duration:"156.934", Errors:"1", Exceptions:"1", StartTime:"2026-11-04 15:34:23 +0530", Successes:"4", TestCase:"MainWorkFlow.script", Warnings:"0")
+2026-11-04 15:37:00.234 +0530	ABORTED		Execution Time 0:02:36 MainWorkFlow.script

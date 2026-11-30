@@ -1,0 +1,37 @@
+{
+	"entries": [
+		{
+				"message": "Running ApplyLeave.script",
+				"identifier": "START",
+				"timestamp": "2026-11-10 14:34:39.360 +0530"
+			},
+		{
+				"handlerName": "on_applyleave",
+				"timestamp": "2026-11-10 14:34:43.686 +0530",
+				"scriptName": "ApplyLeave.script",
+				"message": "at (512, 62)",
+				"image": "(TEXT:\"Leave\")",
+				"handlerLine": 2,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_applyleave",
+				"timestamp": "2026-11-10 14:34:45.091 +0530",
+				"message": "Searching For Image: OCR Error: Operation was aborted",
+				"scriptName": "ApplyLeave.script",
+				"handlerLine": 3,
+				"identifier": "Exception"
+			},
+		{
+				"message": "(Duration:\"5.747\", Errors:\"1\", Exceptions:\"1\", StartTime:\"2026-11-10 14:34:39 +0530\", Successes:\"0\", TestCase:\"ApplyLeave.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-10 14:34:45.115 +0530"
+			},
+		{
+				"message": "Execution Time 0:00:05 ApplyLeave.script",
+				"identifier": "ABORTED",
+				"timestamp": "2026-11-10 14:34:45.129 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-10 14:34:39.365 +0530"
+}

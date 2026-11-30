@@ -1,0 +1,8 @@
+﻿2026-11-25 16:10:27.687 +0530	START		Running trialscript.script
+2026-11-25 16:10:27.814 +0530	Log		LAUNCH HANDLER UPDATED VERSION	4	on_launchapplication	OrangeHRMAccess.script
+2026-11-25 16:10:27.816 +0530	Log		Loading test data for: testcaseName	5	on_launchapplication	OrangeHRMAccess.script
+2026-11-25 16:10:27.864 +0530	Throw		TestDataError - Test case testcaseName not found	6	on_readtestdata	CommonHandlers.script
+2026-11-25 16:10:27.869 +0530	LogError		LaunchApplication failed: Test case testcaseName not found	23	on_launchapplication	OrangeHRMAccess.script
+2026-11-25 16:10:27.890 +0530	Throw		TestDataError - Test case testcaseName not found	24	on_launchapplication	OrangeHRMAccess.script
+2026-11-25 16:10:27.914 +0530	EndTestCase		(Duration:"0.225", Errors:"2", Exceptions:"2", StartTime:"2026-11-25 16:10:27 +0530", Successes:"0", TestCase:"trialscript.script", Warnings:"0")
+2026-11-25 16:10:27.980 +0530	FAILURE		TestDataError: Test case testcaseName not found -- Execution Time 0:00:00 trialscript.script

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="MainWorkFlow_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-10 10:23:20.105 +0530"
+ tests="1"  failures="0" errors="0" time="191.504000">
+  <properties>
+   <property name="RunDate" value="2026-11-10 10:23:20.105 +0530"/>
+   <property name="Status" value="Aborted"/>
+  </properties>
+  <testcase name="MainWorkFlow.script" assertions="4" status="failure"  time="191.494">
+    <failure type="FAILURE" message="See main script" />
+  </testcase>
+ </testsuite>
+</testsuites>

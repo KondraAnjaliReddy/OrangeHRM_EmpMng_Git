@@ -1,0 +1,1 @@
+2026-11-04 14:14:45.378 +0530,Failure,0:00:20,1,0,0,20261104_141445.378/LogFile.txt,"","SenseTalk Compiler Exception -- in login:\nSyntax Error at line 11: can't understand [end of block comment without matching start] at character 35",1

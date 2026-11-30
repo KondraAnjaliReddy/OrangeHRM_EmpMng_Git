@@ -1,0 +1,148 @@
+{
+	"entries": [
+		{
+				"message": "Running ApplyLeave.script",
+				"identifier": "START",
+				"timestamp": "2026-11-10 14:28:41.765 +0530"
+			},
+		{
+				"handlerName": "on_applyleave",
+				"timestamp": "2026-11-10 14:28:46.212 +0530",
+				"scriptName": "ApplyLeave.script",
+				"message": "at (512, 62)",
+				"image": "(TEXT:\"Leave\")",
+				"handlerLine": 2,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_applyleave",
+				"timestamp": "2026-11-10 14:28:50.106 +0530",
+				"scriptName": "ApplyLeave.script",
+				"message": "at (563, 63)",
+				"image": "(TEXT:\"Apply\")",
+				"handlerLine": 3,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_applyleave",
+				"timestamp": "2026-11-10 14:28:53.642 +0530",
+				"scriptName": "ApplyLeave.script",
+				"message": "at [331,310,391,320]",
+				"image": "(TEXT:\"Leave Type\")",
+				"handlerLine": 5,
+				"identifier": "imagerectangle"
+			},
+		{
+				"handlerName": "on_applyleave",
+				"timestamp": "2026-11-10 14:28:53.799 +0530",
+				"message": "(331,340,431,380)",
+				"scriptName": "ApplyLeave.script",
+				"handlerLine": 6,
+				"identifier": "readtext"
+			},
+		{
+				"handlerName": "on_applyleave",
+				"timestamp": "2026-11-10 14:28:56.936 +0530",
+				"scriptName": "ApplyLeave.script",
+				"message": "at (351, 350)",
+				"image": "(TEXT:\"Leave Type\")",
+				"handlerLine": 7,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_applyleave",
+				"timestamp": "2026-11-10 14:29:00.357 +0530",
+				"scriptName": "ApplyLeave.script",
+				"message": "at (352, 351)",
+				"image": "(TEXT:\"CAN\")",
+				"handlerLine": 8,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_applyleave",
+				"timestamp": "2026-11-10 14:29:04.120 +0530",
+				"scriptName": "ApplyLeave.script",
+				"message": "at (351, 433)",
+				"image": "(TEXT:\"From Date\")",
+				"handlerLine": 11,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_applyleave",
+				"timestamp": "2026-11-10 14:29:04.868 +0530",
+				"message": "[controlKey]a",
+				"scriptName": "ApplyLeave.script",
+				"handlerLine": 12,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_applyleave",
+				"timestamp": "2026-11-10 14:29:05.616 +0530",
+				"message": "[backspace]",
+				"scriptName": "ApplyLeave.script",
+				"handlerLine": 13,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_applyleave",
+				"timestamp": "2026-11-10 14:29:06.641 +0530",
+				"message": "2026-11-11",
+				"scriptName": "ApplyLeave.script",
+				"handlerLine": 14,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_applyleave",
+				"timestamp": "2026-11-10 14:29:11.188 +0530",
+				"scriptName": "ApplyLeave.script",
+				"message": "at (732, 433)",
+				"image": "(TEXT:\"To Date\")",
+				"handlerLine": 17,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_applyleave",
+				"timestamp": "2026-11-10 14:29:11.936 +0530",
+				"message": "[controlKey]a",
+				"scriptName": "ApplyLeave.script",
+				"handlerLine": 18,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_applyleave",
+				"timestamp": "2026-11-10 14:29:12.681 +0530",
+				"message": "[backspace]",
+				"scriptName": "ApplyLeave.script",
+				"handlerLine": 19,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_applyleave",
+				"timestamp": "2026-11-10 14:29:13.709 +0530",
+				"message": "2026-13-11",
+				"scriptName": "ApplyLeave.script",
+				"handlerLine": 20,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_applyleave",
+				"timestamp": "2026-11-10 14:31:51.461 +0530",
+				"scriptName": "ApplyLeave.script",
+				"message": "Unable To Find Image \"(TEXT:\"Duration\")\". Text not found.",
+				"image": "(TEXT:\"Duration\")",
+				"handlerLine": 22,
+				"identifier": "Exception"
+			},
+		{
+				"message": "(Duration:\"189.802\", Errors:\"1\", Exceptions:\"1\", StartTime:\"2026-11-10 14:28:41 +0530\", Successes:\"0\", TestCase:\"ApplyLeave.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-10 14:31:51.574 +0530"
+			},
+		{
+				"message": "Execution Time 0:03:09 ApplyLeave.script",
+				"identifier": "ABORTED",
+				"timestamp": "2026-11-10 14:31:51.587 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-10 14:28:41.770 +0530"
+}

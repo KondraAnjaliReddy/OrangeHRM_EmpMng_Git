@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="MainWorkFlow_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-11 16:00:45.577 +0530"
+ tests="1"  failures="2" errors="1" time="626.201000">
+  <properties>
+   <property name="RunDate" value="2026-11-11 16:00:45.577 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="MainWorkFlow.script" assertions="13" status="error"  time="626.189">
+    <failure type="LogError" message="No available leave type found" />
+    <failure type="FAILURE" message="Image Not Found: click Error - No Text Found On Screen: &quot;(TEXT:&quot;selectedLeaveType&quot;)&quot;. Text not found. -- Execution Time 0:10:26 MainWorkFlow.script" />
+    <error type="Exception" message="No Text Found On Screen: &quot;(TEXT:&quot;selectedLeaveType&quot;)&quot;. Text not found." />
+  </testcase>
+ </testsuite>
+</testsuites>

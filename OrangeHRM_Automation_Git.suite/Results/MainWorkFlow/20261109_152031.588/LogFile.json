@@ -1,0 +1,69 @@
+{
+	"entries": [
+		{
+				"message": "Running MainWorkFlow.script",
+				"identifier": "START",
+				"timestamp": "2026-11-09 15:20:31.594 +0530"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-09 15:20:31.743 +0530",
+				"message": "[windowsAltKey][F4]",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 3,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-09 15:20:33.809 +0530",
+				"message": "[windowsKey]r",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 7,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-09 15:20:37.763 +0530",
+				"message": "chrome --incognito https://opensource-demo.orangehrmlive.com/",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 11,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-09 15:20:38.508 +0530",
+				"message": "[return]",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 12,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-09 15:20:43.550 +0530",
+				"message": "[windowsKey][upArrow]",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 15,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-09 15:20:53.835 +0530",
+				"message": "Searching For Image: [TSCasePreservingDictionary-countByEnumeratingWithState:objects:count:] should be overridden by subclass",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 19,
+				"identifier": "Exception"
+			},
+		{
+				"message": "(Duration:\"22.41\", Errors:\"1\", Exceptions:\"1\", StartTime:\"2026-11-09 15:20:31 +0530\", Successes:\"0\", TestCase:\"MainWorkFlow.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-09 15:20:54.007 +0530"
+			},
+		{
+				"image": "Screen_Error.png",
+				"message": "Image Search Error: WaitFor Error - Searching For Image: [TSCasePreservingDictionary-countByEnumeratingWithState:objects:count:] should be overridden by subclass -- Execution Time 0:00:22 MainWorkFlow.script",
+				"identifier": "FAILURE",
+				"timestamp": "2026-11-09 15:20:54.442 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-09 15:20:31.597 +0530"
+}

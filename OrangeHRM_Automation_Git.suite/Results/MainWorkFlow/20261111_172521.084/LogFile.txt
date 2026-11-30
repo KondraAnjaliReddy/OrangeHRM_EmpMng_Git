@@ -1,0 +1,21 @@
+﻿2026-11-11 17:25:21.091 +0530	START		Running MainWorkFlow.script
+2026-11-11 17:25:21.294 +0530	typetext		[windowsAltKey][F4]	4	on_launchapplication	LaunchApplication.script
+2026-11-11 17:25:23.344 +0530	typetext		[windowsKey]r	8	on_launchapplication	LaunchApplication.script
+2026-11-11 17:25:27.288 +0530	typetext		chrome --incognito  https://opensource-demo.orangehrmlive.com/	12	on_launchapplication	LaunchApplication.script
+2026-11-11 17:25:28.038 +0530	typetext		[return]	13	on_launchapplication	LaunchApplication.script
+2026-11-11 17:25:42.555 +0530	waitfor	(TEXT:"Username")	found at (586, 472)	16	on_launchapplication	LaunchApplication.script
+2026-11-11 17:25:43.673 +0530	ImageFound	(TEXT:"OrangeHRM")	found at (103, 21)	19	on_launchapplication	LaunchApplication.script
+2026-11-11 17:25:43.676 +0530	LogSuccess		Assertion Succeeded: OrangeHRM login page not loaded(true: ImageFound(Text:"OrangeHRM"))	19	on_launchapplication	LaunchApplication.script
+2026-11-11 17:25:45.292 +0530	waitfor	(TEXT:"Username")	found at (586, 472)	5	on_login	Login.script
+2026-11-11 17:25:45.516 +0530	capturescreen	LoginScreen.png		7	on_login	Login.script
+2026-11-11 17:25:48.449 +0530	EveryImageLocation	(TEXT:"Username")	found 2 images	9	on_login	Login.script
+2026-11-11 17:25:52.192 +0530	EveryImageLocation	(TEXT:"Username")	found 2 images	11	on_login	Login.script
+2026-11-11 17:25:55.894 +0530	EveryImageLocation	(TEXT:"Username")	found 3 images	11	on_login	Login.script
+2026-11-11 17:25:58.528 +0530	EveryImageLocation	(TEXT:"Username")	found 2 images	13	on_login	Login.script
+2026-11-11 17:25:58.658 +0530	click		at current mouse point (773, 780)	14	on_login	Login.script
+2026-11-11 17:25:59.541 +0530	typetext		Admin	15	on_login	Login.script
+2026-11-11 17:26:01.132 +0530	waitfor	(TEXT:"Password")	found at (585, 474)	17	on_login	Login.script
+2026-11-11 17:26:04.113 +0530	EveryImageLocation	(TEXT:"Password")	found 3 images	18	on_login	Login.script
+2026-11-11 17:26:04.435 +0530	Exception		Searching For Image: OCR Error: Operation was aborted	22	on_login	Login.script
+2026-11-11 17:26:04.465 +0530	EndTestCase		(Duration:"43.37", Errors:"1", Exceptions:"1", StartTime:"2026-11-11 17:25:21 +0530", Successes:"1", TestCase:"MainWorkFlow.script", Warnings:"0")
+2026-11-11 17:26:04.476 +0530	ABORTED		Execution Time 0:00:43 MainWorkFlow.script

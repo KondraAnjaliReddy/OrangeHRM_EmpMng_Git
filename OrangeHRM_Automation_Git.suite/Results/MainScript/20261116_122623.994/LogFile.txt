@@ -1,0 +1,34 @@
+﻿2026-11-16 12:26:24.001 +0530	START		Running MainScript.script
+2026-11-16 12:26:24.199 +0530	Log		Reading external JSON test data	11	on_mainscript	MainScript.script
+2026-11-16 12:26:24.240 +0530	Log		Test data loaded successfully	13	on_mainscript	MainScript.script
+2026-11-16 12:26:24.252 +0530	Log		Launching OrangeHRM	19	on_mainscript	MainScript.script
+2026-11-16 12:26:26.985 +0530	ImageFound	Postman	Unable to Find Image Postman	4	on_launchapplication	OrangeHRMAccess.script
+2026-11-16 12:26:27.045 +0530	typetext		[windowsAltKey][F4]	8	on_launchapplication	OrangeHRMAccess.script
+2026-11-16 12:26:29.197 +0530	ImageFound	Postman	found at (270, 131)	4	on_launchapplication	OrangeHRMAccess.script
+2026-11-16 12:26:29.326 +0530	ImageFound	Postman	found at (270, 131)	12	on_launchapplication	OrangeHRMAccess.script
+2026-11-16 12:26:29.329 +0530	LogSuccess		Assertion Succeeded: Browser windows could not be closed(true: ImageFound(Image:"Postman"))	12	on_launchapplication	OrangeHRMAccess.script
+2026-11-16 12:26:29.410 +0530	typetext		[windowsKey]r	15	on_launchapplication	OrangeHRMAccess.script
+2026-11-16 12:26:32.255 +0530	ImageFound	(TEXT:"Run")	found at (54, 829)	3	on_validatepage	CommonHandlers.script
+2026-11-16 12:26:32.260 +0530	LogSuccess		Assertion Succeeded: Run not displayed(true: ImageFound(Text:pageElement))	3	on_validatepage	CommonHandlers.script
+2026-11-16 12:26:34.284 +0530	typetext		chrome --incognito  https://opensource-demo.orangehrmlive.com/[return]	19	on_launchapplication	OrangeHRMAccess.script
+2026-11-16 12:26:46.593 +0530	ImageFound	(TEXT:"Username")	found at (586, 472)	22	on_launchapplication	OrangeHRMAccess.script
+2026-11-16 12:26:46.597 +0530	LogSuccess		Assertion Succeeded: OrangeHRM login page not loaded(true: ImageFound(Text:"Username"))	22	on_launchapplication	OrangeHRMAccess.script
+2026-11-16 12:26:46.642 +0530	Log		Performing admin login	23	on_mainscript	MainScript.script
+2026-11-16 12:26:48.184 +0530	waitfor	(TEXT:"Username")	found at (586, 472)	3	on_login	OrangeHRMAccess.script
+2026-11-16 12:26:48.396 +0530	capturescreen	LoginScreen.png		5	on_login	OrangeHRMAccess.script
+2026-11-16 12:26:51.245 +0530	EveryImageLocation	(TEXT:"Username")	found 3 images	9	on_login	OrangeHRMAccess.script
+2026-11-16 12:26:51.442 +0530	click		at (561, 594)	22	on_login	OrangeHRMAccess.script
+2026-11-16 12:26:52.317 +0530	typetext		Admin	23	on_login	OrangeHRMAccess.script
+2026-11-16 12:26:55.860 +0530	EveryImageLocation	(TEXT:"Password")	found 3 images	27	on_login	OrangeHRMAccess.script
+2026-11-16 12:26:56.039 +0530	click		at (560, 680)	40	on_login	OrangeHRMAccess.script
+2026-11-16 12:26:56.990 +0530	typetext		admin123	41	on_login	OrangeHRMAccess.script
+2026-11-16 12:26:57.176 +0530	set		SEARCHRECTANGLE = [[0,540],[1920,1080]]	44	on_login	OrangeHRMAccess.script
+2026-11-16 12:26:58.433 +0530	click	(TEXT:"Login")	at (767, 757)	45	on_login	OrangeHRMAccess.script
+2026-11-16 12:26:58.442 +0530	set		SEARCHRECTANGLE = 	46	on_login	OrangeHRMAccess.script
+2026-11-16 12:27:07.813 +0530	ImageFound	(TEXT:"Dashboard")	found at (528, 62)	3	on_validatepage	CommonHandlers.script
+2026-11-16 12:27:07.816 +0530	LogSuccess		Assertion Succeeded: Dashboard not displayed(true: ImageFound(Text:pageElement))	3	on_validatepage	CommonHandlers.script
+2026-11-16 12:27:07.878 +0530	Log		Login successful	51	on_login	OrangeHRMAccess.script
+2026-11-16 12:27:08.085 +0530	LogError		E2E workflow failed	61	on_mainscript	MainScript.script
+2026-11-16 12:27:08.098 +0530	LogError		Runtime Error at line 5 (line 11 of script): Invalid Filename - A file can't be named '["Dashboard",@"C:'. File components must not include control characters or any of these characters:  "\|/:;	62	on_mainscript	MainScript.script
+2026-11-16 12:27:08.156 +0530	EndTestCase		(Duration:"44.146", Errors:"2", Exceptions:"0", StartTime:"2026-11-16 12:26:24 +0530", Successes:"4", TestCase:"MainScript.script", Warnings:"0")
+2026-11-16 12:27:08.428 +0530	FAILURE	Screen_Error.png	Script Error: Number of Errors logged: 2 -- Execution Time 0:00:44 MainScript.script

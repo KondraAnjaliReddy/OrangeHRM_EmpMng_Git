@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="MainScript_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-20 14:42:00.159 +0530"
+ tests="1"  failures="2" errors="2" time="612.719000">
+  <properties>
+   <property name="RunDate" value="2026-11-20 14:42:00.159 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="MainScript.script" assertions="15" status="error"  time="612.714">
+    <failure type="LogError" message="UpdateEmployee failed for Aaryahi: ImageLocation Error - Unable To Find Image &quot;(TEXT:&quot;Other Id&quot;)&quot;. Text not found." />
+    <failure type="FAILURE" message="Image Not Found: ImageLocation Error - Unable To Find Image &quot;(TEXT:&quot;Other Id&quot;)&quot;. Text not found. -- Execution Time 0:10:12 MainScript.script" />
+    <error type="Throw" message="Image Not Found - ImageLocation Error - Unable To Find Image &quot;(TEXT:&quot;Other Id&quot;)&quot;. Text not found." />
+  </testcase>
+ </testsuite>
+</testsuites>

@@ -1,0 +1,6 @@
+﻿Script,Last Status,Runs,Fails,First Run,Last Run,Avg Time(Success)
+trialscript,Success,8,7,2026-11-25 16:05:28 +0530,2026-11-25 16:16:51 +0530,0:00:47
+MainScript,Success,98,97,2026-11-16 12:02:38 +0530,2026-11-20 15:00:10 +0530,0:08:55
+CommonHandlers,Success,3,0,2026-11-12 12:25:24 +0530,2026-11-19 18:12:20 +0530,0:00:00
+EmployeeManagement,Success,5,0,2026-11-16 12:01:14 +0530,2026-11-25 15:47:59 +0530,0:00:00
+LeaveManagement,Success,1,0,2026-11-18 15:45:11 +0530,2026-11-18 15:45:11 +0530,0:00:00

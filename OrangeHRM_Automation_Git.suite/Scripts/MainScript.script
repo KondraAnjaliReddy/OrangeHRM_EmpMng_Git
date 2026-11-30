@@ -1,0 +1,53 @@
+﻿global testData
+start using "CommonHandlers"
+start using "OrangeHRMAccess"
+start using "EmployeeManagement"
+start using "LeaveManagement"
+
+// Read external JSON test data
+Log "Reading external JSON test data"
+ReadTestData "TC_001"
+Log "Test data loaded successfully"
+
+// Launch application
+Log "Launching OrangeHRM"
+LaunchApplication("https://opensource-demo.orangehrmlive.com/")
+
+// Negative Login Test
+Log "Testing invalid login credentials"
+InvalidLogin testData.invalidUsername, testData.invalidPassword
+
+//Login
+Log "Performing admin login"
+Login testData.username, testData.password
+CaptureEvidence "Dashboard"
+
+// Employee creation
+Log "Creating new Employee"
+put AddEmployee(testData.firstName, testData.middleName, testData.lastName, testData.employeePassword) into employeeID
+
+// Employee search
+Log "Searching for created employee"
+EmployeeSearch employeeID, testData.firstName
+
+// Update employee
+Log "Updating employee details"
+UpdateEmployee testData.firstName, testData.otherId, testData.dateOfBirth, testData.nationality, testData.gender
+CaptureEvidence "EmployeeUpdated"
+
+(*// Apply leave
+Log "Applying Leave"
+put ApplyLeave(testData.leaveType, testData.duration, testData.comments, testData.fromDate, testData.toDate) into selectedLeaveType
+// Leave Approval
+Log "Leave Approval"
+LeaveApproval testData.firstName, testData.fromDate, testData.toDate, selectedLeaveType*)
+
+// Employee deletion
+Log "Deleting employee"
+EmployeeDeletion employeeID, testData.firstName
+
+// Logout
+Log "Logging out"
+Logout
+
+Log "E2E workflow completed successfully"

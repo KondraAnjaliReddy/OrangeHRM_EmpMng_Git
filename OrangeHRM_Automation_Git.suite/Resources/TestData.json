@@ -1,0 +1,21 @@
+{
+  "TC_001": {
+    "username": "Admin",
+    "password": "admin123",
+     "invalidUsername": "InvalidUser",
+  "invalidPassword": "your_invalid_password",
+    "firstName": "Aaryahi",
+    "middleName": "Reddy",
+    "lastName": "Kondra",
+    "employeePassword": "Test@123",
+    "otherId": "ORH-UPDATED-001",
+    "dateOfBirth": "2024-12-20",
+    "nationality": "Indian",
+    "gender": "Female",
+    "fromDate": "2026-11-20",
+    "toDate": "2026-11-20",
+    "leaveType": "US - Vacation",
+    "duration": "Half Day - Morning",
+    "comments": "Leave request for testing purposes"
+  }
+}

@@ -1,0 +1,145 @@
+{
+	"entries": [
+		{
+				"message": "Running trialscript.script",
+				"identifier": "START",
+				"timestamp": "2026-11-25 16:13:49.918 +0530"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-25 16:13:50.649 +0530",
+				"message": "LAUNCH HANDLER UPDATED VERSION",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 4,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-25 16:13:50.732 +0530",
+				"message": "Loading test data for: TC_001",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 5,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_readtestdata",
+				"timestamp": "2026-11-25 16:13:51.039 +0530",
+				"message": "Loaded username: Admin",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 9,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-25 16:13:51.333 +0530",
+				"message": "JSON username: ",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 7,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-25 16:13:51.400 +0530",
+				"message": "JSON firstName: ",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 8,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-25 16:13:52.740 +0530",
+				"scriptName": "OrangeHRMAccess.script",
+				"message": "Unable to Find Image Recycle Bin",
+				"image": "Recycle Bin",
+				"handlerLine": 11,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-25 16:13:52.831 +0530",
+				"message": "[windowsAltKey][F4]",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 12,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-25 16:13:56.547 +0530",
+				"scriptName": "OrangeHRMAccess.script",
+				"message": "Unable to Find Image Recycle Bin",
+				"image": "Recycle Bin",
+				"handlerLine": 15,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-25 16:13:56.645 +0530",
+				"message": "[windowsAltKey][F4]",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 12,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-25 16:14:00.654 +0530",
+				"scriptName": "OrangeHRMAccess.script",
+				"message": "found at (37, 30)",
+				"image": "Recycle Bin",
+				"handlerLine": 15,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-25 16:14:00.941 +0530",
+				"scriptName": "OrangeHRMAccess.script",
+				"message": "found at (37, 30)",
+				"image": "Recycle Bin",
+				"handlerLine": 16,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-25 16:14:00.954 +0530",
+				"message": "Assertion Succeeded: Browser windows could not be closed(true: ImageFound(Image:\"Recycle Bin\"))",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 16,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-25 16:14:01.244 +0530",
+				"message": "[windowsKey]r",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 17,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_validatepage",
+				"timestamp": "2026-11-25 16:14:14.848 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "found at (54, 830)",
+				"image": "(TEXT:\"Run\")",
+				"handlerLine": 2,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_validatepage",
+				"timestamp": "2026-11-25 16:14:14.853 +0530",
+				"message": "Assertion Succeeded: Run not displayed(true: ImageFound(Text:pageElement))",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 2,
+				"identifier": "LogSuccess"
+			},
+		{
+				"message": "(Duration:\"25.019\", Errors:\"1\", Exceptions:\"0\", StartTime:\"2026-11-25 16:13:49 +0530\", Successes:\"2\", TestCase:\"trialscript.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-25 16:14:14.961 +0530"
+			},
+		{
+				"message": "Execution Time 0:00:25 trialscript.script",
+				"identifier": "ABORTED",
+				"timestamp": "2026-11-25 16:14:14.974 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-25 16:13:49.939 +0530"
+}

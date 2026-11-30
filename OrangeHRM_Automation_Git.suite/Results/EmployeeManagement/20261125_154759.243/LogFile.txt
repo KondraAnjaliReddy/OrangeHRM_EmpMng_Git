@@ -1,0 +1,3 @@
+﻿2026-11-25 15:47:59.255 +0530	START		Running EmployeeManagement.script
+2026-11-25 15:47:59.344 +0530	EndTestCase		(Duration:"0.071", Errors:"0", Exceptions:"0", StartTime:"2026-11-25 15:47:59 +0530", Successes:"1", TestCase:"EmployeeManagement.script", Warnings:"0")
+2026-11-25 15:47:59.492 +0530	SUCCESS		Execution Time 0:00:00 EmployeeManagement.script

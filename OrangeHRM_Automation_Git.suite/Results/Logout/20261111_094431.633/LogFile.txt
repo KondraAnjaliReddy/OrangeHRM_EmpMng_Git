@@ -1,0 +1,12 @@
+﻿2026-11-11 09:44:31.639 +0530	START		Running Logout.script
+2026-11-11 09:44:31.827 +0530	click		at (1841, 122)	3	on_logout	Logout.script
+2026-11-11 09:44:34.513 +0530	waitfor	(TEXT:"Logout")	found at (1735, 258)	4	on_logout	Logout.script
+2026-11-11 09:44:37.331 +0530	click	(TEXT:"Logout")	at (1735, 258)	8	on_logout	Logout.script
+2026-11-11 09:44:44.832 +0530	waitfor	(TEXT:"Username")	found at (586, 472)	11	on_logout	Logout.script
+2026-11-11 09:44:45.876 +0530	ImageFound	(TEXT:"OrangeHRM")	found at (104, 21)	13	on_logout	Logout.script
+2026-11-11 09:44:45.878 +0530	LogSuccess		Assertion Succeeded: Logout failed - login page not displayed(true: ImageFound(Text:"OrangeHRM"))	13	on_logout	Logout.script
+2026-11-11 09:44:47.328 +0530	ImageFound	(TEXT:"Username")	found at (586, 472)	14	on_logout	Logout.script
+2026-11-11 09:44:47.332 +0530	LogSuccess		Assertion Succeeded: Username field not displayed(true: ImageFound(Text:"Username"))	14	on_logout	Logout.script
+2026-11-11 09:44:47.358 +0530	Log		Logout successful	16	on_logout	Logout.script
+2026-11-11 09:44:47.401 +0530	EndTestCase		(Duration:"15.756", Errors:"0", Exceptions:"0", StartTime:"2026-11-11 09:44:31 +0530", Successes:"2", TestCase:"Logout.script", Warnings:"0")
+2026-11-11 09:44:47.482 +0530	SUCCESS		Execution Time 0:00:15 Logout.script

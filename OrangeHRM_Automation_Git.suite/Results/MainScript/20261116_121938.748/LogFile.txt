@@ -1,0 +1,27 @@
+﻿2026-11-16 12:19:38.761 +0530	START		Running MainScript.script
+2026-11-16 12:19:39.127 +0530	Log		Reading external JSON test data	11	on_mainscript	MainScript.script
+2026-11-16 12:19:39.263 +0530	Log		Test data loaded successfully	13	on_mainscript	MainScript.script
+2026-11-16 12:19:39.307 +0530	Log		Launching OrangeHRM	19	on_mainscript	MainScript.script
+2026-11-16 12:19:42.327 +0530	ImageFound	Postman	Unable to Find Image Postman	4	on_launchapplication	OrangeHRMAccess.script
+2026-11-16 12:19:42.388 +0530	typetext		[windowsAltKey][F4]	8	on_launchapplication	OrangeHRMAccess.script
+2026-11-16 12:19:44.541 +0530	ImageFound	Postman	found at (270, 131)	4	on_launchapplication	OrangeHRMAccess.script
+2026-11-16 12:19:44.735 +0530	ImageFound	Postman	found at (270, 131)	12	on_launchapplication	OrangeHRMAccess.script
+2026-11-16 12:19:44.740 +0530	LogSuccess		Assertion Succeeded: Browser windows could not be closed(true: ImageFound(Image:"Postman"))	12	on_launchapplication	OrangeHRMAccess.script
+2026-11-16 12:19:44.819 +0530	typetext		[windowsKey]r	15	on_launchapplication	OrangeHRMAccess.script
+2026-11-16 12:19:47.795 +0530	ImageFound	(TEXT:"Run")	found at (54, 829)	3	on_validatepage	CommonHandlers.script
+2026-11-16 12:19:47.799 +0530	LogSuccess		Assertion Succeeded: Run not displayed(true: ImageFound(Text:pageElement))	3	on_validatepage	CommonHandlers.script
+2026-11-16 12:19:49.844 +0530	typetext		chrome --incognito  https://opensource-demo.orangehrmlive.com/[return]	19	on_launchapplication	OrangeHRMAccess.script
+2026-11-16 12:20:08.362 +0530	ImageFound	(TEXT:"Username")	found at (586, 472)	22	on_launchapplication	OrangeHRMAccess.script
+2026-11-16 12:20:08.367 +0530	LogSuccess		Assertion Succeeded: OrangeHRM login page not loaded(true: ImageFound(Text:"Username"))	22	on_launchapplication	OrangeHRMAccess.script
+2026-11-16 12:20:08.440 +0530	Log		Performing admin login	23	on_mainscript	MainScript.script
+2026-11-16 12:20:10.100 +0530	waitfor	(TEXT:"Username")	found at (586, 472)	3	on_login	OrangeHRMAccess.script
+2026-11-16 12:20:10.319 +0530	capturescreen	LoginScreen.png		5	on_login	OrangeHRMAccess.script
+2026-11-16 12:20:13.549 +0530	EveryImageLocation	(TEXT:"Username")	found 2 images	10	on_login	OrangeHRMAccess.script
+2026-11-16 12:20:17.717 +0530	EveryImageLocation	(TEXT:"Username")	found 2 images	13	on_login	OrangeHRMAccess.script
+2026-11-16 12:20:22.112 +0530	EveryImageLocation	(TEXT:"Username")	found 3 images	13	on_login	OrangeHRMAccess.script
+2026-11-16 12:20:25.109 +0530	EveryImageLocation	(TEXT:"Username")	found 2 images	15	on_login	OrangeHRMAccess.script
+2026-11-16 12:20:25.140 +0530	LogError		Username field locations not detected	16	on_login	OrangeHRMAccess.script
+2026-11-16 12:20:25.381 +0530	LogError		E2E workflow failed	61	on_mainscript	MainScript.script
+2026-11-16 12:20:25.397 +0530	LogError		Runtime Error at line 5 (line 11 of script): Invalid Filename - A file can't be named '["Dashboard",@"C:'. File components must not include control characters or any of these characters:  "\|/:;	62	on_mainscript	MainScript.script
+2026-11-16 12:20:25.465 +0530	EndTestCase		(Duration:"46.697", Errors:"3", Exceptions:"0", StartTime:"2026-11-16 12:19:38 +0530", Successes:"3", TestCase:"MainScript.script", Warnings:"0")
+2026-11-16 12:20:25.703 +0530	FAILURE	Screen_Error.png	Script Error: Number of Errors logged: 3 -- Execution Time 0:00:46 MainScript.script

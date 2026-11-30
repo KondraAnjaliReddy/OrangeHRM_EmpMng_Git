@@ -1,0 +1,97 @@
+{
+	"entries": [
+		{
+				"message": "Running Logout.script",
+				"identifier": "START",
+				"timestamp": "2026-11-11 09:44:31.639 +0530"
+			},
+		{
+				"handlerName": "on_logout",
+				"timestamp": "2026-11-11 09:44:31.827 +0530",
+				"message": "at (1841, 122)",
+				"scriptName": "Logout.script",
+				"handlerLine": 3,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_logout",
+				"timestamp": "2026-11-11 09:44:34.513 +0530",
+				"scriptName": "Logout.script",
+				"message": "found at (1735, 258)",
+				"image": "(TEXT:\"Logout\")",
+				"handlerLine": 4,
+				"identifier": "waitfor"
+			},
+		{
+				"handlerName": "on_logout",
+				"timestamp": "2026-11-11 09:44:37.331 +0530",
+				"scriptName": "Logout.script",
+				"message": "at (1735, 258)",
+				"image": "(TEXT:\"Logout\")",
+				"handlerLine": 8,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_logout",
+				"timestamp": "2026-11-11 09:44:44.832 +0530",
+				"scriptName": "Logout.script",
+				"message": "found at (586, 472)",
+				"image": "(TEXT:\"Username\")",
+				"handlerLine": 11,
+				"identifier": "waitfor"
+			},
+		{
+				"handlerName": "on_logout",
+				"timestamp": "2026-11-11 09:44:45.876 +0530",
+				"scriptName": "Logout.script",
+				"message": "found at (104, 21)",
+				"image": "(TEXT:\"OrangeHRM\")",
+				"handlerLine": 13,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_logout",
+				"timestamp": "2026-11-11 09:44:45.878 +0530",
+				"message": "Assertion Succeeded: Logout failed - login page not displayed(true: ImageFound(Text:\"OrangeHRM\"))",
+				"scriptName": "Logout.script",
+				"handlerLine": 13,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_logout",
+				"timestamp": "2026-11-11 09:44:47.328 +0530",
+				"scriptName": "Logout.script",
+				"message": "found at (586, 472)",
+				"image": "(TEXT:\"Username\")",
+				"handlerLine": 14,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_logout",
+				"timestamp": "2026-11-11 09:44:47.332 +0530",
+				"message": "Assertion Succeeded: Username field not displayed(true: ImageFound(Text:\"Username\"))",
+				"scriptName": "Logout.script",
+				"handlerLine": 14,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_logout",
+				"timestamp": "2026-11-11 09:44:47.358 +0530",
+				"message": "Logout successful",
+				"scriptName": "Logout.script",
+				"handlerLine": 16,
+				"identifier": "Log"
+			},
+		{
+				"message": "(Duration:\"15.756\", Errors:\"0\", Exceptions:\"0\", StartTime:\"2026-11-11 09:44:31 +0530\", Successes:\"2\", TestCase:\"Logout.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-11 09:44:47.401 +0530"
+			},
+		{
+				"message": "Execution Time 0:00:15 Logout.script",
+				"identifier": "SUCCESS",
+				"timestamp": "2026-11-11 09:44:47.482 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-11 09:44:31.643 +0530"
+}

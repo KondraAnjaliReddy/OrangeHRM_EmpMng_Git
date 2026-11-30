@@ -1,0 +1,249 @@
+{
+	"entries": [
+		{
+				"message": "Running MainScript.script",
+				"identifier": "START",
+				"timestamp": "2026-11-19 11:10:12.089 +0530"
+			},
+		{
+				"handlerName": "on_mainscript",
+				"timestamp": "2026-11-19 11:10:12.241 +0530",
+				"message": "Reading external JSON test data",
+				"scriptName": "MainScript.script",
+				"handlerLine": 7,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_mainscript",
+				"timestamp": "2026-11-19 11:10:12.394 +0530",
+				"message": "Test data loaded successfully",
+				"scriptName": "MainScript.script",
+				"handlerLine": 13,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_mainscript",
+				"timestamp": "2026-11-19 11:10:12.409 +0530",
+				"message": "Launching OrangeHRM",
+				"scriptName": "MainScript.script",
+				"handlerLine": 16,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-19 11:10:13.691 +0530",
+				"scriptName": "OrangeHRMAccess.script",
+				"message": "Unable to Find Image Chrome",
+				"image": "Chrome",
+				"handlerLine": 5,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-19 11:10:13.753 +0530",
+				"message": "[windowsAltKey][F4]",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 6,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-19 11:10:16.981 +0530",
+				"scriptName": "OrangeHRMAccess.script",
+				"message": "Unable to Find Image Chrome",
+				"image": "Chrome",
+				"handlerLine": 9,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-19 11:10:17.063 +0530",
+				"message": "[windowsAltKey][F4]",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 6,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-19 11:10:20.348 +0530",
+				"scriptName": "OrangeHRMAccess.script",
+				"message": "Unable to Find Image Chrome",
+				"image": "Chrome",
+				"handlerLine": 9,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-19 11:10:20.411 +0530",
+				"message": "[windowsAltKey][F4]",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 6,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-19 11:10:23.593 +0530",
+				"scriptName": "OrangeHRMAccess.script",
+				"message": "Unable to Find Image Chrome",
+				"image": "Chrome",
+				"handlerLine": 9,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-19 11:10:23.656 +0530",
+				"message": "[windowsAltKey][F4]",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 6,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-19 11:10:26.990 +0530",
+				"scriptName": "OrangeHRMAccess.script",
+				"message": "Unable to Find Image Chrome",
+				"image": "Chrome",
+				"handlerLine": 9,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-19 11:10:27.069 +0530",
+				"message": "[windowsAltKey][F4]",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 6,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-19 11:10:30.511 +0530",
+				"scriptName": "OrangeHRMAccess.script",
+				"message": "Unable to Find Image Chrome",
+				"image": "Chrome",
+				"handlerLine": 9,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-19 11:10:30.566 +0530",
+				"message": "[windowsAltKey][F4]",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 6,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-19 11:10:33.984 +0530",
+				"scriptName": "OrangeHRMAccess.script",
+				"message": "Unable to Find Image Chrome",
+				"image": "Chrome",
+				"handlerLine": 9,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-19 11:10:34.048 +0530",
+				"message": "[windowsAltKey][F4]",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 6,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-19 11:10:37.457 +0530",
+				"scriptName": "OrangeHRMAccess.script",
+				"message": "Unable to Find Image Chrome",
+				"image": "Chrome",
+				"handlerLine": 9,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-19 11:10:37.522 +0530",
+				"message": "[windowsAltKey][F4]",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 6,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-19 11:10:40.926 +0530",
+				"scriptName": "OrangeHRMAccess.script",
+				"message": "Unable to Find Image Chrome",
+				"image": "Chrome",
+				"handlerLine": 9,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-19 11:10:40.988 +0530",
+				"message": "[windowsAltKey][F4]",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 6,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-19 11:10:44.335 +0530",
+				"scriptName": "OrangeHRMAccess.script",
+				"message": "Unable to Find Image Chrome",
+				"image": "Chrome",
+				"handlerLine": 9,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-19 11:10:44.414 +0530",
+				"message": "[windowsAltKey][F4]",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 6,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-19 11:10:47.823 +0530",
+				"scriptName": "OrangeHRMAccess.script",
+				"message": "Unable to Find Image Chrome",
+				"image": "Chrome",
+				"handlerLine": 9,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-19 11:10:50.619 +0530",
+				"scriptName": "OrangeHRMAccess.script",
+				"message": "Unable to Find Image Chrome",
+				"image": "Chrome",
+				"handlerLine": 10,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-19 11:10:50.678 +0530",
+				"message": "LaunchApplication failed: Browser windows could not be closed(false: ImageFound(Image:\"Chrome\"))",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 17,
+				"identifier": "LogError"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-19 11:10:50.703 +0530",
+				"message": "AssertionFailed - Browser windows could not be closed(false: ImageFound(Image:\"Chrome\"))",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 18,
+				"identifier": "Throw"
+			},
+		{
+				"message": "(Duration:\"38.737\", Errors:\"2\", Exceptions:\"1\", StartTime:\"2026-11-19 11:10:12 +0530\", Successes:\"0\", TestCase:\"MainScript.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-19 11:10:50.834 +0530"
+			},
+		{
+				"image": "Screen_Error.png",
+				"message": "AssertionFailed: Browser windows could not be closed(false: ImageFound(Image:\"Chrome\")) -- Execution Time 0:00:38 MainScript.script",
+				"identifier": "FAILURE",
+				"timestamp": "2026-11-19 11:10:52.045 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-19 11:10:12.091 +0530"
+}

@@ -1,0 +1,46 @@
+{
+	"entries": [
+		{
+				"message": "Running EmployeeSearch.script",
+				"identifier": "START",
+				"timestamp": "2026-11-10 11:17:04.480 +0530"
+			},
+		{
+				"handlerName": "on_employeesearch",
+				"timestamp": "2026-11-10 11:17:04.867 +0530",
+				"scriptName": "EmployeeSearch.script",
+				"message": "at (72, 301)",
+				"image": "(TEXT:\"PIM\")",
+				"handlerLine": 4,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_employeesearch",
+				"timestamp": "2026-11-10 11:17:04.989 +0530",
+				"message": "at (72, 301)",
+				"scriptName": "EmployeeSearch.script",
+				"handlerLine": 5,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_employeesearch",
+				"timestamp": "2026-11-10 11:17:07.451 +0530",
+				"scriptName": "EmployeeSearch.script",
+				"message": "found at (481, 179)",
+				"image": "(TEXT:\"Employee List\")",
+				"handlerLine": 7,
+				"identifier": "waitfor"
+			},
+		{
+				"message": "(Duration:\"39.418\", Errors:\"1\", Exceptions:\"0\", StartTime:\"2026-11-10 11:17:04 +0530\", Successes:\"0\", TestCase:\"EmployeeSearch.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-10 11:17:43.903 +0530"
+			},
+		{
+				"message": "Execution Time 0:00:39 EmployeeSearch.script",
+				"identifier": "ABORTED",
+				"timestamp": "2026-11-10 11:17:43.915 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-10 11:17:04.483 +0530"
+}

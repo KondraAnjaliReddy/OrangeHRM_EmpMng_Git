@@ -1,0 +1,9 @@
+﻿Date Run,Status,Time,# of Errors,# of Warnings,# of Exceptions,Log File,Return Value,Error Message,# of Successes
+2026-11-03 14:51:14.744 +0530,"Failure",0:00:14,1,0,1,"20261103_145114.744/LogFile.txt","","File Not Found -- ImageFound Error - Could Not Open Image: Username_Field",0
+2026-11-03 14:53:00.735 +0530,"Failure",0:00:14,1,0,1,"20261103_145300.735/LogFile.txt","","File Not Found -- ImageFound Error - Could Not Open Image: Username_Field",0
+2026-11-03 14:53:35.341 +0530,"Success",0:00:15,0,0,0,"20261103_145335.341/LogFile.txt","","",1
+2026-11-04 14:11:25.025 +0530,"Success",0:00:21,0,0,0,"20261104_141125.025/LogFile.txt","","",1
+2026-11-04 14:12:15.004 +0530,"Success",0:00:13,0,0,0,"20261104_141215.004/LogFile.txt","","",1
+2026-11-11 10:44:20.503 +0530,"Aborted",0:00:11,1,0,1,"20261111_104420.503/LogFile.txt","","",0
+2026-11-11 10:45:16.280 +0530,"Aborted",0:00:20,1,0,1,"20261111_104516.280/LogFile.txt","","",0
+2026-11-11 10:45:38.181 +0530,"Aborted",0:00:10,1,0,1,"20261111_104538.181/LogFile.txt","","",0

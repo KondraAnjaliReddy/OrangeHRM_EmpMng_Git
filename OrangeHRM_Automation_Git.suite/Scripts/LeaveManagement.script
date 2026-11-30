@@ -1,0 +1,62 @@
+﻿start using "CommonHandlers"
+// Apply Leave
+function ApplyLeave(leaveType, duration, comments, fromDate, toDate)
+	try
+		CommonClick "Leave", , 5
+		CommonClick "Apply", , 5
+		ValidatePage "Apply Leave"
+		CommonClick "Leave Type", [200,25], 5
+		put CommonReadText("Leave Type", [-30,15], [750,130]) into leaveTypeOptionsText
+		Log "Available Leave Types: " & leaveTypeOptionsText
+		put false into leaveTypeFound
+		Repeat with eachOption = each line of leaveTypeOptionsText
+			put trim(eachOption) into eachOption
+			if eachOption is leaveType then
+				put true into leaveTypeFound
+				exit Repeat
+			end if
+		end Repeat
+		if leaveTypeFound then
+			CommonClick leaveType, , 5
+			Log "Selected Leave Type: " & leaveType
+		else
+			throw "Leave Type Error", "Requested leave type '" & leaveType & "' is not available"
+		end if
+		EnterTextInField "From Date", fromDate, true
+		EnterTextInField "To Date", toDate, true
+		CommonClick "Duration", [20,40], 5
+		ValidatePage duration
+		CommonClick duration, , 5
+		EnterTextInField "Comments", comments, true
+		CommonClick "Apply", , 30, "BottomRightQuadrant"
+		ValidatePage "Success"
+		Log "Leave application successful"
+		return leaveType
+	catch anException
+		LogError "ApplyLeave failed: " & anException.reason
+		throw anException
+	end try
+end ApplyLeave
+------------------------------------------------------------------------------------------------------------------------------
+// Leave Approval
+to handle LeaveApproval(employeeName, fromDate, toDate, selectedLeaveType)
+	try
+		CommonClick "Leave List", , 5
+		ValidatePage "Leave List"
+		EnterTextInField "From Date", fromDate, true
+		EnterTextInField "To Date", toDate, true
+		CommonMoveTo "Leave Type", [20,40]
+		CommonScroll "Down", selectedLeaveType
+		CommonClick selectedLeaveType, , 5
+		CommonClick "Search", , 5
+		ValidatePage employeeName
+		ValidatePage "Pending Approval"
+		Log "Leave request found for " && employeeName
+		CommonClick "Approve", , 5
+		ValidatePage "Approved"
+		Log "Leave approved successfully for " && employeeName
+	catch anException
+		LogError "LeaveApproval failed for " & employeeName & ": " & anException.reason
+		throw anException
+	end try
+end LeaveApproval

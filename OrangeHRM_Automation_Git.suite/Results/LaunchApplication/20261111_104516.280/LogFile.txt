@@ -1,0 +1,8 @@
+﻿2026-11-11 10:45:16.293 +0530	START		Running LaunchApplication.script
+2026-11-11 10:45:16.496 +0530	typetext		[windowsAltKey][F4]	4	on_launchapplication	LaunchApplication.script
+2026-11-11 10:45:18.781 +0530	typetext		[windowsKey]r	8	on_launchapplication	LaunchApplication.script
+2026-11-11 10:45:21.576 +0530	typetext		chrome --incognito  	12	on_launchapplication	LaunchApplication.script
+2026-11-11 10:45:22.323 +0530	typetext		[return]	13	on_launchapplication	LaunchApplication.script
+2026-11-11 10:45:36.829 +0530	Exception		Searching For Image: OCR Error: Operation was aborted	16	on_launchapplication	LaunchApplication.script
+2026-11-11 10:45:36.857 +0530	EndTestCase		(Duration:"20.558", Errors:"1", Exceptions:"1", StartTime:"2026-11-11 10:45:16 +0530", Successes:"0", TestCase:"LaunchApplication.script", Warnings:"0")
+2026-11-11 10:45:36.868 +0530	ABORTED		Execution Time 0:00:20 LaunchApplication.script

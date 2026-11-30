@@ -1,0 +1,50 @@
+{
+	"originalcapturelocation": [
+		743,
+		739,
+		51,
+		37
+	],
+	"lastmodifieddate": 1793791955.7090001,
+	"createddate": 1793697740.812,
+	"name": "Login",
+	"lastfounddate": 1793768620.1430001,
+	"ocrcapturestring": "Login",
+	"lastfoundlocation": [
+		743,
+		762,
+		51,
+		37
+	],
+	"testlocationdata": [
+		{
+				"connectionportnum": 60849,
+				"deleted": true,
+				"properties": {
+					"CropRectangle": "[0,0,0,0]",
+					"Rotate": 0,
+					"Scale": "    1",
+					"HotSpot": "[25,18]",
+					"Tolerance": "_67",
+					"Discrepancy": "_0",
+					"SearchType": "Smoothed for Text"
+				},
+				"sutinfo": {
+					"epgw_path": "C:\\Program Files\\Eggplant\\Eggplant.app\\Resources\\epgw\\x64\\bin\\epgw.exe",
+					"Type": "Single System"
+				},
+				"name": "Login.png",
+				"connectionname": "Single System",
+				"type": 1,
+				"connectionserverid": "127.0.0.1",
+				"capturerect": [
+					743,
+					739,
+					51,
+					37
+				],
+				"connectiontype": "Single System",
+				"capturedocrtext": "Login"
+			}
+	]
+}

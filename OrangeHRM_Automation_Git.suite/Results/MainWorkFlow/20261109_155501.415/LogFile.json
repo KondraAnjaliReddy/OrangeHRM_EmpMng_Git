@@ -1,0 +1,44 @@
+{
+	"entries": [
+		{
+				"message": "Running MainWorkFlow.script",
+				"identifier": "START",
+				"timestamp": "2026-11-09 15:55:01.421 +0530"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-09 15:55:01.558 +0530",
+				"message": "[windowsAltKey][F4]",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 3,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-09 15:55:03.626 +0530",
+				"message": "[windowsKey]r",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 7,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-09 15:55:07.579 +0530",
+				"message": "chrome --incognito https://opensource-demo.orangehrmlive.com/",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 11,
+				"identifier": "typetext"
+			},
+		{
+				"message": "(Duration:\"6.174\", Errors:\"1\", Exceptions:\"0\", StartTime:\"2026-11-09 15:55:01 +0530\", Successes:\"0\", TestCase:\"MainWorkFlow.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-09 15:55:07.601 +0530"
+			},
+		{
+				"message": "Execution Time 0:00:06 MainWorkFlow.script",
+				"identifier": "ABORTED",
+				"timestamp": "2026-11-09 15:55:07.611 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-09 15:55:01.425 +0530"
+}

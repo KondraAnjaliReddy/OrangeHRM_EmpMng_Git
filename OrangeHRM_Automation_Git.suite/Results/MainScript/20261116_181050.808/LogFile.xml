@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="MainScript_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-16 18:10:50.808 +0530"
+ tests="1"  failures="3" errors="0" time="129.412000">
+  <properties>
+   <property name="RunDate" value="2026-11-16 18:10:50.808 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="MainScript.script" assertions="7" status="failure"  time="129.402">
+    <failure type="LogError" message="E2E workflow failed" />
+    <failure type="LogError" message="Runtime Error at line 43: AssertionFailed - Login Details toggle was not enabled(false: ImageFound(Text:&quot;Username&quot;))" />
+    <failure type="FAILURE" message="Script Error: Number of Errors logged: 2 -- Execution Time 0:02:09 MainScript.script" />
+  </testcase>
+ </testsuite>
+</testsuites>

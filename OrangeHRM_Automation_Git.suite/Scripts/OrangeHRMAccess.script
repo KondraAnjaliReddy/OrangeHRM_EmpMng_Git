@@ -1,0 +1,112 @@
+﻿start using "CommonHandlers"
+
+to handle LaunchApplication with applicationURL, testcaseName
+	try
+		global testData
+		start using "CommonHandlers"
+		log "Testing"
+		Log "CommonHandlers loaded"
+		Log "BackScripts: " & the backScripts
+		Log "LAUNCH HANDLER UPDATED VERSION"
+		
+		Log "Loading test data for: " & testcaseName
+		ReadTestData testcaseName
+		Log "JSON username: " & testData.username
+		Log "JSON firstName: " & testData.firstName
+		
+		put 0 into closeAttempts
+		Repeat Until ImageFound(Image:"Recycle Bin", WaitFor:1) or closeAttempts >= 10
+			TypeText AltKey, F4
+			Wait 2
+			add 1 to closeAttempts
+		end Repeat
+		assert ImageFound(Image:"Recycle Bin"), "Browser windows could not be closed"
+		TypeText WindowsKey, "r"
+		ValidatePage "Run"
+		TypeText "chrome --incognito " && applicationURL, Return
+		RefreshPage "Username"
+		Log "Application launched successfully"
+	catch anException
+		LogError "LaunchApplication failed: " & anException.reason
+		throw anException
+	end try
+end LaunchApplication
+----------------------------------------------------------------------------------------------------------------------
+to handle EnterLoginCredentials (username, password)
+	put 0 into retryCount
+	put EveryImageLocation(Text:"Username") into usernameLabel
+	
+	Repeat until number of items of usernameLabel >= 3 or retryCount >= 30
+		Wait 1
+		add 1 to retryCount
+		put EveryImageLocation(Text:"Username") into usernameLabel
+	end Repeat
+	
+	if number of items of usernameLabel < 3 then
+		throw "Login Error", "Username field locations not detected"
+	end if
+	
+	Click third item of usernameLabel
+	TypeText username
+	
+	put 0 into retryCount
+	put EveryImageLocation(Text:"Password") into passwordLabel
+	
+	Repeat until number of items of passwordLabel >= 3 or retryCount >= 30
+		Wait 1
+		add 1 to retryCount
+		put EveryImageLocation(Text:"Password") into passwordLabel
+	end Repeat
+	
+	if number of items of passwordLabel < 3 then
+		throw "Login Error", "Password field locations not detected"
+	end if
+	
+	Click third item of passwordLabel
+	TypeText password
+	
+	CommonClick "Login", , 30, "BottomHalf", 0,  "Login", on
+end EnterLoginCredentials
+----------------------------------------------------------------------------------------------------------------------
+to handle InvalidLogin (username, password)
+	try
+		ValidatePage "Username"
+		EnterLoginCredentials username, password
+		ValidatePage "Invalid credentials"
+		Log "Invalid login test passed"
+	catch anException
+		LogError "InvalidLogin failed: " & anException.reason
+		throw anException
+	end try
+end InvalidLogin
+----------------------------------------------------------------------------------------------------------------------
+to handle Login (username, password)
+	try
+		ValidatePage "Username"
+		EnterLoginCredentials username, password
+		ValidatePage "Dashboard"
+		Log "Login successful"
+	catch anException
+		LogError "Login failed: " & anException.reason
+		throw anException
+	end try
+end Login
+
+----------------------------------------------------------------------------------------------------------------------
+to handle Logout
+	try
+		if ImageFound(Text:"▼", SearchRectangle:ScreenPart("TopRightHeader")) then
+			CommonClick "▼", , 5, "TopRightHeader"
+		else
+			CommonClick "v", , 5, "TopRightHeader"
+		end if
+		ValidatePage "Logout"
+		CommonClick "Logout", , 5
+		ValidatePage "Username"
+		Log "Logout successful"
+	catch anException
+		LogError "Logout failed: " & anException.reason
+		throw anException
+	end try
+end Logout
+---------------------------------------------------------------------------------------------------------------------

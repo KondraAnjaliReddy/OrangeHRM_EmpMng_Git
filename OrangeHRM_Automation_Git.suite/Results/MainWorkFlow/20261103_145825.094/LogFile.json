@@ -1,0 +1,104 @@
+{
+	"entries": [
+		{
+				"message": "Running MainWorkflow.script",
+				"identifier": "START",
+				"timestamp": "2026-11-03 14:58:25.108 +0530"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-03 14:58:25.256 +0530",
+				"message": "[windowsKey]r",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 4,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-03 14:58:28.791 +0530",
+				"message": "chrome https://opensource-demo.orangehrmlive.com/",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 8,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-03 14:58:29.539 +0530",
+				"message": "[return]",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 9,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-03 14:58:39.694 +0530",
+				"scriptName": "LaunchApplication.script",
+				"message": "found at (560, 595)",
+				"image": "Username",
+				"handlerLine": 15,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-03 14:58:39.698 +0530",
+				"message": "Assertion Succeeded: OrangeHRM login page not loaded(true: ImageFound(\"Username\"))",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 15,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-03 14:58:39.948 +0530",
+				"scriptName": "Login.script",
+				"message": "at (560, 595)",
+				"image": "Username",
+				"handlerLine": 2,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-03 14:58:40.836 +0530",
+				"message": "Admin",
+				"scriptName": "Login.script",
+				"handlerLine": 3,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-03 14:58:41.769 +0530",
+				"scriptName": "Login.script",
+				"message": "at (574, 644)",
+				"image": "Password",
+				"handlerLine": 4,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-03 14:58:42.732 +0530",
+				"message": "admin123",
+				"scriptName": "Login.script",
+				"handlerLine": 5,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-03 14:58:43.712 +0530",
+				"scriptName": "Login.script",
+				"message": "at (768, 757)",
+				"image": "Login",
+				"handlerLine": 6,
+				"identifier": "click"
+			},
+		{
+				"message": "(Duration:\"18.621\", Errors:\"0\", Exceptions:\"0\", StartTime:\"2026-11-03 14:58:25 +0530\", Successes:\"1\", TestCase:\"MainWorkflow.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-03 14:58:43.734 +0530"
+			},
+		{
+				"message": "Execution Time 0:00:18 MainWorkflow.script",
+				"identifier": "SUCCESS",
+				"timestamp": "2026-11-03 14:58:43.773 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-03 14:58:25.111 +0530"
+}

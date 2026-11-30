@@ -1,0 +1,39 @@
+﻿2026-11-04 09:33:41.963 +0530	START		Running MainWorkFlow.script
+2026-11-04 09:33:42.450 +0530	typetext		[windowsAltKey][F4]	3	on_launchapplication	LaunchApplication.script
+2026-11-04 09:33:44.512 +0530	typetext		[windowsKey]r	7	on_launchapplication	LaunchApplication.script
+2026-11-04 09:33:48.435 +0530	typetext		chrome --incognito https://opensource-demo.orangehrmlive.com/	11	on_launchapplication	LaunchApplication.script
+2026-11-04 09:33:49.187 +0530	typetext		[return]	12	on_launchapplication	LaunchApplication.script
+2026-11-04 09:33:59.015 +0530	waitfor	Username	found at (770, 619)	15	on_launchapplication	LaunchApplication.script
+2026-11-04 09:34:00.186 +0530	ImageFound	Username	found at (770, 619)	19	on_launchapplication	LaunchApplication.script
+2026-11-04 09:34:00.190 +0530	LogSuccess		Assertion Succeeded: OrangeHRM login page not loaded(true: ImageFound("Username"))	19	on_launchapplication	LaunchApplication.script
+2026-11-04 09:34:01.016 +0530	click	Username	at (770, 619)	2	on_login	Login.script
+2026-11-04 09:34:01.908 +0530	typetext		Admin	3	on_login	Login.script
+2026-11-04 09:34:02.672 +0530	typetext		[escape]	5	on_login	Login.script
+2026-11-04 09:34:03.742 +0530	click	Password	at (763, 701)	7	on_login	Login.script
+2026-11-04 09:34:04.704 +0530	typetext		admin123	8	on_login	Login.script
+2026-11-04 09:34:05.685 +0530	click	Login	at (768, 780)	10	on_login	Login.script
+2026-11-04 09:34:07.833 +0530	waitfor	Dashboard	found at (337, 122)	12	on_login	Login.script
+2026-11-04 09:34:08.000 +0530	ImageFound	Dashboard	found at (337, 122)	14	on_login	Login.script
+2026-11-04 09:34:08.007 +0530	LogSuccess		Assertion Succeeded: Login Failed(true: ImageFound("Dashboard"))	14	on_login	Login.script
+2026-11-04 09:34:14.294 +0530	click	(TEXT:"PIM")	at (72, 301)	2	on_pimnavigation	PIMNavigation.script
+2026-11-04 09:34:15.773 +0530	ImageFound	EmployeeList	found at (485, 180)	4	on_pimnavigation	PIMNavigation.script
+2026-11-04 09:34:15.777 +0530	Log		Employee List page loaded successfully	6	on_pimnavigation	PIMNavigation.script
+2026-11-04 09:34:16.372 +0530	ImageFound	RecordsFound	found at (418, 688)	11	on_pimnavigation	PIMNavigation.script
+2026-11-04 09:34:16.375 +0530	LogSuccess		Assertion Succeeded: (true: ImageFound(Image:"RecordsFound", WaitFor:5))	11	on_pimnavigation	PIMNavigation.script
+2026-11-04 09:34:18.442 +0530	click	(TEXT:"Add")	at (569, 178)	2	on_addemployee	AddEmployee.script
+2026-11-04 09:34:20.832 +0530	ImageFound	(TEXT:"Add Employee")	found at (597, 179)	3	on_addemployee	AddEmployee.script
+2026-11-04 09:34:20.836 +0530	LogSuccess		Assertion Succeeded: (true: ImageFound(Text: "Add Employee", waitFor:5))	3	on_addemployee	AddEmployee.script
+2026-11-04 09:34:23.266 +0530	click	(TEXT:"First Name")	at (769, 357)	5	on_addemployee	AddEmployee.script
+2026-11-04 09:34:24.182 +0530	typetext		Anjali	6	on_addemployee	AddEmployee.script
+2026-11-04 09:34:28.201 +0530	click	(TEXT:"Middle Name")	at (1143, 357)	7	on_addemployee	AddEmployee.script
+2026-11-04 09:34:29.083 +0530	typetext		Reddy	8	on_addemployee	AddEmployee.script
+2026-11-04 09:34:32.199 +0530	click	(TEXT:"Last Name")	at (1504, 357)	9	on_addemployee	AddEmployee.script
+2026-11-04 09:34:33.117 +0530	typetext		Kondra	10	on_addemployee	AddEmployee.script
+2026-11-04 09:34:33.928 +0530	click		at (776, 445)	15	on_addemployee	AddEmployee.script
+2026-11-04 09:34:34.685 +0530	typetext		[controlKey]a	16	on_addemployee	AddEmployee.script
+2026-11-04 09:34:35.431 +0530	typetext		[backspace]	17	on_addemployee	AddEmployee.script
+2026-11-04 09:34:36.271 +0530	typetext		1100	18	on_addemployee	AddEmployee.script
+2026-11-04 09:34:39.623 +0530	click	(TEXT:"Save")	at (1786, 578)	20	on_addemployee	AddEmployee.script
+2026-11-04 09:35:04.373 +0530	ImageFound	(TEXT:"Successfully Saved")	Unable to Find Image (TEXT:"Successfully Saved"). Text not found.	21	on_addemployee	AddEmployee.script
+2026-11-04 09:35:04.426 +0530	EndTestCase		(Duration:"82.451", Errors:"1", Exceptions:"0", StartTime:"2026-11-04 09:33:41 +0530", Successes:"4", TestCase:"MainWorkFlow.script", Warnings:"0")
+2026-11-04 09:35:04.572 +0530	FAILURE	Screen_Error.png	AssertionFailed: Employee creation failed(false: ImageFound(Text:"Successfully Saved", WaitFor:15)) -- Execution Time 0:01:22 MainWorkFlow.script

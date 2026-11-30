@@ -1,0 +1,5 @@
+﻿2026-11-13 12:44:23.448 +0530	START		Running MainWorkFlow.script
+2026-11-13 12:44:23.825 +0530	LogError		Workflow failed at: Launch Application	82	on_mainworkflow	MainWorkFlow.script
+2026-11-13 12:44:23.831 +0530	LogError		Syntax Error at line 24: can't understand "LaunchApplication" at character 5	83	on_mainworkflow	MainWorkFlow.script
+2026-11-13 12:44:23.855 +0530	EndTestCase		(Duration:"0.407", Errors:"2", Exceptions:"0", StartTime:"2026-11-13 12:44:23 +0530", Successes:"0", TestCase:"MainWorkFlow.script", Warnings:"0")
+2026-11-13 12:44:24.176 +0530	FAILURE	Screen_Error.png	Script Error: Number of Errors logged: 2 -- Execution Time 0:00:00 MainWorkFlow.script

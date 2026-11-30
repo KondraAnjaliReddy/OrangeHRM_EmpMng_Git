@@ -1,0 +1,5 @@
+﻿2026-11-12 10:18:10.201 +0530	START		Running MainWorkFlow.script
+2026-11-12 10:18:10.341 +0530	LogError		Workflow failed at: Launch Application	62	on_mainworkflow	MainWorkFlow.script
+2026-11-12 10:18:10.348 +0530	LogError		Runtime Error at line 18: STUnknownMessage - ERROR: No Such Command: 'launchapplication'	63	on_mainworkflow	MainWorkFlow.script
+2026-11-12 10:18:10.383 +0530	EndTestCase		(Duration:"0.178", Errors:"2", Exceptions:"0", StartTime:"2026-11-12 10:18:10 +0530", Successes:"0", TestCase:"MainWorkFlow.script", Warnings:"0")
+2026-11-12 10:18:10.605 +0530	FAILURE	Screen_Error.png	Script Error: Number of Errors logged: 2 -- Execution Time 0:00:00 MainWorkFlow.script

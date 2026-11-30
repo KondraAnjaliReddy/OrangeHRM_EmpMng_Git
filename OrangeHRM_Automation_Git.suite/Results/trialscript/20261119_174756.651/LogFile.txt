@@ -1,0 +1,27 @@
+﻿2026-11-19 17:47:56.667 +0530	START		Running trialscript.script
+2026-11-19 17:47:57.952 +0530	ImageFound	Chrome.png	Unable to Find Image Chrome.png	4	on_launchapplication	OrangeHRMAccess.script
+2026-11-19 17:47:58.016 +0530	typetext		[windowsAltKey][F4]	5	on_launchapplication	OrangeHRMAccess.script
+2026-11-19 17:48:02.186 +0530	ImageFound	Chrome.png	Unable to Find Image Chrome.png	8	on_launchapplication	OrangeHRMAccess.script
+2026-11-19 17:48:02.250 +0530	typetext		[windowsAltKey][F4]	5	on_launchapplication	OrangeHRMAccess.script
+2026-11-19 17:48:05.425 +0530	ImageFound	Chrome.png	Unable to Find Image Chrome.png	8	on_launchapplication	OrangeHRMAccess.script
+2026-11-19 17:48:05.512 +0530	typetext		[windowsAltKey][F4]	5	on_launchapplication	OrangeHRMAccess.script
+2026-11-19 17:48:08.695 +0530	ImageFound	Chrome.png	Unable to Find Image Chrome.png	8	on_launchapplication	OrangeHRMAccess.script
+2026-11-19 17:48:08.763 +0530	typetext		[windowsAltKey][F4]	5	on_launchapplication	OrangeHRMAccess.script
+2026-11-19 17:48:11.934 +0530	ImageFound	Chrome.png	Unable to Find Image Chrome.png	8	on_launchapplication	OrangeHRMAccess.script
+2026-11-19 17:48:11.990 +0530	typetext		[windowsAltKey][F4]	5	on_launchapplication	OrangeHRMAccess.script
+2026-11-19 17:48:15.233 +0530	ImageFound	Chrome.png	Unable to Find Image Chrome.png	8	on_launchapplication	OrangeHRMAccess.script
+2026-11-19 17:48:15.294 +0530	typetext		[windowsAltKey][F4]	5	on_launchapplication	OrangeHRMAccess.script
+2026-11-19 17:48:18.494 +0530	ImageFound	Chrome.png	Unable to Find Image Chrome.png	8	on_launchapplication	OrangeHRMAccess.script
+2026-11-19 17:48:18.543 +0530	typetext		[windowsAltKey][F4]	5	on_launchapplication	OrangeHRMAccess.script
+2026-11-19 17:48:21.766 +0530	ImageFound	Chrome.png	Unable to Find Image Chrome.png	8	on_launchapplication	OrangeHRMAccess.script
+2026-11-19 17:48:21.830 +0530	typetext		[windowsAltKey][F4]	5	on_launchapplication	OrangeHRMAccess.script
+2026-11-19 17:48:25.053 +0530	ImageFound	Chrome.png	Unable to Find Image Chrome.png	8	on_launchapplication	OrangeHRMAccess.script
+2026-11-19 17:48:25.107 +0530	typetext		[windowsAltKey][F4]	5	on_launchapplication	OrangeHRMAccess.script
+2026-11-19 17:48:28.353 +0530	ImageFound	Chrome.png	Unable to Find Image Chrome.png	8	on_launchapplication	OrangeHRMAccess.script
+2026-11-19 17:48:28.407 +0530	typetext		[windowsAltKey][F4]	5	on_launchapplication	OrangeHRMAccess.script
+2026-11-19 17:48:31.607 +0530	ImageFound	Chrome.png	Unable to Find Image Chrome.png	8	on_launchapplication	OrangeHRMAccess.script
+2026-11-19 17:48:34.222 +0530	ImageFound	Chrome	Unable to Find Image Chrome	9	on_launchapplication	OrangeHRMAccess.script
+2026-11-19 17:48:34.255 +0530	LogError		LaunchApplication failed: Browser windows could not be closed(false: ImageFound(Image:"Chrome"))	16	on_launchapplication	OrangeHRMAccess.script
+2026-11-19 17:48:34.287 +0530	Throw		AssertionFailed - Browser windows could not be closed(false: ImageFound(Image:"Chrome"))	17	on_launchapplication	OrangeHRMAccess.script
+2026-11-19 17:48:34.326 +0530	EndTestCase		(Duration:"37.657", Errors:"2", Exceptions:"1", StartTime:"2026-11-19 17:47:56 +0530", Successes:"0", TestCase:"trialscript.script", Warnings:"0")
+2026-11-19 17:48:34.784 +0530	FAILURE	Screen_Error.png	AssertionFailed: Browser windows could not be closed(false: ImageFound(Image:"Chrome")) -- Execution Time 0:00:37 trialscript.script

@@ -1,0 +1,46 @@
+{
+	"entries": [
+		{
+				"message": "Running AddEmployee.script",
+				"identifier": "START",
+				"timestamp": "2026-11-09 12:39:49.155 +0530"
+			},
+		{
+				"handlerName": "on_addemployee",
+				"timestamp": "2026-11-09 12:39:50.968 +0530",
+				"scriptName": "AddEmployee.script",
+				"message": "at (536, 62)",
+				"image": "(TEXT:\"Add\")",
+				"handlerLine": 3,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_addemployee",
+				"timestamp": "2026-11-09 12:39:53.396 +0530",
+				"scriptName": "AddEmployee.script",
+				"message": "found at (382, 279)",
+				"image": "(TEXT:\"Add Employee\")",
+				"handlerLine": 4,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_addemployee",
+				"timestamp": "2026-11-09 12:39:53.412 +0530",
+				"message": "Assertion Succeeded: (true: ImageFound(Text:\"Add Employee\", WaitFor:5))",
+				"scriptName": "AddEmployee.script",
+				"handlerLine": 4,
+				"identifier": "LogSuccess"
+			},
+		{
+				"message": "(Duration:\"203.745\", Errors:\"1\", Exceptions:\"0\", StartTime:\"2026-11-09 12:39:49 +0530\", Successes:\"1\", TestCase:\"AddEmployee.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-09 12:43:12.907 +0530"
+			},
+		{
+				"message": "Execution Time 0:03:23 AddEmployee.script",
+				"identifier": "ABORTED",
+				"timestamp": "2026-11-09 12:43:12.923 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-09 12:39:49.157 +0530"
+}

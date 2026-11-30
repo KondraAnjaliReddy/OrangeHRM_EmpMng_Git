@@ -1,0 +1,38 @@
+﻿2026-11-18 15:30:05.483 +0530	START		Running MainScript.script
+2026-11-18 15:30:05.606 +0530	Log		Reading external JSON test data	9	on_mainscript	MainScript.script
+2026-11-18 15:30:05.655 +0530	Log		Test data loaded successfully	11	on_mainscript	MainScript.script
+2026-11-18 15:30:05.662 +0530	Log		Launching OrangeHRM	14	on_mainscript	MainScript.script
+2026-11-18 15:30:08.437 +0530	ImageFound	Postman	Unable to Find Image Postman	4	on_launchapplication	OrangeHRMAccess.script
+2026-11-18 15:30:08.488 +0530	typetext		[windowsAltKey][F4]	8	on_launchapplication	OrangeHRMAccess.script
+2026-11-18 15:30:10.609 +0530	ImageFound	Postman	found at (270, 131)	4	on_launchapplication	OrangeHRMAccess.script
+2026-11-18 15:30:10.812 +0530	ImageFound	Postman	found at (270, 131)	12	on_launchapplication	OrangeHRMAccess.script
+2026-11-18 15:30:10.821 +0530	LogSuccess		Assertion Succeeded: Browser windows could not be closed(true: ImageFound(Image:"Postman"))	12	on_launchapplication	OrangeHRMAccess.script
+2026-11-18 15:30:10.954 +0530	typetext		[windowsKey]r	15	on_launchapplication	OrangeHRMAccess.script
+2026-11-18 15:30:14.375 +0530	ImageFound	(TEXT:"Run")	found at (54, 829)	2	on_validatepage	CommonHandlers.script
+2026-11-18 15:30:14.380 +0530	LogSuccess		Assertion Succeeded: Run not displayed(true: ImageFound(Text:pageElement))	2	on_validatepage	CommonHandlers.script
+2026-11-18 15:30:16.531 +0530	typetext		chrome --incognito  https://opensource-demo.orangehrmlive.com/[return]	19	on_launchapplication	OrangeHRMAccess.script
+2026-11-18 15:30:43.708 +0530	ImageFound	(TEXT:"Username")	found at (586, 472)	2	on_validatepage	CommonHandlers.script
+2026-11-18 15:30:43.712 +0530	LogSuccess		Assertion Succeeded: Username not displayed(true: ImageFound(Text:pageElement))	2	on_validatepage	CommonHandlers.script
+2026-11-18 15:30:43.810 +0530	Log		Performing admin login	18	on_mainscript	MainScript.script
+2026-11-18 15:30:45.296 +0530	waitfor	(TEXT:"Username")	found at (586, 472)	3	on_login	OrangeHRMAccess.script
+2026-11-18 15:30:48.775 +0530	EveryImageLocation	(TEXT:"Username")	found 2 images	8	on_login	OrangeHRMAccess.script
+2026-11-18 15:30:53.570 +0530	EveryImageLocation	(TEXT:"Username")	found 2 images	13	on_login	OrangeHRMAccess.script
+2026-11-18 15:30:58.149 +0530	EveryImageLocation	(TEXT:"Username")	found 3 images	13	on_login	OrangeHRMAccess.script
+2026-11-18 15:30:58.436 +0530	click		at (561, 594)	21	on_login	OrangeHRMAccess.script
+2026-11-18 15:30:59.314 +0530	typetext		Admin	22	on_login	OrangeHRMAccess.script
+2026-11-18 15:31:03.356 +0530	EveryImageLocation	(TEXT:"Password")	found 3 images	26	on_login	OrangeHRMAccess.script
+2026-11-18 15:31:03.661 +0530	click		at (560, 680)	39	on_login	OrangeHRMAccess.script
+2026-11-18 15:31:04.618 +0530	typetext		admin123	40	on_login	OrangeHRMAccess.script
+2026-11-18 15:31:04.993 +0530	set		SEARCHRECTANGLE = [[0,540],[1920,1080]]	9	on_commonclick	CommonHandlers.script
+2026-11-18 15:31:06.081 +0530	click	(TEXT:"Login")	at (750, 751)	11	on_commonclick	CommonHandlers.script
+2026-11-18 15:31:06.089 +0530	set		SEARCHRECTANGLE = 	12	on_commonclick	CommonHandlers.script
+2026-11-18 15:31:17.123 +0530	ImageFound	(TEXT:"Dashboard")	found at (528, 62)	2	on_validatepage	CommonHandlers.script
+2026-11-18 15:31:17.135 +0530	LogSuccess		Assertion Succeeded: Dashboard not displayed(true: ImageFound(Text:pageElement))	2	on_validatepage	CommonHandlers.script
+2026-11-18 15:31:17.224 +0530	Log		Login successful	48	on_login	OrangeHRMAccess.script
+2026-11-18 15:31:17.485 +0530	capturescreen	Dashboard.png		2	on_captureevidence	CommonHandlers.script
+2026-11-18 15:31:17.493 +0530	Log		Screenshot saved: Dashboard	3	on_captureevidence	CommonHandlers.script
+2026-11-18 15:31:17.655 +0530	set		SEARCHRECTANGLE = [[0,0],[1920,540]]	9	on_commonclick	CommonHandlers.script
+2026-11-18 15:31:19.533 +0530	click	(TEXT:"PIM")	at (61, 296)	11	on_commonclick	CommonHandlers.script
+2026-11-18 15:31:19.572 +0530	set		SEARCHRECTANGLE = 	12	on_commonclick	CommonHandlers.script
+2026-11-18 15:31:41.987 +0530	EndTestCase		(Duration:"96.498", Errors:"1", Exceptions:"0", StartTime:"2026-11-18 15:30:05 +0530", Successes:"4", TestCase:"MainScript.script", Warnings:"0")
+2026-11-18 15:31:42.000 +0530	ABORTED		Execution Time 0:01:36 MainScript.script

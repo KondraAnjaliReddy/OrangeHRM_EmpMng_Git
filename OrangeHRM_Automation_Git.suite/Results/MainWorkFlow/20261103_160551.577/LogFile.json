@@ -1,0 +1,60 @@
+{
+	"entries": [
+		{
+				"message": "Running MainWorkFlow.script",
+				"identifier": "START",
+				"timestamp": "2026-11-03 16:05:51.587 +0530"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-03 16:05:51.717 +0530",
+				"message": "[windowsKey]r",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 4,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-03 16:05:55.256 +0530",
+				"message": "chrome https://opensource-demo.orangehrmlive.com/",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 8,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-03 16:05:56.004 +0530",
+				"message": "[return]",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 9,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-03 16:06:08.969 +0530",
+				"scriptName": "LaunchApplication.script",
+				"message": "Unable to Find Image Username",
+				"image": "Username",
+				"handlerLine": 16,
+				"identifier": "ImageFound"
+			},
+		{
+				"message": "(Duration:\"17.409\", Errors:\"1\", Exceptions:\"0\", StartTime:\"2026-11-03 16:05:51 +0530\", Successes:\"0\", TestCase:\"MainWorkFlow.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-03 16:06:09.001 +0530"
+			},
+		{
+				"image": "C:/Users/anjali.kondra/OneDrive - Ideabytes/Desktop/Eggplant/OrangeHRM_Automation.suite/Results/MainWorkFlow/20261103_160551.577/Screen_Error.png",
+				"message": "CapturedErrorScreenshot",
+				"identifier": "Error Screen",
+				"timestamp": "2026-11-03 16:06:09.197 +0530"
+			},
+		{
+				"image": "Screen_Error.png",
+				"message": "AssertionFailed: OrangeHRM login page not loaded(false: ImageFound(\"Username\")) -- Execution Time 0:00:17 MainWorkFlow.script",
+				"identifier": "FAILURE",
+				"timestamp": "2026-11-03 16:06:09.202 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-03 16:05:51.589 +0530"
+}

@@ -1,0 +1,23 @@
+﻿2026-11-10 17:21:39.307 +0530	START		Running MainWorkFlow.script
+2026-11-10 17:21:39.511 +0530	typetext		[windowsAltKey][F4]	4	on_launchapplication	LaunchApplication.script
+2026-11-10 17:21:41.597 +0530	typetext		[windowsKey]r	8	on_launchapplication	LaunchApplication.script
+2026-11-10 17:21:45.621 +0530	typetext		chrome --incognito  https://opensource-demo.orangehrmlive.com/	12	on_launchapplication	LaunchApplication.script
+2026-11-10 17:21:46.369 +0530	typetext		[return]	13	on_launchapplication	LaunchApplication.script
+2026-11-10 17:21:47.132 +0530	typetext		[windowsKey][upArrow]	15	on_launchapplication	LaunchApplication.script
+2026-11-10 17:21:47.907 +0530	typetext		[windowsKey][upArrow]	16	on_launchapplication	LaunchApplication.script
+2026-11-10 17:21:48.668 +0530	typetext		[windowsKey][upArrow]	17	on_launchapplication	LaunchApplication.script
+2026-11-10 17:21:49.433 +0530	typetext		[windowsKey][downArrow]	18	on_launchapplication	LaunchApplication.script
+2026-11-10 17:21:50.193 +0530	typetext		[windowsKey][upArrow]	19	on_launchapplication	LaunchApplication.script
+2026-11-10 17:22:19.326 +0530	waitfor	(TEXT:"Username")	found at (587, 501)	23	on_launchapplication	LaunchApplication.script
+2026-11-10 17:22:20.372 +0530	ImageFound	(TEXT:"OrangeHRM")	found at (103, 21)	26	on_launchapplication	LaunchApplication.script
+2026-11-10 17:22:20.375 +0530	LogSuccess		Assertion Succeeded: OrangeHRM login page not loaded(true: ImageFound(Text:"OrangeHRM"))	26	on_launchapplication	LaunchApplication.script
+2026-11-10 17:22:21.667 +0530	waitfor	(TEXT:"Username")	found at (586, 495)	3	on_login	Login.script
+2026-11-10 17:22:24.630 +0530	EveryImageLocation	(TEXT:"Username")	found 3 images	4	on_login	Login.script
+2026-11-10 17:22:27.104 +0530	EveryImageLocation	(TEXT:"Username")	found 2 images	8	on_login	Login.script
+2026-11-10 17:22:27.234 +0530	click		at current mouse point (773, 780)	9	on_login	Login.script
+2026-11-10 17:22:28.115 +0530	typetext		Admin	10	on_login	Login.script
+2026-11-10 17:22:29.091 +0530	waitfor	(TEXT:"Password")	found at (572, 666)	12	on_login	Login.script
+2026-11-10 17:22:31.248 +0530	EveryImageLocation	(TEXT:"Password")	found 3 images	13	on_login	Login.script
+2026-11-10 17:22:33.193 +0530	Exception		Searching For Image: OCR Error: Operation was aborted	17	on_login	Login.script
+2026-11-10 17:22:33.231 +0530	EndTestCase		(Duration:"53.918", Errors:"1", Exceptions:"1", StartTime:"2026-11-10 17:21:39 +0530", Successes:"1", TestCase:"MainWorkFlow.script", Warnings:"0")
+2026-11-10 17:22:33.239 +0530	ABORTED		Execution Time 0:00:53 MainWorkFlow.script

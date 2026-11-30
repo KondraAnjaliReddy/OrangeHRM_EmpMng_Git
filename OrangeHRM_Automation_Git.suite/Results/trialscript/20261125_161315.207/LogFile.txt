@@ -1,0 +1,11 @@
+﻿2026-11-25 16:13:15.225 +0530	START		Running trialscript.script
+2026-11-25 16:13:15.354 +0530	Log		LAUNCH HANDLER UPDATED VERSION	4	on_launchapplication	OrangeHRMAccess.script
+2026-11-25 16:13:15.366 +0530	Log		Loading test data for: TC_001	5	on_launchapplication	OrangeHRMAccess.script
+2026-11-25 16:13:15.431 +0530	Log		Loaded username: Admin	9	on_readtestdata	CommonHandlers.script
+2026-11-25 16:13:15.484 +0530	Log		JSON username: 	7	on_launchapplication	OrangeHRMAccess.script
+2026-11-25 16:13:15.509 +0530	Log		JSON firstName: 	8	on_launchapplication	OrangeHRMAccess.script
+2026-11-25 16:13:15.515 +0530	Exception		Remote Connection Unavailable	11	on_launchapplication	OrangeHRMAccess.script
+2026-11-25 16:13:15.541 +0530	LogError		LaunchApplication failed: ImageFound Error - Remote Connection Unavailable	23	on_launchapplication	OrangeHRMAccess.script
+2026-11-25 16:13:15.548 +0530	Throw		No Remote Connection - ImageFound Error - Remote Connection Unavailable	24	on_launchapplication	OrangeHRMAccess.script
+2026-11-25 16:13:15.599 +0530	EndTestCase		(Duration:"0.373", Errors:"2", Exceptions:"2", StartTime:"2026-11-25 16:13:15 +0530", Successes:"0", TestCase:"trialscript.script", Warnings:"0")
+2026-11-25 16:13:15.691 +0530	FAILURE		No Remote Connection: ImageFound Error - Remote Connection Unavailable -- Execution Time 0:00:00 trialscript.script

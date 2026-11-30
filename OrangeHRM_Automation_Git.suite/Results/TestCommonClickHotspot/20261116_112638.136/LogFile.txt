@@ -1,0 +1,5 @@
+﻿2026-11-16 11:26:38.149 +0530	START		Running TestCommonClick.script
+2026-11-16 11:26:41.129 +0530	click	(TEXT:"PIM")	at (72, 301)	2	on_commonclick	CommonHandlers.script
+2026-11-16 11:26:51.133 +0530	ImageFound	(TEXT:"Employee Information")	Unable to Find Image (TEXT:"Employee Information"). Text not found.	7	on_testcommonclick	TestCommonClick.script
+2026-11-16 11:26:51.162 +0530	EndTestCase		(Duration:"13.006", Errors:"1", Exceptions:"0", StartTime:"2026-11-16 11:26:38 +0530", Successes:"0", TestCase:"TestCommonClick.script", Warnings:"0")
+2026-11-16 11:26:51.339 +0530	FAILURE	Screen_Error.png	AssertionFailed: PIM navigation failed(false: ImageFound(Text:"Employee Information", WaitFor:5)) -- Execution Time 0:00:13 TestCommonClick.script

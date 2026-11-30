@@ -1,0 +1,21 @@
+﻿2026-11-18 12:24:34.382 +0530	START		Running MainScript.script
+2026-11-18 12:24:34.599 +0530	Log		Reading external JSON test data	9	on_mainscript	MainScript.script
+2026-11-18 12:24:34.678 +0530	Log		Test data loaded successfully	11	on_mainscript	MainScript.script
+2026-11-18 12:24:34.678 +0530	Log		Launching OrangeHRM	14	on_mainscript	MainScript.script
+2026-11-18 12:24:37.431 +0530	ImageFound	Postman	Unable to Find Image Postman	4	on_launchapplication	OrangeHRMAccess.script
+2026-11-18 12:24:37.493 +0530	typetext		[windowsAltKey][F4]	8	on_launchapplication	OrangeHRMAccess.script
+2026-11-18 12:24:42.159 +0530	ImageFound	Postman	Unable to Find Image Postman	4	on_launchapplication	OrangeHRMAccess.script
+2026-11-18 12:24:43.885 +0530	typetext		[windowsAltKey][F4]	8	on_launchapplication	OrangeHRMAccess.script
+2026-11-18 12:24:49.661 +0530	ImageFound	Postman	Unable to Find Image Postman	4	on_launchapplication	OrangeHRMAccess.script
+2026-11-18 12:24:49.724 +0530	typetext		[windowsAltKey][F4]	8	on_launchapplication	OrangeHRMAccess.script
+2026-11-18 12:24:54.327 +0530	ImageFound	Postman	Unable to Find Image Postman	4	on_launchapplication	OrangeHRMAccess.script
+2026-11-18 12:24:54.390 +0530	typetext		[windowsAltKey][F4]	8	on_launchapplication	OrangeHRMAccess.script
+2026-11-18 12:24:58.933 +0530	ImageFound	Postman	Unable to Find Image Postman	4	on_launchapplication	OrangeHRMAccess.script
+2026-11-18 12:24:58.998 +0530	typetext		[windowsAltKey][F4]	8	on_launchapplication	OrangeHRMAccess.script
+2026-11-18 12:25:03.664 +0530	ImageFound	Postman	Unable to Find Image Postman	4	on_launchapplication	OrangeHRMAccess.script
+2026-11-18 12:25:03.727 +0530	typetext		[windowsAltKey][F4]	8	on_launchapplication	OrangeHRMAccess.script
+2026-11-18 12:25:08.290 +0530	ImageFound	Postman	Unable to Find Image Postman	4	on_launchapplication	OrangeHRMAccess.script
+2026-11-18 12:25:08.352 +0530	typetext		[windowsAltKey][F4]	8	on_launchapplication	OrangeHRMAccess.script
+2026-11-18 12:25:12.893 +0530	ImageFound	Postman	Unable to Find Image Postman	4	on_launchapplication	OrangeHRMAccess.script
+2026-11-18 12:25:14.546 +0530	EndTestCase		(Duration:"40.152", Errors:"1", Exceptions:"0", StartTime:"2026-11-18 12:24:34 +0530", Successes:"0", TestCase:"MainScript.script", Warnings:"0")
+2026-11-18 12:25:14.556 +0530	ABORTED		Execution Time 0:00:40 MainScript.script

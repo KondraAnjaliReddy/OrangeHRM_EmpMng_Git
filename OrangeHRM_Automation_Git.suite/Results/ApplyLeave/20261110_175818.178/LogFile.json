@@ -1,0 +1,90 @@
+{
+	"entries": [
+		{
+				"message": "Running ApplyLeave.script",
+				"identifier": "START",
+				"timestamp": "2026-11-10 17:58:18.183 +0530"
+			},
+		{
+				"handlerName": "on_applyleave",
+				"timestamp": "2026-11-10 17:58:20.299 +0530",
+				"scriptName": "ApplyLeave.script",
+				"message": "at (399, 277)",
+				"image": "(TEXT:\"Leave\")",
+				"handlerLine": 3,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_applyleave",
+				"timestamp": "2026-11-10 17:58:23.202 +0530",
+				"scriptName": "ApplyLeave.script",
+				"message": "at (350, 279)",
+				"image": "(TEXT:\"Apply\")",
+				"handlerLine": 4,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_applyleave",
+				"timestamp": "2026-11-10 17:58:25.915 +0530",
+				"scriptName": "ApplyLeave.script",
+				"message": "at (351, 350)",
+				"image": "(TEXT:\"Leave Type\")",
+				"handlerLine": 7,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_applyleave",
+				"timestamp": "2026-11-10 17:58:28.388 +0530",
+				"scriptName": "ApplyLeave.script",
+				"message": "found at (352, 437)",
+				"image": "(TEXT:\"CAN\")",
+				"handlerLine": 8,
+				"identifier": "waitfor"
+			},
+		{
+				"handlerName": "on_applyleave",
+				"timestamp": "2026-11-10 17:58:30.953 +0530",
+				"scriptName": "ApplyLeave.script",
+				"message": "at (352, 437)",
+				"image": "(TEXT:\"CAN\")",
+				"handlerLine": 9,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_applyleave",
+				"timestamp": "2026-11-10 17:58:33.157 +0530",
+				"scriptName": "ApplyLeave.script",
+				"message": "found at (352, 351)",
+				"image": "(TEXT:\"CAN\")",
+				"handlerLine": 10,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_applyleave",
+				"timestamp": "2026-11-10 17:58:33.160 +0530",
+				"message": "Assertion Succeeded: Leave type not selected(true: ImageFound(Text:\"CAN\", WaitFor:5))",
+				"scriptName": "ApplyLeave.script",
+				"handlerLine": 10,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_applyleave",
+				"timestamp": "2026-11-10 17:58:34.902 +0530",
+				"message": "Searching For Image: OCR Error: Operation was aborted",
+				"scriptName": "ApplyLeave.script",
+				"handlerLine": 13,
+				"identifier": "Exception"
+			},
+		{
+				"message": "(Duration:\"16.74\", Errors:\"1\", Exceptions:\"1\", StartTime:\"2026-11-10 17:58:18 +0530\", Successes:\"1\", TestCase:\"ApplyLeave.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-10 17:58:34.928 +0530"
+			},
+		{
+				"message": "Execution Time 0:00:16 ApplyLeave.script",
+				"identifier": "ABORTED",
+				"timestamp": "2026-11-10 17:58:34.949 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-10 17:58:18.186 +0530"
+}

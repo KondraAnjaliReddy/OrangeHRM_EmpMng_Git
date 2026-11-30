@@ -1,0 +1,14 @@
+﻿2026-11-11 10:28:56.564 +0530	START		Running EmployeeDeletion.script
+2026-11-11 10:29:00.511 +0530	click	(TEXT:"PIM")	at (72, 301)	3	on_employeedeletion	EmployeeDeletion.script
+2026-11-11 10:29:10.274 +0530	waitfor	(TEXT:"Employee Information")	found at (400, 280)	5	on_employeedeletion	EmployeeDeletion.script
+2026-11-11 10:29:12.907 +0530	ImageFound	(TEXT:"Employee Information")	found at (400, 280)	6	on_employeedeletion	EmployeeDeletion.script
+2026-11-11 10:29:12.910 +0530	LogSuccess		Assertion Succeeded: Employee List page not displayed(true: ImageFound(Text:"Employee Information"))	6	on_employeedeletion	EmployeeDeletion.script
+2026-11-11 10:29:15.744 +0530	click	(TEXT:"Employee ID")	at (733, 352)	8	on_employeedeletion	EmployeeDeletion.script
+2026-11-11 10:29:16.504 +0530	typetext		[controlKey]a	9	on_employeedeletion	EmployeeDeletion.script
+2026-11-11 10:29:17.253 +0530	typetext		[backspace]	10	on_employeedeletion	EmployeeDeletion.script
+2026-11-11 10:29:17.971 +0530	typetext			11	on_employeedeletion	EmployeeDeletion.script
+2026-11-11 10:29:21.038 +0530	ImageLocation	(TEXT:"Search")	at (81, 214)	13	on_employeedeletion	EmployeeDeletion.script
+2026-11-11 10:29:21.182 +0530	click		at (81, 214)	14	on_employeedeletion	EmployeeDeletion.script
+2026-11-11 10:29:21.189 +0530	Exception		Image Property List did not contain "ImageName" property	16	on_employeedeletion	EmployeeDeletion.script
+2026-11-11 10:29:21.225 +0530	EndTestCase		(Duration:"24.658", Errors:"1", Exceptions:"1", StartTime:"2026-11-11 10:28:56 +0530", Successes:"1", TestCase:"EmployeeDeletion.script", Warnings:"0")
+2026-11-11 10:29:21.511 +0530	FAILURE	Screen_Error.png	Image Not Found: WaitFor Error - Image Property List did not contain "ImageName" property -- Execution Time 0:00:24 EmployeeDeletion.script

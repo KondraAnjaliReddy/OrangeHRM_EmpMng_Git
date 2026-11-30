@@ -1,0 +1,60 @@
+{
+	"entries": [
+		{
+				"message": "Running trialscript.script",
+				"identifier": "START",
+				"timestamp": "2026-11-25 16:06:18.734 +0530"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-25 16:06:18.813 +0530",
+				"message": "LAUNCH HANDLER UPDATED VERSION",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 4,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-25 16:06:18.813 +0530",
+				"message": "Loading test data for: testcaseName",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 5,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_readtestdata",
+				"timestamp": "2026-11-25 16:06:18.856 +0530",
+				"message": "TestDataError - Test case testcaseName not found",
+				"scriptName": "CommonHandlers.script",
+				"handlerLine": 6,
+				"identifier": "Throw"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-25 16:06:18.876 +0530",
+				"message": "LaunchApplication failed: Test case testcaseName not found",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 23,
+				"identifier": "LogError"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-25 16:06:18.884 +0530",
+				"message": "TestDataError - Test case testcaseName not found",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 24,
+				"identifier": "Throw"
+			},
+		{
+				"message": "(Duration:\"0.151\", Errors:\"2\", Exceptions:\"2\", StartTime:\"2026-11-25 16:06:18 +0530\", Successes:\"0\", TestCase:\"trialscript.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-25 16:06:18.908 +0530"
+			},
+		{
+				"message": "TestDataError: Test case testcaseName not found -- Execution Time 0:00:00 trialscript.script",
+				"identifier": "FAILURE",
+				"timestamp": "2026-11-25 16:06:18.983 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-25 16:06:18.747 +0530"
+}

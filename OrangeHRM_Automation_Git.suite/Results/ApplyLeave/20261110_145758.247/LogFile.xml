@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="ApplyLeave_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-10 14:57:58.247 +0530"
+ tests="1"  failures="1" errors="0" time="51.828000">
+  <properties>
+   <property name="RunDate" value="2026-11-10 14:57:58.247 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="ApplyLeave.script" assertions="1" status="failure"  time="51.816">
+    <failure type="FAILURE" message="STUnknownMessage: ERROR: No Such Function: &apos;screenpart&apos; -- Execution Time 0:00:51 ApplyLeave.script" />
+  </testcase>
+ </testsuite>
+</testsuites>

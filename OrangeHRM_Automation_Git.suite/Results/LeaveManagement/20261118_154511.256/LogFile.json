@@ -1,0 +1,20 @@
+{
+	"entries": [
+		{
+				"message": "Running LeaveManagement.script",
+				"identifier": "START",
+				"timestamp": "2026-11-18 15:45:11.256 +0530"
+			},
+		{
+				"message": "(Duration:\"0\", Errors:\"0\", Exceptions:\"0\", StartTime:\"2026-11-18 15:45:11 +0530\", Successes:\"1\", TestCase:\"LeaveManagement.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-18 15:45:11.272 +0530"
+			},
+		{
+				"message": "Execution Time 0:00:00 LeaveManagement.script",
+				"identifier": "SUCCESS",
+				"timestamp": "2026-11-18 15:45:11.383 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-18 15:45:11.270 +0530"
+}

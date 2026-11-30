@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="ApplyLeave_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-10 14:21:01.452 +0530"
+ tests="1"  failures="0" errors="0" time="95.749000">
+  <properties>
+   <property name="RunDate" value="2026-11-10 14:21:01.452 +0530"/>
+   <property name="Status" value="Aborted"/>
+  </properties>
+  <testcase name="ApplyLeave.script" assertions="1" status="error"  time="95.727">
+    <error type="Exception" message="Unable To Find Image &quot;(TEXT:&quot;Apply&quot;)&quot;. Text not found." />
+  </testcase>
+ </testsuite>
+</testsuites>

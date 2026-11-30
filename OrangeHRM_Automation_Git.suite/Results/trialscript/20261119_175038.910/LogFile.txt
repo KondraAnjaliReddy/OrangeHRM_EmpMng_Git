@@ -1,0 +1,7 @@
+﻿2026-11-19 17:50:38.927 +0530	START		Running trialscript.script
+2026-11-19 17:50:39.180 +0530	ImageFound	Recycle Bin	found at (37, 32)	4	on_launchapplication	OrangeHRMAccess.script
+2026-11-19 17:50:41.756 +0530	ImageFound	Chrome	Unable to Find Image Chrome	9	on_launchapplication	OrangeHRMAccess.script
+2026-11-19 17:50:41.773 +0530	LogError		LaunchApplication failed: Browser windows could not be closed(false: ImageFound(Image:"Chrome"))	16	on_launchapplication	OrangeHRMAccess.script
+2026-11-19 17:50:41.777 +0530	Throw		AssertionFailed - Browser windows could not be closed(false: ImageFound(Image:"Chrome"))	17	on_launchapplication	OrangeHRMAccess.script
+2026-11-19 17:50:41.818 +0530	EndTestCase		(Duration:"2.884", Errors:"2", Exceptions:"1", StartTime:"2026-11-19 17:50:38 +0530", Successes:"0", TestCase:"trialscript.script", Warnings:"0")
+2026-11-19 17:50:42.298 +0530	FAILURE	Screen_Error.png	AssertionFailed: Browser windows could not be closed(false: ImageFound(Image:"Chrome")) -- Execution Time 0:00:02 trialscript.script

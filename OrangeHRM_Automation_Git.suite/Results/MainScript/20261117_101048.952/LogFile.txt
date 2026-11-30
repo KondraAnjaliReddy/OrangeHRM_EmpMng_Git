@@ -1,0 +1,18 @@
+﻿2026-11-17 10:10:48.962 +0530	START		Running MainScript.script
+2026-11-17 10:10:49.127 +0530	Log		Reading external JSON test data	11	on_mainscript	MainScript.script
+2026-11-17 10:10:49.202 +0530	Log		Test data loaded successfully	13	on_mainscript	MainScript.script
+2026-11-17 10:10:49.218 +0530	Log		Launching OrangeHRM	19	on_mainscript	MainScript.script
+2026-11-17 10:10:52.115 +0530	ImageFound	Postman	Unable to Find Image Postman	4	on_launchapplication	OrangeHRMAccess.script
+2026-11-17 10:10:52.174 +0530	typetext		[windowsAltKey][F4]	8	on_launchapplication	OrangeHRMAccess.script
+2026-11-17 10:10:54.330 +0530	ImageFound	Postman	found at (270, 131)	4	on_launchapplication	OrangeHRMAccess.script
+2026-11-17 10:10:54.545 +0530	ImageFound	Postman	found at (270, 131)	12	on_launchapplication	OrangeHRMAccess.script
+2026-11-17 10:10:54.553 +0530	LogSuccess		Assertion Succeeded: Browser windows could not be closed(true: ImageFound(Image:"Postman"))	12	on_launchapplication	OrangeHRMAccess.script
+2026-11-17 10:10:54.645 +0530	typetext		[windowsKey]r	15	on_launchapplication	OrangeHRMAccess.script
+2026-11-17 10:10:57.378 +0530	ImageFound	(TEXT:"Run")	found at (54, 829)	3	on_validatepage	CommonHandlers.script
+2026-11-17 10:10:57.382 +0530	LogSuccess		Assertion Succeeded: Run not displayed(true: ImageFound(Text:pageElement))	3	on_validatepage	CommonHandlers.script
+2026-11-17 10:10:59.408 +0530	typetext		chrome --incognito  https://opensource-demo.orangehrmlive.com/[return]	19	on_launchapplication	OrangeHRMAccess.script
+2026-11-17 10:11:15.845 +0530	ImageFound	(TEXT:"Username")	Unable to Find Image (TEXT:"Username"). Text not found.	22	on_launchapplication	OrangeHRMAccess.script
+2026-11-17 10:11:15.876 +0530	LogError		E2E workflow failed	61	on_mainscript	MainScript.script
+2026-11-17 10:11:15.888 +0530	LogError		Runtime Error at line 22: AssertionFailed - OrangeHRM login page not loaded(false: ImageFound(Text:"Username"))	62	on_mainscript	MainScript.script
+2026-11-17 10:11:15.943 +0530	EndTestCase		(Duration:"26.974", Errors:"2", Exceptions:"0", StartTime:"2026-11-17 10:10:48 +0530", Successes:"2", TestCase:"MainScript.script", Warnings:"0")
+2026-11-17 10:11:16.090 +0530	FAILURE	Screen_Error.png	Script Error: Number of Errors logged: 2 -- Execution Time 0:00:26 MainScript.script

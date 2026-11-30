@@ -1,0 +1,4 @@
+﻿2026-11-10 14:27:15.293 +0530	START		Running ApplyLeave.script
+2026-11-10 14:27:16.142 +0530	Exception		Searching For Image: OCR Error: Operation was aborted	2	on_applyleave	ApplyLeave.script
+2026-11-10 14:27:16.175 +0530	EndTestCase		(Duration:"0.875", Errors:"1", Exceptions:"1", StartTime:"2026-11-10 14:27:15 +0530", Successes:"0", TestCase:"ApplyLeave.script", Warnings:"0")
+2026-11-10 14:27:16.192 +0530	ABORTED		Execution Time 0:00:00 ApplyLeave.script

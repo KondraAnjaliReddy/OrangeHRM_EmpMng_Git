@@ -1,0 +1,9 @@
+﻿2026-11-13 14:43:02.247 +0530	START		Running MainWorkFlow.script
+2026-11-13 14:43:02.934 +0530	ImageFound	Postman	found at (270, 131)	4	on_launchapplication	ApplicationHandlers.script
+2026-11-13 14:43:03.020 +0530	typetext		[windowsKey]r	10	on_launchapplication	ApplicationHandlers.script
+2026-11-13 14:43:10.954 +0530	waitfor	(TEXT:"Run")	found at (54, 829)	3	on_validatepage	CommonUtilities.script
+2026-11-13 14:43:18.318 +0530	Exception		Searching For Image: [TSCasePreservingDictionary-countByEnumeratingWithState:objects:count:] should be overridden by subclass	5	on_validatepage	CommonUtilities.script
+2026-11-13 14:43:19.086 +0530	LogError		Workflow failed at: Launch Application	82	on_mainworkflow	MainWorkFlow.script
+2026-11-13 14:43:19.100 +0530	LogError		Runtime Error at line 5: Image Search Error - ImageFound Error - Searching For Image: [TSCasePreservingDictionary-countByEnumeratingWithState:objects:count:] should be overridden by subclass	83	on_mainworkflow	MainWorkFlow.script
+2026-11-13 14:43:19.136 +0530	EndTestCase		(Duration:"16.882", Errors:"2", Exceptions:"1", StartTime:"2026-11-13 14:43:02 +0530", Successes:"0", TestCase:"MainWorkFlow.script", Warnings:"0")
+2026-11-13 14:43:19.823 +0530	FAILURE	Screen_Error.png	Script Error: Number of Errors logged: 2 -- Execution Time 0:00:16 MainWorkFlow.script

@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="MainWorkFlow_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-13 16:32:55.722 +0530"
+ tests="1"  failures="3" errors="0" time="39.752000">
+  <properties>
+   <property name="RunDate" value="2026-11-13 16:32:55.722 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="MainWorkFlow.script" assertions="3" status="failure"  time="39.733">
+    <failure type="LogError" message="Workflow failed at: Launch Application" />
+    <failure type="LogError" message="Runtime Error at line 17: AssertionFailed - OrangeHRM login page not loaded(false: ImageFound(Text:&quot;Username&quot;))" />
+    <failure type="FAILURE" message="Script Error: Number of Errors logged: 2 -- Execution Time 0:00:39 MainWorkFlow.script" />
+  </testcase>
+ </testsuite>
+</testsuites>

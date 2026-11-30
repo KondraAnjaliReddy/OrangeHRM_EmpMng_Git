@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="ApplyLeave_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-11 17:48:17.023 +0530"
+ tests="1"  failures="2" errors="1" time="35.414000">
+  <properties>
+   <property name="RunDate" value="2026-11-11 17:48:17.023 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="ApplyLeave.script" assertions="2" status="error"  time="35.4">
+    <failure type="LogError" message="No available leave type found" />
+    <failure type="FAILURE" message="Error Running Script Command: click Error - Image Property List did not contain &quot;ImageName&quot; property -- Execution Time 0:00:35 ApplyLeave.script" />
+    <error type="Exception" message="Image Property List did not contain &quot;ImageName&quot; property" />
+  </testcase>
+ </testsuite>
+</testsuites>

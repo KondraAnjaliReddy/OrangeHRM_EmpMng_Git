@@ -1,0 +1,18 @@
+﻿2026-11-04 14:25:13.673 +0530	START		Running MainWorkFlow.script
+2026-11-04 14:25:13.855 +0530	typetext		[windowsAltKey][F4]	3	on_launchapplication	LaunchApplication.script
+2026-11-04 14:25:15.915 +0530	typetext		[windowsKey]r	7	on_launchapplication	LaunchApplication.script
+2026-11-04 14:25:19.831 +0530	typetext		chrome --incognito https://opensource-demo.orangehrmlive.com/	11	on_launchapplication	LaunchApplication.script
+2026-11-04 14:25:20.585 +0530	typetext		[return]	12	on_launchapplication	LaunchApplication.script
+2026-11-04 14:25:36.286 +0530	waitfor	Username	found at (770, 619)	15	on_launchapplication	LaunchApplication.script
+2026-11-04 14:25:36.445 +0530	ImageFound	Username	found at (770, 619)	19	on_launchapplication	LaunchApplication.script
+2026-11-04 14:25:36.450 +0530	LogSuccess		Assertion Succeeded: OrangeHRM login page not loaded(true: ImageFound("Username"))	19	on_launchapplication	LaunchApplication.script
+2026-11-04 14:25:37.695 +0530	ImageLocation	(TEXT:"Username")	at (586, 495)	2	on_login	Login.script
+2026-11-04 14:25:37.810 +0530	click		at (706, 540)	3	on_login	Login.script
+2026-11-04 14:25:38.993 +0530	typetext		Admin	5	on_login	Login.script
+2026-11-04 14:25:40.706 +0530	ImageLocation	(TEXT:"Password")	at (585, 517)	7	on_login	Login.script
+2026-11-04 14:25:40.829 +0530	click		at (705, 562)	8	on_login	Login.script
+2026-11-04 14:25:41.780 +0530	typetext		admin123	9	on_login	Login.script
+2026-11-04 14:25:43.443 +0530	click	(TEXT:"Login")	at (544, 63)	12	on_login	Login.script
+2026-11-04 14:26:30.992 +0530	Exception	Dashboard	Unable To Find Any Image On Screen "Dashboard" within 30.00 seconds	14	on_login	Login.script
+2026-11-04 14:26:31.164 +0530	EndTestCase		(Duration:"77.486", Errors:"1", Exceptions:"1", StartTime:"2026-11-04 14:25:13 +0530", Successes:"1", TestCase:"MainWorkFlow.script", Warnings:"0")
+2026-11-04 14:26:31.173 +0530	ABORTED		Execution Time 0:01:17 MainWorkFlow.script

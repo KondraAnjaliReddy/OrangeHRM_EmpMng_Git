@@ -1,0 +1,82 @@
+{
+	"entries": [
+		{
+				"message": "Running ApplyLeave.script",
+				"identifier": "START",
+				"timestamp": "2026-11-11 17:48:17.032 +0530"
+			},
+		{
+				"handlerName": "on_applyleave",
+				"timestamp": "2026-11-11 17:48:20.699 +0530",
+				"scriptName": "ApplyLeave.script",
+				"message": "at (78, 339)",
+				"image": "(TEXT:\"Leave\")",
+				"handlerLine": 3,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_applyleave",
+				"timestamp": "2026-11-11 17:48:30.882 +0530",
+				"scriptName": "ApplyLeave.script",
+				"message": "at (331, 179)",
+				"image": "(TEXT:\"Apply\")",
+				"handlerLine": 4,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_applyleave",
+				"timestamp": "2026-11-11 17:48:35.103 +0530",
+				"scriptName": "ApplyLeave.script",
+				"message": "at (1497, 352)",
+				"image": "(TEXT:\"Leave Type\")",
+				"handlerLine": 7,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_applyleave",
+				"timestamp": "2026-11-11 17:48:43.864 +0530",
+				"scriptName": "ApplyLeave.script",
+				"message": "Unable to Find Image (TEXT:\"CAN\"). Text not found.",
+				"image": "(TEXT:\"CAN\")",
+				"handlerLine": 8,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_applyleave",
+				"timestamp": "2026-11-11 17:48:52.355 +0530",
+				"scriptName": "ApplyLeave.script",
+				"message": "Unable to Find Image (TEXT:\"US - Vacation\"). Text not found.",
+				"image": "(TEXT:\"US - Vacation\")",
+				"handlerLine": 10,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_applyleave",
+				"timestamp": "2026-11-11 17:48:52.371 +0530",
+				"message": "No available leave type found",
+				"scriptName": "ApplyLeave.script",
+				"handlerLine": 13,
+				"identifier": "LogError"
+			},
+		{
+				"handlerName": "on_applyleave",
+				"timestamp": "2026-11-11 17:48:52.393 +0530",
+				"message": "Image Property List did not contain \"ImageName\" property",
+				"scriptName": "ApplyLeave.script",
+				"handlerLine": 15,
+				"identifier": "Exception"
+			},
+		{
+				"message": "(Duration:\"35.4\", Errors:\"2\", Exceptions:\"1\", StartTime:\"2026-11-11 17:48:17 +0530\", Successes:\"0\", TestCase:\"ApplyLeave.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-11 17:48:52.439 +0530"
+			},
+		{
+				"image": "Screen_Error.png",
+				"message": "Error Running Script Command: click Error - Image Property List did not contain \"ImageName\" property -- Execution Time 0:00:35 ApplyLeave.script",
+				"identifier": "FAILURE",
+				"timestamp": "2026-11-11 17:48:52.819 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-11 17:48:17.036 +0530"
+}

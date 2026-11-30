@@ -1,0 +1,6 @@
+﻿Date Run,Status,Time,# of Errors,# of Warnings,# of Exceptions,Log File,Return Value,Error Message,# of Successes
+2026-11-11 13:04:47.001 +0530,"Failure",0:00:00,1,0,0,"20261111_130447.001/LogFile.txt","","STUnknownMessage -- ERROR: No Such Command: 'validatepage'",0
+2026-11-11 14:02:50.137 +0530,"Failure",0:00:00,1,0,0,"20261111_140250.137/LogFile.txt","","STUnknownMessage -- ERROR: No Such Command: 'validatepage'",0
+2026-11-11 14:05:15.582 +0530,"Failure",0:00:39,1,0,1,"20261111_140515.582/LogFile.txt","","Image Not Found -- WaitFor Error - Unable To Find Any Image On Screen ""(TEXT:""Dashboard"")"" within 20.00 seconds. Text not found.",0
+2026-11-11 14:06:09.831 +0530,"Failure",0:00:42,1,0,1,"20261111_140609.831/LogFile.txt","","Image Not Found -- WaitFor Error - Unable To Find Any Image On Screen ""(TEXT:""Dashboard"")"" within 20.00 seconds. Text not found.",0
+2026-11-11 14:07:28.023 +0530,"Success",0:00:00,0,0,0,"20261111_140728.023/LogFile.txt","","",1

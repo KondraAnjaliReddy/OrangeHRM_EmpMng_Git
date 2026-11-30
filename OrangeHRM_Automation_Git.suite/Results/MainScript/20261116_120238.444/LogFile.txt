@@ -1,0 +1,20 @@
+﻿2026-11-16 12:02:38.452 +0530	START		Running MainScript.script
+2026-11-16 12:02:38.586 +0530	Log		Reading external JSON test data	11	on_mainscript	MainScript.script
+2026-11-16 12:02:38.646 +0530	Log		Test data loaded successfully	13	on_mainscript	MainScript.script
+2026-11-16 12:02:38.666 +0530	Log		Launching OrangeHRM	19	on_mainscript	MainScript.script
+2026-11-16 12:02:41.338 +0530	ImageFound	Postman	Unable to Find Image Postman	4	on_launchapplication	OrangeHRMAccess.script
+2026-11-16 12:02:41.378 +0530	typetext		[windowsAltKey][F4]	8	on_launchapplication	OrangeHRMAccess.script
+2026-11-16 12:02:43.525 +0530	ImageFound	Postman	found at (270, 131)	4	on_launchapplication	OrangeHRMAccess.script
+2026-11-16 12:02:43.664 +0530	ImageFound	Postman	found at (270, 131)	12	on_launchapplication	OrangeHRMAccess.script
+2026-11-16 12:02:43.670 +0530	LogSuccess		Assertion Succeeded: Browser windows could not be closed(true: ImageFound(Image:"Postman"))	12	on_launchapplication	OrangeHRMAccess.script
+2026-11-16 12:02:43.745 +0530	typetext		[windowsKey]r	15	on_launchapplication	OrangeHRMAccess.script
+2026-11-16 12:02:46.659 +0530	ImageFound	(TEXT:"Run")	found at (54, 829)	3	on_validatepage	CommonHandlers.script
+2026-11-16 12:02:46.677 +0530	LogSuccess		Assertion Succeeded: Run not displayed(true: ImageFound(Text:pageElement))	3	on_validatepage	CommonHandlers.script
+2026-11-16 12:02:48.750 +0530	typetext		chrome --incognito  https://opensource-demo.orangehrmlive.com/[return]	19	on_launchapplication	OrangeHRMAccess.script
+2026-11-16 12:03:03.211 +0530	ImageFound	(TEXT:"Username")	found at (586, 472)	22	on_launchapplication	OrangeHRMAccess.script
+2026-11-16 12:03:03.215 +0530	LogSuccess		Assertion Succeeded: OrangeHRM login page not loaded(true: ImageFound(Text:"Username"))	22	on_launchapplication	OrangeHRMAccess.script
+2026-11-16 12:03:03.255 +0530	Log		Performing admin login	23	on_mainscript	MainScript.script
+2026-11-16 12:03:03.363 +0530	LogError		E2E workflow failed	61	on_mainscript	MainScript.script
+2026-11-16 12:03:03.379 +0530	LogError		Runtime Error at line 3 (line 28 of script): BadValue - Bad value for Object expression.  Looking for an object or script identifier, got 'CommonUtilities'.	62	on_mainscript	MainScript.script
+2026-11-16 12:03:03.432 +0530	EndTestCase		(Duration:"24.977", Errors:"2", Exceptions:"0", StartTime:"2026-11-16 12:02:38 +0530", Successes:"3", TestCase:"MainScript.script", Warnings:"0")
+2026-11-16 12:03:03.686 +0530	FAILURE	Screen_Error.png	Script Error: Number of Errors logged: 2 -- Execution Time 0:00:24 MainScript.script

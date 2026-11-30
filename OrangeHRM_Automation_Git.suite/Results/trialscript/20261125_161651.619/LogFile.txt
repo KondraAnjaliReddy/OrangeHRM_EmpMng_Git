@@ -1,0 +1,20 @@
+﻿2026-11-25 16:16:51.629 +0530	START		Running trialscript.script
+2026-11-25 16:16:51.910 +0530	Log		LAUNCH HANDLER UPDATED VERSION	5	on_launchapplication	OrangeHRMAccess.script
+2026-11-25 16:16:51.921 +0530	Log		Loading test data for: TC_001	6	on_launchapplication	OrangeHRMAccess.script
+2026-11-25 16:16:52.004 +0530	Log		Loaded username: Admin	9	on_readtestdata	CommonHandlers.script
+2026-11-25 16:16:52.031 +0530	Log		JSON username: Admin	8	on_launchapplication	OrangeHRMAccess.script
+2026-11-25 16:16:52.035 +0530	Log		JSON firstName: Aaryahi	9	on_launchapplication	OrangeHRMAccess.script
+2026-11-25 16:16:53.248 +0530	ImageFound	Recycle Bin	Unable to Find Image Recycle Bin	12	on_launchapplication	OrangeHRMAccess.script
+2026-11-25 16:16:53.312 +0530	typetext		[windowsAltKey][F4]	13	on_launchapplication	OrangeHRMAccess.script
+2026-11-25 16:16:55.412 +0530	ImageFound	Recycle Bin	found at (37, 30)	16	on_launchapplication	OrangeHRMAccess.script
+2026-11-25 16:16:55.611 +0530	ImageFound	Recycle Bin	found at (37, 30)	17	on_launchapplication	OrangeHRMAccess.script
+2026-11-25 16:16:55.616 +0530	LogSuccess		Assertion Succeeded: Browser windows could not be closed(true: ImageFound(Image:"Recycle Bin"))	17	on_launchapplication	OrangeHRMAccess.script
+2026-11-25 16:16:55.831 +0530	typetext		[windowsKey]r	18	on_launchapplication	OrangeHRMAccess.script
+2026-11-25 16:17:03.041 +0530	ImageFound	(TEXT:"Run")	found at (54, 830)	2	on_validatepage	CommonHandlers.script
+2026-11-25 16:17:03.054 +0530	LogSuccess		Assertion Succeeded: Run not displayed(true: ImageFound(Text:pageElement))	2	on_validatepage	CommonHandlers.script
+2026-11-25 16:17:05.166 +0530	typetext		chrome --incognito  https://opensource-demo.orangehrmlive.com/[return]	20	on_launchapplication	OrangeHRMAccess.script
+2026-11-25 16:17:38.670 +0530	ImageFound	(TEXT:"Username")	found at (586, 473)	2	on_validatepage	CommonHandlers.script
+2026-11-25 16:17:38.675 +0530	LogSuccess		Assertion Succeeded: Username not displayed(true: ImageFound(Text:pageElement))	2	on_validatepage	CommonHandlers.script
+2026-11-25 16:17:38.994 +0530	Log		Application launched successfully	22	on_launchapplication	OrangeHRMAccess.script
+2026-11-25 16:17:39.087 +0530	EndTestCase		(Duration:"47.454", Errors:"0", Exceptions:"0", StartTime:"2026-11-25 16:16:51 +0530", Successes:"3", TestCase:"trialscript.script", Warnings:"0")
+2026-11-25 16:17:39.306 +0530	SUCCESS		Execution Time 0:00:47 trialscript.script

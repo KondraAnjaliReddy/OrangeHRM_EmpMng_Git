@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="MainScript_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-19 11:10:12.080 +0530"
+ tests="1"  failures="2" errors="1" time="38.744000">
+  <properties>
+   <property name="RunDate" value="2026-11-19 11:10:12.080 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="MainScript.script" assertions="2" status="error"  time="38.737">
+    <failure type="LogError" message="LaunchApplication failed: Browser windows could not be closed(false: ImageFound(Image:&quot;Chrome&quot;))" />
+    <failure type="FAILURE" message="AssertionFailed: Browser windows could not be closed(false: ImageFound(Image:&quot;Chrome&quot;)) -- Execution Time 0:00:38 MainScript.script" />
+    <error type="Throw" message="AssertionFailed - Browser windows could not be closed(false: ImageFound(Image:&quot;Chrome&quot;))" />
+  </testcase>
+ </testsuite>
+</testsuites>

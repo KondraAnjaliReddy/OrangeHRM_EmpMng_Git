@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="MainWorkFlow_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-13 12:43:52.501 +0530"
+ tests="1"  failures="3" errors="0" time="0.470000">
+  <properties>
+   <property name="RunDate" value="2026-11-13 12:43:52.501 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="MainWorkFlow.script" assertions="2" status="failure"  time="0.458">
+    <failure type="LogError" message="Workflow failed at: Launch Application" />
+    <failure type="LogError" message="Syntax Error at line 24: can&apos;t understand &quot;LaunchApplication&quot; at character 5" />
+    <failure type="FAILURE" message="Script Error: Number of Errors logged: 2 -- Execution Time 0:00:00 MainWorkFlow.script" />
+  </testcase>
+ </testsuite>
+</testsuites>

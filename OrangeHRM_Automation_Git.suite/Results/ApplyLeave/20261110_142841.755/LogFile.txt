@@ -1,0 +1,18 @@
+﻿2026-11-10 14:28:41.765 +0530	START		Running ApplyLeave.script
+2026-11-10 14:28:46.212 +0530	click	(TEXT:"Leave")	at (512, 62)	2	on_applyleave	ApplyLeave.script
+2026-11-10 14:28:50.106 +0530	click	(TEXT:"Apply")	at (563, 63)	3	on_applyleave	ApplyLeave.script
+2026-11-10 14:28:53.642 +0530	imagerectangle	(TEXT:"Leave Type")	at [331,310,391,320]	5	on_applyleave	ApplyLeave.script
+2026-11-10 14:28:53.799 +0530	readtext		(331,340,431,380)	6	on_applyleave	ApplyLeave.script
+2026-11-10 14:28:56.936 +0530	click	(TEXT:"Leave Type")	at (351, 350)	7	on_applyleave	ApplyLeave.script
+2026-11-10 14:29:00.357 +0530	click	(TEXT:"CAN")	at (352, 351)	8	on_applyleave	ApplyLeave.script
+2026-11-10 14:29:04.120 +0530	click	(TEXT:"From Date")	at (351, 433)	11	on_applyleave	ApplyLeave.script
+2026-11-10 14:29:04.868 +0530	typetext		[controlKey]a	12	on_applyleave	ApplyLeave.script
+2026-11-10 14:29:05.616 +0530	typetext		[backspace]	13	on_applyleave	ApplyLeave.script
+2026-11-10 14:29:06.641 +0530	typetext		2026-11-11	14	on_applyleave	ApplyLeave.script
+2026-11-10 14:29:11.188 +0530	click	(TEXT:"To Date")	at (732, 433)	17	on_applyleave	ApplyLeave.script
+2026-11-10 14:29:11.936 +0530	typetext		[controlKey]a	18	on_applyleave	ApplyLeave.script
+2026-11-10 14:29:12.681 +0530	typetext		[backspace]	19	on_applyleave	ApplyLeave.script
+2026-11-10 14:29:13.709 +0530	typetext		2026-13-11	20	on_applyleave	ApplyLeave.script
+2026-11-10 14:31:51.461 +0530	Exception	(TEXT:"Duration")	Unable To Find Image "(TEXT:"Duration")". Text not found.	22	on_applyleave	ApplyLeave.script
+2026-11-10 14:31:51.574 +0530	EndTestCase		(Duration:"189.802", Errors:"1", Exceptions:"1", StartTime:"2026-11-10 14:28:41 +0530", Successes:"0", TestCase:"ApplyLeave.script", Warnings:"0")
+2026-11-10 14:31:51.587 +0530	ABORTED		Execution Time 0:03:09 ApplyLeave.script

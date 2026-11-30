@@ -1,0 +1,5 @@
+﻿2026-11-11 14:06:09.843 +0530	START		Running TestUtilities.script
+2026-11-11 14:06:09.912 +0530	Log		Testing CommonUtilities loading	5	on_testutilities	TestUtilities.script
+2026-11-11 14:06:51.825 +0530	Exception	(TEXT:"Dashboard")	Unable To Find Any Image On Screen "(TEXT:"Dashboard")" within 20.00 seconds. Text not found.	3	on_validatepage	CommonUtilities.script
+2026-11-11 14:06:51.896 +0530	EndTestCase		(Duration:"42.047", Errors:"1", Exceptions:"1", StartTime:"2026-11-11 14:06:09 +0530", Successes:"0", TestCase:"TestUtilities.script", Warnings:"0")
+2026-11-11 14:06:52.130 +0530	FAILURE	Screen_Error.png	Image Not Found: WaitFor Error - Unable To Find Any Image On Screen "(TEXT:"Dashboard")" within 20.00 seconds. Text not found. -- Execution Time 0:00:42 TestUtilities.script

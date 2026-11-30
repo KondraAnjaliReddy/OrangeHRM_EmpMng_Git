@@ -1,0 +1,23 @@
+﻿2026-11-10 09:48:33.208 +0530	START		Running MainWorkFlow.script
+2026-11-10 09:48:33.348 +0530	typetext		[windowsAltKey][F4]	3	on_launchapplication	LaunchApplication.script
+2026-11-10 09:48:35.412 +0530	typetext		[windowsKey]r	7	on_launchapplication	LaunchApplication.script
+2026-11-10 09:48:39.309 +0530	typetext		chrome --incognito https://opensource-demo.orangehrmlive.com/	11	on_launchapplication	LaunchApplication.script
+2026-11-10 09:48:40.053 +0530	typetext		[return]	12	on_launchapplication	LaunchApplication.script
+2026-11-10 09:48:40.814 +0530	typetext		[windowsKey][upArrow]	15	on_launchapplication	LaunchApplication.script
+2026-11-10 09:48:41.585 +0530	typetext		[windowsKey][upArrow]	16	on_launchapplication	LaunchApplication.script
+2026-11-10 09:48:42.336 +0530	typetext		[windowsKey][upArrow]	17	on_launchapplication	LaunchApplication.script
+2026-11-10 09:48:43.094 +0530	typetext		[windowsKey][downArrow]	18	on_launchapplication	LaunchApplication.script
+2026-11-10 09:48:43.850 +0530	typetext		[windowsKey][upArrow]	19	on_launchapplication	LaunchApplication.script
+2026-11-10 09:48:47.628 +0530	waitfor	(TEXT:"Login")	found at (768, 429)	23	on_launchapplication	LaunchApplication.script
+2026-11-10 09:48:49.027 +0530	ImageFound	(TEXT:"Username")	found at (586, 495)	26	on_launchapplication	LaunchApplication.script
+2026-11-10 09:48:49.033 +0530	LogSuccess		Assertion Succeeded: OrangeHRM login page not loaded(true: ImageFound(Text:"Username"))	26	on_launchapplication	LaunchApplication.script
+2026-11-10 09:48:51.248 +0530	EveryImageLocation	(TEXT:"Username")	found 2 images	2	on_login	Login.script
+2026-11-10 09:48:51.369 +0530	click		at current mouse point (773, 780)	3	on_login	Login.script
+2026-11-10 09:48:52.251 +0530	typetext		Admin	4	on_login	Login.script
+2026-11-10 09:48:55.660 +0530	EveryImageLocation	(TEXT:"Password")	found 4 images	6	on_login	Login.script
+2026-11-10 09:48:55.772 +0530	click		at (560, 703)	7	on_login	Login.script
+2026-11-10 09:48:56.722 +0530	typetext		admin123	8	on_login	Login.script
+2026-11-10 09:48:57.549 +0530	click		at (773, 780)	10	on_login	Login.script
+2026-11-10 09:49:38.799 +0530	Exception	(TEXT:"Dashboard")	Unable To Find Any Image On Screen "(TEXT:"Dashboard")" within 10.00 seconds. Text not found.	12	on_login	Login.script
+2026-11-10 09:49:38.865 +0530	EndTestCase		(Duration:"65.649", Errors:"1", Exceptions:"1", StartTime:"2026-11-10 09:48:33 +0530", Successes:"1", TestCase:"MainWorkFlow.script", Warnings:"0")
+2026-11-10 09:49:38.873 +0530	ABORTED		Execution Time 0:01:05 MainWorkFlow.script

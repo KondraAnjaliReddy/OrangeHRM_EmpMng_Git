@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="MainWorkFlow_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-12 11:25:33.975 +0530"
+ tests="1"  failures="3" errors="1" time="0.477000">
+  <properties>
+   <property name="RunDate" value="2026-11-12 11:25:33.975 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="MainWorkFlow.script" assertions="2" status="error"  time="0.445">
+    <failure type="LogError" message="Workflow failed at: Launch Application" />
+    <failure type="LogError" message="Runtime Error at line 4: No Remote Connection - typetext Error - Remote Connection Unavailable" />
+    <failure type="FAILURE" message="Script Error: Number of Errors logged: 2 -- Execution Time 0:00:00 MainWorkFlow.script" />
+    <error type="Exception" message="Remote Connection Unavailable" />
+  </testcase>
+ </testsuite>
+</testsuites>

@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="MainWorkFlow_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-13 14:43:29.231 +0530"
+ tests="1"  failures="3" errors="0" time="112.088000">
+  <properties>
+   <property name="RunDate" value="2026-11-13 14:43:29.231 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="MainWorkFlow.script" assertions="6" status="failure"  time="112.07">
+    <failure type="LogError" message="Workflow failed at: Employee Creation" />
+    <failure type="LogError" message="Runtime Error at line 15 (line 97 of script): AssertionFailed - (false: ImageFound(Text:&quot;Add Employee&quot;, WaitFor:5))" />
+    <failure type="FAILURE" message="Script Error: Number of Errors logged: 2 -- Execution Time 0:01:52 MainWorkFlow.script" />
+  </testcase>
+ </testsuite>
+</testsuites>

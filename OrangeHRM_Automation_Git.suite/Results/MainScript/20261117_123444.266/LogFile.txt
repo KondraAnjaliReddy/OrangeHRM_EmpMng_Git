@@ -1,0 +1,68 @@
+﻿2026-11-17 12:34:44.275 +0530	START		Running MainScript.script
+2026-11-17 12:34:44.420 +0530	Log		Reading external JSON test data	11	on_mainscript	MainScript.script
+2026-11-17 12:34:44.463 +0530	Log		Test data loaded successfully	13	on_mainscript	MainScript.script
+2026-11-17 12:34:44.472 +0530	Log		Launching OrangeHRM	16	on_mainscript	MainScript.script
+2026-11-17 12:34:47.052 +0530	ImageFound	Postman	Unable to Find Image Postman	4	on_launchapplication	OrangeHRMAccess.script
+2026-11-17 12:34:47.111 +0530	typetext		[windowsAltKey][F4]	8	on_launchapplication	OrangeHRMAccess.script
+2026-11-17 12:34:49.225 +0530	ImageFound	Postman	found at (270, 131)	4	on_launchapplication	OrangeHRMAccess.script
+2026-11-17 12:34:49.418 +0530	ImageFound	Postman	found at (270, 131)	12	on_launchapplication	OrangeHRMAccess.script
+2026-11-17 12:34:49.422 +0530	LogSuccess		Assertion Succeeded: Browser windows could not be closed(true: ImageFound(Image:"Postman"))	12	on_launchapplication	OrangeHRMAccess.script
+2026-11-17 12:34:49.559 +0530	typetext		[windowsKey]r	15	on_launchapplication	OrangeHRMAccess.script
+2026-11-17 12:34:52.556 +0530	ImageFound	(TEXT:"Run")	found at (54, 829)	3	on_validatepage	CommonHandlers.script
+2026-11-17 12:34:52.559 +0530	LogSuccess		Assertion Succeeded: Run not displayed(true: ImageFound(Text:pageElement))	3	on_validatepage	CommonHandlers.script
+2026-11-17 12:34:54.627 +0530	typetext		chrome --incognito  https://opensource-demo.orangehrmlive.com/[return]	19	on_launchapplication	OrangeHRMAccess.script
+2026-11-17 12:35:08.923 +0530	ImageFound	(TEXT:"Username")	found at (586, 472)	22	on_launchapplication	OrangeHRMAccess.script
+2026-11-17 12:35:08.929 +0530	LogSuccess		Assertion Succeeded: OrangeHRM login page not loaded(true: ImageFound(Text:"Username"))	22	on_launchapplication	OrangeHRMAccess.script
+2026-11-17 12:35:09.033 +0530	Log		Performing admin login	20	on_mainscript	MainScript.script
+2026-11-17 12:35:10.512 +0530	waitfor	(TEXT:"Username")	found at (586, 472)	3	on_login	OrangeHRMAccess.script
+2026-11-17 12:35:13.412 +0530	EveryImageLocation	(TEXT:"Username")	found 2 images	8	on_login	OrangeHRMAccess.script
+2026-11-17 12:35:17.662 +0530	EveryImageLocation	(TEXT:"Username")	found 2 images	13	on_login	OrangeHRMAccess.script
+2026-11-17 12:35:21.539 +0530	EveryImageLocation	(TEXT:"Username")	found 2 images	13	on_login	OrangeHRMAccess.script
+2026-11-17 12:35:25.737 +0530	EveryImageLocation	(TEXT:"Username")	found 3 images	13	on_login	OrangeHRMAccess.script
+2026-11-17 12:35:26.031 +0530	click		at (561, 594)	21	on_login	OrangeHRMAccess.script
+2026-11-17 12:35:26.914 +0530	typetext		Admin	22	on_login	OrangeHRMAccess.script
+2026-11-17 12:35:30.403 +0530	EveryImageLocation	(TEXT:"Password")	found 3 images	26	on_login	OrangeHRMAccess.script
+2026-11-17 12:35:30.723 +0530	click		at (560, 680)	39	on_login	OrangeHRMAccess.script
+2026-11-17 12:35:31.678 +0530	typetext		admin123	40	on_login	OrangeHRMAccess.script
+2026-11-17 12:35:31.982 +0530	set		SEARCHRECTANGLE = [[0,540],[1920,1080]]	3	on_setsearcharea	CommonHandlers.script
+2026-11-17 12:35:33.206 +0530	click	(TEXT:"Login")	at (750, 751)	15	on_commonclick	CommonHandlers.script
+2026-11-17 12:35:33.225 +0530	set		SEARCHRECTANGLE = 	17	on_commonclick	CommonHandlers.script
+2026-11-17 12:35:33.425 +0530	set		SEARCHRECTANGLE = 	3	on_resetsearcharea	CommonHandlers.script
+2026-11-17 12:35:39.255 +0530	ImageFound	(TEXT:"Dashboard")	found at (338, 119)	3	on_validatepage	CommonHandlers.script
+2026-11-17 12:35:39.260 +0530	LogSuccess		Assertion Succeeded: Dashboard not displayed(true: ImageFound(Text:pageElement))	3	on_validatepage	CommonHandlers.script
+2026-11-17 12:35:39.377 +0530	Log		Login successful	50	on_login	OrangeHRMAccess.script
+2026-11-17 12:35:39.641 +0530	capturescreen	Dashboard.png		3	on_captureevidence	CommonHandlers.script
+2026-11-17 12:35:39.649 +0530	Log		Screenshot saved: Dashboard	5	on_captureevidence	CommonHandlers.script
+2026-11-17 12:35:39.677 +0530	Log		Creating employee	25	on_mainscript	MainScript.script
+2026-11-17 12:35:39.817 +0530	set		SEARCHRECTANGLE = [[0,0],[1920,540]]	12	on_commonclick	CommonHandlers.script
+2026-11-17 12:35:41.179 +0530	click	(TEXT:"PIM")	at (61, 296)	15	on_commonclick	CommonHandlers.script
+2026-11-17 12:35:41.187 +0530	set		SEARCHRECTANGLE = 	17	on_commonclick	CommonHandlers.script
+2026-11-17 12:35:50.232 +0530	click	(TEXT:"Add Employee")	at (558, 174)	15	on_commonclick	CommonHandlers.script
+2026-11-17 12:35:50.273 +0530	set		SEARCHRECTANGLE = 	17	on_commonclick	CommonHandlers.script
+2026-11-17 12:35:57.433 +0530	ImageFound	(TEXT:"Add Employee")	found at (382, 279)	9	on_addemployee	EmployeeManagement.script
+2026-11-17 12:35:57.436 +0530	LogSuccess		Assertion Succeeded: (true: ImageFound(Text:"Add Employee", WaitFor:5))	9	on_addemployee	EmployeeManagement.script
+2026-11-17 12:35:59.652 +0530	click	(TEXT:"First Name")	at (761, 393)	3	on_entertextinfield	CommonHandlers.script
+2026-11-17 12:36:00.635 +0530	typetext		Ravindhar	9	on_entertextinfield	CommonHandlers.script
+2026-11-17 12:36:00.645 +0530	Log		Text entered successfully	11	on_entertextinfield	CommonHandlers.script
+2026-11-17 12:36:03.403 +0530	click	(TEXT:"Middle Name")	at (1129, 393)	3	on_entertextinfield	CommonHandlers.script
+2026-11-17 12:36:04.289 +0530	typetext		Reddy	9	on_entertextinfield	CommonHandlers.script
+2026-11-17 12:36:04.297 +0530	Log		Text entered successfully	11	on_entertextinfield	CommonHandlers.script
+2026-11-17 12:36:07.222 +0530	click	(TEXT:"Last Name")	at (1497, 393)	3	on_entertextinfield	CommonHandlers.script
+2026-11-17 12:36:08.126 +0530	typetext		Kondra	9	on_entertextinfield	CommonHandlers.script
+2026-11-17 12:36:08.137 +0530	Log		Text entered successfully	11	on_entertextinfield	CommonHandlers.script
+2026-11-17 12:36:10.749 +0530	ImageLocation	(TEXT:"Employee Id")	at (764, 405)	17	on_addemployee	EmployeeManagement.script
+2026-11-17 12:36:10.952 +0530	readtext		(719,425,1084,485)	2	function_commonreadtext	CommonHandlers.script
+2026-11-17 12:36:11.037 +0530	Log		Text read: 0534	3	function_commonreadtext	CommonHandlers.script
+2026-11-17 12:36:11.095 +0530	Log		Existing Employee ID: 0534	22	on_addemployee	EmployeeManagement.script
+2026-11-17 12:36:11.137 +0530	Log		New Employee ID: 634	26	on_addemployee	EmployeeManagement.script
+2026-11-17 12:36:13.297 +0530	click	(TEXT:"Employee ID")	at (752, 440)	3	on_entertextinfield	CommonHandlers.script
+2026-11-17 12:36:14.080 +0530	typetext		[controlKey]a[backspace]	6	on_entertextinfield	CommonHandlers.script
+2026-11-17 12:36:14.892 +0530	typetext		634	9	on_entertextinfield	CommonHandlers.script
+2026-11-17 12:36:14.899 +0530	Log		Text entered successfully	11	on_entertextinfield	CommonHandlers.script
+2026-11-17 12:36:35.051 +0530	click	(TEXT:"Create Login Details")	at (826, 517)	15	on_commonclick	CommonHandlers.script
+2026-11-17 12:36:35.064 +0530	set		SEARCHRECTANGLE = 	17	on_commonclick	CommonHandlers.script
+2026-11-17 12:36:45.521 +0530	ImageFound	(TEXT:"Username")	Unable to Find Image (TEXT:"Username"). Text not found.	35	on_addemployee	EmployeeManagement.script
+2026-11-17 12:36:45.561 +0530	LogError		E2E workflow failed	58	on_mainscript	MainScript.script
+2026-11-17 12:36:45.572 +0530	LogError		Runtime Error at line 35 (line 36 of script): AssertionFailed - Login Details toggle was not enabled(false: ImageFound(Text:"Username", WaitFor:5))	59	on_mainscript	MainScript.script
+2026-11-17 12:36:45.613 +0530	EndTestCase		(Duration:"121.331", Errors:"2", Exceptions:"0", StartTime:"2026-11-17 12:34:44 +0530", Successes:"5", TestCase:"MainScript.script", Warnings:"0")
+2026-11-17 12:36:45.811 +0530	FAILURE	Screen_Error.png	Script Error: Number of Errors logged: 2 -- Execution Time 0:02:01 MainScript.script

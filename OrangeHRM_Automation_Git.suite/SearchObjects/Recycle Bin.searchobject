@@ -1,0 +1,46 @@
+{
+	"lastmodifieddate": 1795090802.5420001,
+	"lastfoundlocation": [
+		24,
+		19,
+		27,
+		27
+	],
+	"originalcapturelocation": [
+		24,
+		19,
+		27,
+		27
+	],
+	"createddate": 1795090802.5420001,
+	"lastfounddate": 1796015870.484,
+	"testlocationdata": [
+		{
+				"properties": {
+					"CropRectangle": "[0,0,0,0]",
+					"Rotate": 0,
+					"Scale": "    1",
+					"HotSpot": "[13,13]",
+					"Tolerance": "_45",
+					"Discrepancy": "_0",
+					"SearchType": "Tolerant of Background"
+				},
+				"sutinfo": {
+					"Type": "Single System",
+					"epgw_path": "C:\\Program Files\\Eggplant\\Eggplant.app\\Resources\\epgw\\x64\\bin\\epgw.exe"
+				},
+				"name": "Recycle Bin.png",
+				"connectionname": "Single System",
+				"type": 1,
+				"capturerect": [
+					24,
+					19,
+					27,
+					27
+				],
+				"connectiontype": "Single System",
+				"connectionserverid": "127.0.0.1"
+			}
+	],
+	"name": "Recycle Bin"
+}

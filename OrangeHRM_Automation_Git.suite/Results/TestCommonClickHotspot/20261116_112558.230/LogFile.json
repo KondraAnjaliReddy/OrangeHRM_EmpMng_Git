@@ -1,0 +1,54 @@
+{
+	"entries": [
+		{
+				"message": "Running TestCommonClick.script",
+				"identifier": "START",
+				"timestamp": "2026-11-16 11:25:58.246 +0530"
+			},
+		{
+				"handlerName": "on_commonclick",
+				"timestamp": "2026-11-16 11:26:07.708 +0530",
+				"scriptName": "CommonHandlers.script",
+				"message": "at (72, 301)",
+				"image": "(TEXT:\"PIM\")",
+				"handlerLine": 2,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_testcommonclick",
+				"timestamp": "2026-11-16 11:26:16.944 +0530",
+				"scriptName": "TestCommonClick.script",
+				"message": "found at (400, 280)",
+				"image": "(TEXT:\"Employee Information\")",
+				"handlerLine": 7,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_testcommonclick",
+				"timestamp": "2026-11-16 11:26:16.948 +0530",
+				"message": "Assertion Succeeded: PIM navigation failed(true: ImageFound(Text:\"Employee Information\", WaitFor:5))",
+				"scriptName": "TestCommonClick.script",
+				"handlerLine": 7,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_testcommonclick",
+				"timestamp": "2026-11-16 11:26:16.978 +0530",
+				"message": "CommonClick handler tested successfully",
+				"scriptName": "TestCommonClick.script",
+				"handlerLine": 9,
+				"identifier": "Log"
+			},
+		{
+				"message": "(Duration:\"18.799\", Errors:\"0\", Exceptions:\"0\", StartTime:\"2026-11-16 11:25:58 +0530\", Successes:\"1\", TestCase:\"TestCommonClick.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-16 11:26:17.056 +0530"
+			},
+		{
+				"message": "Execution Time 0:00:18 TestCommonClick.script",
+				"identifier": "SUCCESS",
+				"timestamp": "2026-11-16 11:26:17.150 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-16 11:25:58.252 +0530"
+}

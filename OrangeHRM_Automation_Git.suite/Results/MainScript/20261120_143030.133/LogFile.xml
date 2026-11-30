@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="MainScript_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-20 14:30:30.133 +0530"
+ tests="1"  failures="2" errors="2" time="586.552000">
+  <properties>
+   <property name="RunDate" value="2026-11-20 14:30:30.133 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="MainScript.script" assertions="19" status="error"  time="586.541">
+    <failure type="LogError" message="Logout failed: click Error - No Text Found On Screen: &quot;(TEXT:&quot;▼&quot;)&quot;. Text not found.  Restricted Search Rectangle ((1632,0),(1920,216))\n" />
+    <failure type="FAILURE" message="Image Not Found: click Error - No Text Found On Screen: &quot;(TEXT:&quot;▼&quot;)&quot;. Text not found.  Restricted Search Rectangle ((1632,0),(1920,216))\n -- Execution Time 0:09:46 MainScript.script" />
+    <error type="Throw" message="Image Not Found - click Error - No Text Found On Screen: &quot;(TEXT:&quot;▼&quot;)&quot;. Text not found.  Restricted Search Rectangle ((1632,0),(1920,216))\n" />
+  </testcase>
+ </testsuite>
+</testsuites>

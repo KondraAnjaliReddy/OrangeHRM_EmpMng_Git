@@ -1,0 +1,6 @@
+﻿2026-11-12 11:25:33.992 +0530	START		Running MainWorkFlow.script
+2026-11-12 11:25:34.331 +0530	Exception		Remote Connection Unavailable	4	on_launchapplication	ApplicationHandlers.script
+2026-11-12 11:25:34.392 +0530	LogError		Workflow failed at: Launch Application	63	on_mainworkflow	MainWorkFlow.script
+2026-11-12 11:25:34.405 +0530	LogError		Runtime Error at line 4: No Remote Connection - typetext Error - Remote Connection Unavailable	64	on_mainworkflow	MainWorkFlow.script
+2026-11-12 11:25:34.454 +0530	EndTestCase		(Duration:"0.445", Errors:"2", Exceptions:"1", StartTime:"2026-11-12 11:25:34 +0530", Successes:"0", TestCase:"MainWorkFlow.script", Warnings:"0")
+2026-11-12 11:25:34.593 +0530	FAILURE		Script Error: Number of Errors logged: 2 -- Execution Time 0:00:00 MainWorkFlow.script

@@ -1,0 +1,5 @@
+﻿2026-11-13 12:59:36.523 +0530	START		Running MainWorkFlow.script
+2026-11-13 12:59:37.305 +0530	typetext		[windowsAltKey][F4]	5	on_launchapplication	ApplicationHandlers.script
+2026-11-13 12:59:49.170 +0530	Exception		Searching For Image: OCR Error: Operation was aborted	8	on_launchapplication	ApplicationHandlers.script
+2026-11-13 12:59:49.248 +0530	EndTestCase		(Duration:"12.721", Errors:"1", Exceptions:"1", StartTime:"2026-11-13 12:59:36 +0530", Successes:"0", TestCase:"MainWorkFlow.script", Warnings:"0")
+2026-11-13 12:59:49.258 +0530	ABORTED		Execution Time 0:00:12 MainWorkFlow.script

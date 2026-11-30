@@ -1,0 +1,50 @@
+{
+	"originalcapturelocation": [
+		431,
+		160,
+		108,
+		41
+	],
+	"lastmodifieddate": 1793791938.145,
+	"createddate": 1793700806.691,
+	"name": "EmployeeList",
+	"lastfounddate": 1793768628.2220001,
+	"ocrcapturestring": "Employee List",
+	"lastfoundlocation": [
+		431,
+		160,
+		108,
+		41
+	],
+	"testlocationdata": [
+		{
+				"connectionportnum": 60849,
+				"deleted": true,
+				"properties": {
+					"CropRectangle": "[0,0,0,0]",
+					"Rotate": 0,
+					"Scale": "    1",
+					"HotSpot": "[54,20]",
+					"Tolerance": "_67",
+					"Discrepancy": "_0",
+					"SearchType": "Smoothed for Text"
+				},
+				"sutinfo": {
+					"epgw_path": "C:\\Program Files\\Eggplant\\Eggplant.app\\Resources\\epgw\\x64\\bin\\epgw.exe",
+					"Type": "Single System"
+				},
+				"name": "EmployeeList.png",
+				"connectionname": "Single System",
+				"type": 1,
+				"connectionserverid": "127.0.0.1",
+				"capturerect": [
+					431,
+					160,
+					108,
+					41
+				],
+				"connectiontype": "Single System",
+				"capturedocrtext": "Employee List"
+			}
+	]
+}

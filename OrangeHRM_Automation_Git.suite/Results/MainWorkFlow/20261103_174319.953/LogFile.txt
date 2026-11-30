@@ -1,0 +1,6 @@
+﻿2026-11-03 17:43:19.963 +0530	START		Running MainWorkFlow.script
+2026-11-03 17:43:20.113 +0530	typetext		[windowsKey]r	4	on_launchapplication	LaunchApplication.script
+2026-11-03 17:43:23.758 +0530	typetext		chrome https://opensource-demo.orangehrmlive.com/	8	on_launchapplication	LaunchApplication.script
+2026-11-03 17:43:24.506 +0530	typetext		[return]	9	on_launchapplication	LaunchApplication.script
+2026-11-03 17:44:09.714 +0530	EndTestCase		(Duration:"49.747", Errors:"1", Exceptions:"0", StartTime:"2026-11-03 17:43:19 +0530", Successes:"0", TestCase:"MainWorkFlow.script", Warnings:"0")
+2026-11-03 17:44:09.723 +0530	ABORTED		Execution Time 0:00:49 MainWorkFlow.script

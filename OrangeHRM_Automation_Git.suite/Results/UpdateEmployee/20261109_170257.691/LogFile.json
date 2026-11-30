@@ -1,0 +1,29 @@
+{
+	"entries": [
+		{
+				"message": "Running UpdateEmployee.script",
+				"identifier": "START",
+				"timestamp": "2026-11-09 17:02:57.703 +0530"
+			},
+		{
+				"handlerName": "on_updateemployee",
+				"timestamp": "2026-11-09 17:03:21.541 +0530",
+				"scriptName": "UpdateEmployee.script",
+				"message": "No Text Found On Screen: \"(TEXT:\"PIM\")\". Text not found.",
+				"image": "(TEXT:\"PIM\")",
+				"handlerLine": 4,
+				"identifier": "Exception"
+			},
+		{
+				"message": "(Duration:\"23.909\", Errors:\"1\", Exceptions:\"1\", StartTime:\"2026-11-09 17:02:57 +0530\", Successes:\"0\", TestCase:\"UpdateEmployee.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-09 17:03:21.620 +0530"
+			},
+		{
+				"message": "Execution Time 0:00:23 UpdateEmployee.script",
+				"identifier": "ABORTED",
+				"timestamp": "2026-11-09 17:03:21.652 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-09 17:02:57.710 +0530"
+}

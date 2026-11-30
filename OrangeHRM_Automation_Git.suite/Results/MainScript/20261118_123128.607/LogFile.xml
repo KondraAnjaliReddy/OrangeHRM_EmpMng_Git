@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="MainScript_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-18 12:31:28.607 +0530"
+ tests="1"  failures="3" errors="0" time="24.065000">
+  <properties>
+   <property name="RunDate" value="2026-11-18 12:31:28.607 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="MainScript.script" assertions="2" status="failure"  time="24.027">
+    <failure type="LogError" message="E2E workflow failed" />
+    <failure type="LogError" message="Runtime Error at line 12: AssertionFailed - Browser windows could not be closed(false: ImageFound(Image:&quot;Postman&quot;))" />
+    <failure type="FAILURE" message="Script Error: Number of Errors logged: 2 -- Execution Time 0:00:24 MainScript.script" />
+  </testcase>
+ </testsuite>
+</testsuites>

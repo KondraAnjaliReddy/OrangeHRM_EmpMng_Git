@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="MainScript_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-19 11:43:10.986 +0530"
+ tests="1"  failures="2" errors="2" time="437.973000">
+  <properties>
+   <property name="RunDate" value="2026-11-19 11:43:10.986 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="MainScript.script" assertions="14" status="error"  time="437.96">
+    <failure type="LogError" message="ApplyLeave failed: No available leave type found in dropdown" />
+    <failure type="FAILURE" message="Leave Type Error: No available leave type found in dropdown -- Execution Time 0:07:17 MainScript.script" />
+    <error type="Throw" message="Leave Type Error - No available leave type found in dropdown" />
+  </testcase>
+ </testsuite>
+</testsuites>

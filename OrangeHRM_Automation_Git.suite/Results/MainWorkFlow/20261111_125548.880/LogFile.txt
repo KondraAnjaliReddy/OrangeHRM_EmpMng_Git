@@ -1,0 +1,3 @@
+﻿2026-11-11 12:55:48.888 +0530	START		Running MainWorkFlow.script
+2026-11-11 12:55:48.981 +0530	EndTestCase		(Duration:"0.089", Errors:"1", Exceptions:"0", StartTime:"2026-11-11 12:55:48 +0530", Successes:"0", TestCase:"MainWorkFlow.script", Warnings:"0")
+2026-11-11 12:55:49.265 +0530	FAILURE	Screen_Error.png	STUnknownMessage: ERROR: No Such Command: 'captureevidence' -- Execution Time 0:00:00 MainWorkFlow.script

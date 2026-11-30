@@ -1,0 +1,14 @@
+﻿2026-11-10 10:32:00.737 +0530	START		Running MainWorkFlow.script
+2026-11-10 10:32:00.905 +0530	typetext		[windowsAltKey][F4]	3	on_launchapplication	LaunchApplication.script
+2026-11-10 10:32:02.960 +0530	typetext		[windowsKey]r	7	on_launchapplication	LaunchApplication.script
+2026-11-10 10:32:06.889 +0530	typetext		chrome --incognito https://opensource-demo.orangehrmlive.com/	11	on_launchapplication	LaunchApplication.script
+2026-11-10 10:32:07.634 +0530	typetext		[return]	12	on_launchapplication	LaunchApplication.script
+2026-11-10 10:32:08.396 +0530	typetext		[windowsKey][upArrow]	15	on_launchapplication	LaunchApplication.script
+2026-11-10 10:32:09.158 +0530	typetext		[windowsKey][upArrow]	16	on_launchapplication	LaunchApplication.script
+2026-11-10 10:32:09.914 +0530	typetext		[windowsKey][upArrow]	17	on_launchapplication	LaunchApplication.script
+2026-11-10 10:32:10.676 +0530	typetext		[windowsKey][downArrow]	18	on_launchapplication	LaunchApplication.script
+2026-11-10 10:32:11.436 +0530	typetext		[windowsKey][upArrow]	19	on_launchapplication	LaunchApplication.script
+2026-11-10 10:32:14.934 +0530	waitfor	(TEXT:"Login")	found at (544, 63)	23	on_launchapplication	LaunchApplication.script
+2026-11-10 10:32:21.649 +0530	ImageFound	(TEXT:"Username")	Unable to Find Image (TEXT:"Username"). Text not found.	26	on_launchapplication	LaunchApplication.script
+2026-11-10 10:32:21.690 +0530	EndTestCase		(Duration:"20.945", Errors:"1", Exceptions:"0", StartTime:"2026-11-10 10:32:00 +0530", Successes:"0", TestCase:"MainWorkFlow.script", Warnings:"0")
+2026-11-10 10:32:21.820 +0530	FAILURE	Screen_Error.png	AssertionFailed: OrangeHRM login page not loaded(false: ImageFound(Text:"Username")) -- Execution Time 0:00:20 MainWorkFlow.script

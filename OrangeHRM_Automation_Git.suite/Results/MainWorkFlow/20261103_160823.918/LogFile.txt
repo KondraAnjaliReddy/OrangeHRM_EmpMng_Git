@@ -1,0 +1,15 @@
+﻿2026-11-03 16:08:23.928 +0530	START		Running MainWorkFlow.script
+2026-11-03 16:08:24.080 +0530	typetext		[windowsKey]r	4	on_launchapplication	LaunchApplication.script
+2026-11-03 16:08:27.669 +0530	typetext		chrome https://opensource-demo.orangehrmlive.com/	8	on_launchapplication	LaunchApplication.script
+2026-11-03 16:08:28.417 +0530	typetext		[return]	9	on_launchapplication	LaunchApplication.script
+2026-11-03 16:08:39.285 +0530	ImageFound	Username	found at (770, 596)	16	on_launchapplication	LaunchApplication.script
+2026-11-03 16:08:39.310 +0530	LogSuccess		Assertion Succeeded: OrangeHRM login page not loaded(true: ImageFound("Username"))	16	on_launchapplication	LaunchApplication.script
+2026-11-03 16:08:40.972 +0530	click	Username	at (770, 596)	2	on_login	Login.script
+2026-11-03 16:08:41.892 +0530	typetext		Admin	3	on_login	Login.script
+2026-11-03 16:08:43.839 +0530	click	Password	at (763, 678)	5	on_login	Login.script
+2026-11-03 16:08:44.858 +0530	typetext		admin123	6	on_login	Login.script
+2026-11-03 16:08:45.845 +0530	click	Login	at (768, 757)	8	on_login	Login.script
+2026-11-03 16:08:50.230 +0530	ImageFound	Dashboard	Unable to Find Image Dashboard	10	on_login	Login.script
+2026-11-03 16:08:50.434 +0530	EndTestCase		(Duration:"26.498", Errors:"1", Exceptions:"0", StartTime:"2026-11-03 16:08:23 +0530", Successes:"1", TestCase:"MainWorkFlow.script", Warnings:"0")
+2026-11-03 16:08:50.875 +0530	Error Screen	C:/Users/anjali.kondra/OneDrive - Ideabytes/Desktop/Eggplant/OrangeHRM_Automation.suite/Results/MainWorkFlow/20261103_160823.918/Screen_Error.png	CapturedErrorScreenshot	56E76F6E-9699-CA0A-4C58-EF0772B4F88A
+2026-11-03 16:08:50.903 +0530	FAILURE	Screen_Error.png	AssertionFailed: Login Failed(false: ImageFound("Dashboard")) -- Execution Time 0:00:26 MainWorkFlow.script

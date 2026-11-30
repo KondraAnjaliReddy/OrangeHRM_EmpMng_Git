@@ -1,0 +1,111 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<runHistory script="trialscript">
+ <run>
+  <RunDate>2026-11-25 16:05:28.908 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>0.087000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>0</Successes>
+  <LogFile>20261125_160528.908/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>STUnknownMessage -- ERROR: No Such Command: &#x27;launchapplication&#x27;</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-25 16:05:55.083 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>0.185000</Duration>
+  <Errors>2</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>2</Exceptions>
+  <Successes>0</Successes>
+  <LogFile>20261125_160555.083/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>TestDataError -- Test case testcaseName not found</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-25 16:06:18.734 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>0.164000</Duration>
+  <Errors>2</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>2</Exceptions>
+  <Successes>0</Successes>
+  <LogFile>20261125_160618.734/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>TestDataError -- Test case testcaseName not found</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-25 16:06:26.086 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>0.197000</Duration>
+  <Errors>2</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>2</Exceptions>
+  <Successes>0</Successes>
+  <LogFile>20261125_160626.086/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>TestDataError -- Test case testcaseName not found</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-25 16:10:27.678 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>0.232000</Duration>
+  <Errors>2</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>2</Exceptions>
+  <Successes>0</Successes>
+  <LogFile>20261125_161027.678/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>TestDataError -- Test case testcaseName not found</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-25 16:11:00.688 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>0.201000</Duration>
+  <Errors>2</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>2</Exceptions>
+  <Successes>0</Successes>
+  <LogFile>20261125_161100.688/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>TestDataError -- Test case testcaseName not found</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-25 16:13:15.207 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>0.391000</Duration>
+  <Errors>2</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>2</Exceptions>
+  <Successes>0</Successes>
+  <LogFile>20261125_161315.207/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>No Remote Connection -- ImageFound Error - Remote Connection Unavailable</ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-25 16:13:49.881 +0530</RunDate>
+  <Status>Aborted</Status>
+  <Duration>25.078000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>2</Successes>
+  <LogFile>20261125_161349.881/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+ <run>
+  <RunDate>2026-11-25 16:16:51.619 +0530</RunDate>
+  <Status>Success</Status>
+  <Duration>47.468000</Duration>
+  <Errors>0</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>0</Exceptions>
+  <Successes>3</Successes>
+  <LogFile>20261125_161651.619/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage></ErrorMessage>
+ </run>
+</runHistory>

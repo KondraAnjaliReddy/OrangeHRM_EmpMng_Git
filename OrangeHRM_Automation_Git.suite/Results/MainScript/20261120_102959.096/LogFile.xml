@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="MainScript_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-20 10:29:59.096 +0530"
+ tests="1"  failures="2" errors="2" time="636.007000">
+  <properties>
+   <property name="RunDate" value="2026-11-20 10:29:59.096 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="MainScript.script" assertions="17" status="error"  time="635.976">
+    <failure type="LogError" message="EmployeeDeletion failed for ID 574: click Error - No Text Found On Screen: &quot;(TEXT:&quot;Delete Selected&quot;)&quot;. Text not found." />
+    <failure type="FAILURE" message="Image Not Found: click Error - No Text Found On Screen: &quot;(TEXT:&quot;Delete Selected&quot;)&quot;. Text not found. -- Execution Time 0:10:36 MainScript.script" />
+    <error type="Throw" message="Image Not Found - click Error - No Text Found On Screen: &quot;(TEXT:&quot;Delete Selected&quot;)&quot;. Text not found." />
+  </testcase>
+ </testsuite>
+</testsuites>

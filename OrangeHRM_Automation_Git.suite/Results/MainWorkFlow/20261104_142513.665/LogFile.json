@@ -1,0 +1,146 @@
+{
+	"entries": [
+		{
+				"message": "Running MainWorkFlow.script",
+				"identifier": "START",
+				"timestamp": "2026-11-04 14:25:13.673 +0530"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-04 14:25:13.855 +0530",
+				"message": "[windowsAltKey][F4]",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 3,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-04 14:25:15.915 +0530",
+				"message": "[windowsKey]r",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 7,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-04 14:25:19.831 +0530",
+				"message": "chrome --incognito https://opensource-demo.orangehrmlive.com/",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 11,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-04 14:25:20.585 +0530",
+				"message": "[return]",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 12,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-04 14:25:36.286 +0530",
+				"scriptName": "LaunchApplication.script",
+				"message": "found at (770, 619)",
+				"image": "Username",
+				"handlerLine": 15,
+				"identifier": "waitfor"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-04 14:25:36.445 +0530",
+				"scriptName": "LaunchApplication.script",
+				"message": "found at (770, 619)",
+				"image": "Username",
+				"handlerLine": 19,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-04 14:25:36.450 +0530",
+				"message": "Assertion Succeeded: OrangeHRM login page not loaded(true: ImageFound(\"Username\"))",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 19,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-04 14:25:37.695 +0530",
+				"scriptName": "Login.script",
+				"message": "at (586, 495)",
+				"image": "(TEXT:\"Username\")",
+				"handlerLine": 2,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-04 14:25:37.810 +0530",
+				"message": "at (706, 540)",
+				"scriptName": "Login.script",
+				"handlerLine": 3,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-04 14:25:38.993 +0530",
+				"message": "Admin",
+				"scriptName": "Login.script",
+				"handlerLine": 5,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-04 14:25:40.706 +0530",
+				"scriptName": "Login.script",
+				"message": "at (585, 517)",
+				"image": "(TEXT:\"Password\")",
+				"handlerLine": 7,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-04 14:25:40.829 +0530",
+				"message": "at (705, 562)",
+				"scriptName": "Login.script",
+				"handlerLine": 8,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-04 14:25:41.780 +0530",
+				"message": "admin123",
+				"scriptName": "Login.script",
+				"handlerLine": 9,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-04 14:25:43.443 +0530",
+				"scriptName": "Login.script",
+				"message": "at (544, 63)",
+				"image": "(TEXT:\"Login\")",
+				"handlerLine": 12,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_login",
+				"timestamp": "2026-11-04 14:26:30.992 +0530",
+				"scriptName": "Login.script",
+				"message": "Unable To Find Any Image On Screen \"Dashboard\" within 30.00 seconds",
+				"image": "Dashboard",
+				"handlerLine": 14,
+				"identifier": "Exception"
+			},
+		{
+				"message": "(Duration:\"77.486\", Errors:\"1\", Exceptions:\"1\", StartTime:\"2026-11-04 14:25:13 +0530\", Successes:\"1\", TestCase:\"MainWorkFlow.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-04 14:26:31.164 +0530"
+			},
+		{
+				"message": "Execution Time 0:01:17 MainWorkFlow.script",
+				"identifier": "ABORTED",
+				"timestamp": "2026-11-04 14:26:31.173 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-04 14:25:13.675 +0530"
+}

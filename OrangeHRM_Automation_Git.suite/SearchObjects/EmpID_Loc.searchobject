@@ -1,0 +1,50 @@
+{
+	"originalcapturelocation": [
+		727,
+		419,
+		139,
+		45
+	],
+	"lastmodifieddate": 1793791950.4650002,
+	"createddate": 1793767264.086,
+	"name": "EmpID_Loc",
+	"lastfounddate": 1793767529.2950001,
+	"ocrcapturestring": "0440",
+	"lastfoundlocation": [
+		343,
+		156,
+		139,
+		45
+	],
+	"testlocationdata": [
+		{
+				"connectionportnum": 50414,
+				"deleted": true,
+				"properties": {
+					"CropRectangle": "[0,0,0,0]",
+					"Rotate": 0,
+					"Scale": "    1",
+					"HotSpot": "[69,22]",
+					"Tolerance": "_45",
+					"Discrepancy": "_0",
+					"SearchType": "Smoothed for Text"
+				},
+				"sutinfo": {
+					"Type": "Single System",
+					"epgw_path": "C:\\Program Files\\Eggplant\\Eggplant.app\\Resources\\epgw\\x64\\bin\\epgw.exe"
+				},
+				"name": "EmpID_Loc.png",
+				"connectionname": "Single System",
+				"type": 1,
+				"connectionserverid": "127.0.0.1",
+				"capturerect": [
+					727,
+					419,
+					139,
+					45
+				],
+				"connectiontype": "Single System",
+				"capturedocrtext": "0440"
+			}
+	]
+}

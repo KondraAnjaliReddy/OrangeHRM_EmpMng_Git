@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="MainWorkFlow_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-04 10:04:18.779 +0530"
+ tests="1"  failures="0" errors="0" time="104.019000">
+  <properties>
+   <property name="RunDate" value="2026-11-04 10:04:18.779 +0530"/>
+   <property name="Status" value="Aborted"/>
+  </properties>
+  <testcase name="MainWorkFlow.script" assertions="5" status="error"  time="104.009">
+    <error type="Exception" message="No Image Found On Screen: &quot;LoginCredentialsBtn&quot;" />
+  </testcase>
+ </testsuite>
+</testsuites>

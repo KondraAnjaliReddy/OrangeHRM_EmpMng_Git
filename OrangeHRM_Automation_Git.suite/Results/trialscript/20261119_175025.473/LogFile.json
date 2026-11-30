@@ -1,0 +1,55 @@
+{
+	"entries": [
+		{
+				"message": "Running trialscript.script",
+				"identifier": "START",
+				"timestamp": "2026-11-19 17:50:25.490 +0530"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-19 17:50:25.742 +0530",
+				"scriptName": "OrangeHRMAccess.script",
+				"message": "found at (37, 32)",
+				"image": "Recycle Bin",
+				"handlerLine": 4,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-19 17:50:28.312 +0530",
+				"scriptName": "OrangeHRMAccess.script",
+				"message": "Unable to Find Image Chrome",
+				"image": "Chrome",
+				"handlerLine": 9,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-19 17:50:28.318 +0530",
+				"message": "LaunchApplication failed: Browser windows could not be closed(false: ImageFound(Image:\"Chrome\"))",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 16,
+				"identifier": "LogError"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-19 17:50:28.336 +0530",
+				"message": "AssertionFailed - Browser windows could not be closed(false: ImageFound(Image:\"Chrome\"))",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 17,
+				"identifier": "Throw"
+			},
+		{
+				"message": "(Duration:\"2.88\", Errors:\"2\", Exceptions:\"1\", StartTime:\"2026-11-19 17:50:25 +0530\", Successes:\"0\", TestCase:\"trialscript.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-19 17:50:28.376 +0530"
+			},
+		{
+				"image": "Screen_Error.png",
+				"message": "AssertionFailed: Browser windows could not be closed(false: ImageFound(Image:\"Chrome\")) -- Execution Time 0:00:02 trialscript.script",
+				"identifier": "FAILURE",
+				"timestamp": "2026-11-19 17:50:28.866 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-19 17:50:25.492 +0530"
+}

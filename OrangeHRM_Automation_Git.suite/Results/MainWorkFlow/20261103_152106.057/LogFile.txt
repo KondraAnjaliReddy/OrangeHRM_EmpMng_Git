@@ -1,0 +1,8 @@
+﻿2026-11-03 15:21:06.077 +0530	START		Running MainWorkflow.script
+2026-11-03 15:21:06.296 +0530	typetext		[windowsKey]r	4	on_launchapplication	LaunchApplication.script
+2026-11-03 15:21:10.258 +0530	typetext		chrome --incognito https://opensource-demo.orangehrmlive.com/	8	on_launchapplication	LaunchApplication.script
+2026-11-03 15:21:11.010 +0530	typetext		[return]	9	on_launchapplication	LaunchApplication.script
+2026-11-03 15:21:23.731 +0530	ImageFound	Username	Unable to Find Image Username	16	on_launchapplication	LaunchApplication.script
+2026-11-03 15:21:23.762 +0530	EndTestCase		(Duration:"17.678", Errors:"1", Exceptions:"0", StartTime:"2026-11-03 15:21:06 +0530", Successes:"0", TestCase:"MainWorkflow.script", Warnings:"0")
+2026-11-03 15:21:23.972 +0530	Error Screen	C:/Users/anjali.kondra/OneDrive - Ideabytes/Desktop/Eggplant/OrangeHRM_Automation.suite/Results/MainWorkflow/20261103_152106.057/Screen_Error.png	CapturedErrorScreenshot	D09DA07B-C483-BA0A-4A6D-849B40372D80
+2026-11-03 15:21:23.979 +0530	FAILURE	Screen_Error.png	AssertionFailed: OrangeHRM login page not loaded(false: ImageFound("Username")) -- Execution Time 0:00:17 MainWorkflow.script

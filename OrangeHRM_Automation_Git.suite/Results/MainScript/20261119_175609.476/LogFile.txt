@@ -1,0 +1,48 @@
+﻿2026-11-19 17:56:09.495 +0530	START		Running MainScript.script
+2026-11-19 17:56:09.711 +0530	Log		Reading external JSON test data	7	on_mainscript	MainScript.script
+2026-11-19 17:56:09.826 +0530	Log		Test data loaded successfully	9	on_mainscript	MainScript.script
+2026-11-19 17:56:09.834 +0530	Log		Launching OrangeHRM	12	on_mainscript	MainScript.script
+2026-11-19 17:56:11.076 +0530	ImageFound	Recycle Bin	Unable to Find Image Recycle Bin	4	on_launchapplication	OrangeHRMAccess.script
+2026-11-19 17:56:11.135 +0530	typetext		[windowsAltKey][F4]	5	on_launchapplication	OrangeHRMAccess.script
+2026-11-19 17:56:13.293 +0530	ImageFound	Recycle Bin	found at (37, 32)	8	on_launchapplication	OrangeHRMAccess.script
+2026-11-19 17:56:13.418 +0530	ImageFound	Recycle Bin	found at (37, 32)	9	on_launchapplication	OrangeHRMAccess.script
+2026-11-19 17:56:13.429 +0530	LogSuccess		Assertion Succeeded: Browser windows could not be closed(true: ImageFound(Image:"Recycle Bin"))	9	on_launchapplication	OrangeHRMAccess.script
+2026-11-19 17:56:13.511 +0530	typetext		[windowsKey]r	10	on_launchapplication	OrangeHRMAccess.script
+2026-11-19 17:56:15.612 +0530	waitfor	(TEXT:"Run")	found at (54, 829)	2	on_validatepage	CommonHandlers.script
+2026-11-19 17:56:17.529 +0530	ImageFound	(TEXT:"Run")	found at (54, 829)	3	on_validatepage	CommonHandlers.script
+2026-11-19 17:56:17.541 +0530	LogSuccess		Assertion Succeeded: Run not displayed(true: ImageFound(Text:pageElement))	3	on_validatepage	CommonHandlers.script
+2026-11-19 17:56:19.599 +0530	typetext		chrome --incognito  https://opensource-demo.orangehrmlive.com/[return]	12	on_launchapplication	OrangeHRMAccess.script
+2026-11-19 17:56:32.665 +0530	waitfor	(TEXT:"Username")	found at (586, 472)	2	on_validatepage	CommonHandlers.script
+2026-11-19 17:56:34.071 +0530	ImageFound	(TEXT:"Username")	found at (586, 472)	3	on_validatepage	CommonHandlers.script
+2026-11-19 17:56:34.080 +0530	LogSuccess		Assertion Succeeded: Username not displayed(true: ImageFound(Text:pageElement))	3	on_validatepage	CommonHandlers.script
+2026-11-19 17:56:34.135 +0530	Log		Application launched successfully	14	on_launchapplication	OrangeHRMAccess.script
+2026-11-19 17:56:34.178 +0530	Log		Testing invalid login credentials	16	on_mainscript	MainScript.script
+2026-11-19 17:56:35.467 +0530	waitfor	(TEXT:"Username")	found at (586, 472)	3	on_invalidlogin	OrangeHRMAccess.script
+2026-11-19 17:56:38.193 +0530	EveryImageLocation	(TEXT:"Username")	found 2 images	5	on_invalidlogin	OrangeHRMAccess.script
+2026-11-19 17:56:42.246 +0530	EveryImageLocation	(TEXT:"Username")	found 3 images	9	on_invalidlogin	OrangeHRMAccess.script
+2026-11-19 17:56:42.444 +0530	click		at (561, 594)	14	on_invalidlogin	OrangeHRMAccess.script
+2026-11-19 17:56:43.491 +0530	typetext		InvalidUser	15	on_invalidlogin	OrangeHRMAccess.script
+2026-11-19 17:56:46.802 +0530	EveryImageLocation	(TEXT:"Password")	found 3 images	17	on_invalidlogin	OrangeHRMAccess.script
+2026-11-19 17:56:47.008 +0530	click		at (560, 680)	26	on_invalidlogin	OrangeHRMAccess.script
+2026-11-19 17:56:48.085 +0530	typetext		WrongPassword	27	on_invalidlogin	OrangeHRMAccess.script
+2026-11-19 17:56:48.245 +0530	set		SEARCHRECTANGLE = [[0,540],[1920,1080]]	3	on_commonclick	CommonHandlers.script
+2026-11-19 17:56:49.696 +0530	click	(TEXT:"Login")	at (750, 751)	5	on_commonclick	CommonHandlers.script
+2026-11-19 17:56:49.696 +0530	set		SEARCHRECTANGLE = 	6	on_commonclick	CommonHandlers.script
+2026-11-19 17:56:54.013 +0530	waitfor	(TEXT:"Invalid credentials")	found at (638, 429)	2	on_validatepage	CommonHandlers.script
+2026-11-19 17:56:55.503 +0530	ImageFound	(TEXT:"Invalid credentials")	found at (638, 429)	3	on_validatepage	CommonHandlers.script
+2026-11-19 17:56:55.503 +0530	LogSuccess		Assertion Succeeded: Invalid credentials not displayed(true: ImageFound(Text:pageElement))	3	on_validatepage	CommonHandlers.script
+2026-11-19 17:56:55.584 +0530	Log		Invalid login test passed	30	on_invalidlogin	OrangeHRMAccess.script
+2026-11-19 17:56:55.639 +0530	Log		Performing admin login	20	on_mainscript	MainScript.script
+2026-11-19 17:56:57.088 +0530	waitfor	(TEXT:"Username")	found at (586, 510)	3	on_login	OrangeHRMAccess.script
+2026-11-19 17:56:59.968 +0530	EveryImageLocation	(TEXT:"Username")	found 3 images	5	on_login	OrangeHRMAccess.script
+2026-11-19 17:57:00.115 +0530	click		at (561, 632)	14	on_login	OrangeHRMAccess.script
+2026-11-19 17:57:00.830 +0530	typetext			15	on_login	OrangeHRMAccess.script
+2026-11-19 17:57:05.115 +0530	EveryImageLocation	(TEXT:"Password")	found 3 images	17	on_login	OrangeHRMAccess.script
+2026-11-19 17:57:05.322 +0530	click		at (560, 718)	26	on_login	OrangeHRMAccess.script
+2026-11-19 17:57:06.025 +0530	typetext			27	on_login	OrangeHRMAccess.script
+2026-11-19 17:57:06.168 +0530	set		SEARCHRECTANGLE = [[0,540],[1920,1080]]	3	on_commonclick	CommonHandlers.script
+2026-11-19 17:57:07.491 +0530	click	(TEXT:"Login")	at (750, 789)	5	on_commonclick	CommonHandlers.script
+2026-11-19 17:57:07.502 +0530	set		SEARCHRECTANGLE = 	6	on_commonclick	CommonHandlers.script
+2026-11-19 17:57:12.563 +0530	Exception		Searching For Image: OCR Error: Operation was aborted	2	on_validatepage	CommonHandlers.script
+2026-11-19 17:57:12.612 +0530	EndTestCase		(Duration:"63.115", Errors:"1", Exceptions:"1", StartTime:"2026-11-19 17:56:09 +0530", Successes:"4", TestCase:"MainScript.script", Warnings:"0")
+2026-11-19 17:57:12.638 +0530	ABORTED		Execution Time 0:01:03 MainScript.script

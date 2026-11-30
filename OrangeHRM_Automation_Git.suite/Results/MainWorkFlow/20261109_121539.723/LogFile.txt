@@ -1,0 +1,19 @@
+﻿2026-11-09 12:15:39.734 +0530	START		Running MainWorkFlow.script
+2026-11-09 12:15:39.891 +0530	typetext		[windowsAltKey][F4]	3	on_launchapplication	LaunchApplication.script
+2026-11-09 12:15:41.948 +0530	typetext		[windowsKey]r	7	on_launchapplication	LaunchApplication.script
+2026-11-09 12:15:46.259 +0530	typetext		chrome --incognito https://opensource-demo.orangehrmlive.com/	11	on_launchapplication	LaunchApplication.script
+2026-11-09 12:15:47.021 +0530	typetext		[return]	12	on_launchapplication	LaunchApplication.script
+2026-11-09 12:15:52.081 +0530	typetext		[windowsKey][upArrow]	15	on_launchapplication	LaunchApplication.script
+2026-11-09 12:15:56.495 +0530	waitfor	(TEXT:"Username")	found at (586, 495)	19	on_launchapplication	LaunchApplication.script
+2026-11-09 12:15:57.549 +0530	ImageFound	(TEXT:"Username")	found at (586, 495)	22	on_launchapplication	LaunchApplication.script
+2026-11-09 12:15:57.552 +0530	LogSuccess		Assertion Succeeded: OrangeHRM login page not loaded(true: ImageFound(Text:"Username"))	22	on_launchapplication	LaunchApplication.script
+2026-11-09 12:16:00.095 +0530	EveryImageLocation	(TEXT:"Username")	found 2 images	3	on_login	Login.script
+2026-11-09 12:16:00.210 +0530	click		at current mouse point (773, 780)	4	on_login	Login.script
+2026-11-09 12:16:01.079 +0530	typetext		Admin	5	on_login	Login.script
+2026-11-09 12:16:04.072 +0530	EveryImageLocation	(TEXT:"Password")	found 3 images	7	on_login	Login.script
+2026-11-09 12:16:04.192 +0530	click		at (560, 703)	8	on_login	Login.script
+2026-11-09 12:16:05.140 +0530	typetext		admin123	9	on_login	Login.script
+2026-11-09 12:16:05.962 +0530	click		at (773, 780)	11	on_login	Login.script
+2026-11-09 12:16:15.221 +0530	Exception		Searching For Image: OCR Error: Operation was aborted	13	on_login	Login.script
+2026-11-09 12:16:15.261 +0530	EndTestCase		(Duration:"35.518", Errors:"1", Exceptions:"1", StartTime:"2026-11-09 12:15:39 +0530", Successes:"1", TestCase:"MainWorkFlow.script", Warnings:"0")
+2026-11-09 12:16:15.271 +0530	ABORTED		Execution Time 0:00:35 MainWorkFlow.script

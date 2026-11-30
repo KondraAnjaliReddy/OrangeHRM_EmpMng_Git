@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="EmployeeManagement_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-16 12:01:28.724 +0530"
+ tests="1"  failures="0" errors="0" time="0.014000">
+  <properties>
+   <property name="RunDate" value="2026-11-16 12:01:28.724 +0530"/>
+   <property name="Status" value="Success"/>
+  </properties>
+  <testcase name="EmployeeManagement.script" assertions="1" status="success"  time="0.002">
+  </testcase>
+ </testsuite>
+</testsuites>

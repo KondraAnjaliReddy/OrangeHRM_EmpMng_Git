@@ -1,0 +1,37 @@
+{
+	"entries": [
+		{
+				"message": "Running MainWorkFlow.script",
+				"identifier": "START",
+				"timestamp": "2026-11-13 12:43:52.516 +0530"
+			},
+		{
+				"handlerName": "on_mainworkflow",
+				"timestamp": "2026-11-13 12:43:52.927 +0530",
+				"message": "Workflow failed at: Launch Application",
+				"scriptName": "MainWorkFlow.script",
+				"handlerLine": 82,
+				"identifier": "LogError"
+			},
+		{
+				"handlerName": "on_mainworkflow",
+				"timestamp": "2026-11-13 12:43:52.943 +0530",
+				"message": "Syntax Error at line 24: can't understand \"LaunchApplication\" at character 5",
+				"scriptName": "MainWorkFlow.script",
+				"handlerLine": 83,
+				"identifier": "LogError"
+			},
+		{
+				"message": "(Duration:\"0.458\", Errors:\"2\", Exceptions:\"0\", StartTime:\"2026-11-13 12:43:52 +0530\", Successes:\"0\", TestCase:\"MainWorkFlow.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-13 12:43:52.974 +0530"
+			},
+		{
+				"image": "Screen_Error.png",
+				"message": "Script Error: Number of Errors logged: 2 -- Execution Time 0:00:00 MainWorkFlow.script",
+				"identifier": "FAILURE",
+				"timestamp": "2026-11-13 12:43:53.259 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-13 12:43:52.516 +0530"
+}

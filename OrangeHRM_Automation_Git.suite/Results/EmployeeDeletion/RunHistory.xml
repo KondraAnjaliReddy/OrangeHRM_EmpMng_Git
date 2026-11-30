@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<runHistory script="EmployeeDeletion">
+ <run>
+  <RunDate>2026-11-11 10:28:56.558 +0530</RunDate>
+  <Status>Failure</Status>
+  <Duration>24.666000</Duration>
+  <Errors>1</Errors>
+  <Warnings>0</Warnings>
+  <Exceptions>1</Exceptions>
+  <Successes>1</Successes>
+  <LogFile>20261111_102856.558/LogFile.txt</LogFile>
+  <ReturnValue></ReturnValue>
+  <ErrorMessage>Image Not Found -- WaitFor Error - Image Property List did not contain &quot;ImageName&quot; property</ErrorMessage>
+ </run>
+</runHistory>

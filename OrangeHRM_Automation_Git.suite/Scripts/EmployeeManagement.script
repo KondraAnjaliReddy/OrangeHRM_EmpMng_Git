@@ -1,0 +1,105 @@
+﻿start using "CommonHandlers"
+params firstName, middleName, lastName, employeePassword
+to handle AddEmployee(firstName, middleName, lastName, employeePassword)
+	try
+		CommonClick "PIM", , 30, "LeftNavigation", 0, "PIM", on
+		CommonClick "Add Employee", , 10
+		RefreshPage "Add Employee"
+		EnterTextInField "First Name", firstName, false, [20,5]
+		EnterTextInField "Middle Name", middleName, false, [20,5]
+		EnterTextInField "Last Name", lastName, false, [20,5]
+		put CommonReadText("Employee Id", [-45,20], [320,80]) into existingID
+		Log "Existing Employee ID: " & existingID
+		put ((existingID as number) + 100) as integer into employeeID
+		Log "New Employee ID: " & employeeID
+		EnterTextInField "Employee ID", employeeID, true
+		CommonClick "Create Login Details", [145,2], 5
+		ValidatePage "Username"
+		put firstName && employeeID into employeeUsername
+		EnterTextInField "Username", employeeUsername, false
+		EnterTextInField "Password", employeePassword, false
+		EnterTextInField "Confirm Password", employeePassword, false
+		CommonClick "Save"
+		ValidatePage "Personal Details"
+		Log "Employee created successfully"
+		return employeeID
+	catch anException
+		LogError "AddEmployee failed: " & anException.reason
+		throw anException
+	end try
+	return employeeID
+end AddEmployee
+------------------------------------------------------------------------------------------------------------------------------
+params employeeName, employeeID
+
+to handle EmployeeSearch(employeeName, employeeID)
+	try
+		CommonClick "PIM", , 30, "LeftNavigation", 0, "PIM",on 
+		ValidatePage "Employee Information"
+		Log "Employee Name: " & employeeName
+		Log "Employee ID: " & employeeID
+		EnterTextInField "Employee ID", employeeID, true
+		CommonClick "Search", , 30, "RightHalf"
+		ValidatePage employeeID
+		Log "Employee search successful"
+	catch anException
+		LogError "EmployeeSearch failed for ID " & employeeID & ": " & anException.reason
+		throw anException
+	end try
+end EmployeeSearch
+------------------------------------------------------------------------------------------------------------------------------
+params employeeName, newOtherID, DateOfBirth, nationality, gender, employeeID
+
+to handle UpdateEmployee(employeeName, newOtherID, DateOfBirth, nationality, gender, employeeID)
+	try
+		CommonClick employeeID, , ,"BottomLeftQuadrant"
+		ValidatePage "Personal Details"
+		EnterTextInField "Other Id", newOtherID, true
+		CommonClick "Marital Status", [20,40], 5
+		ValidatePage "Single"
+		CommonClick "Single"
+		EnterTextInField "Date of Birth", DateOfBirth, true
+		CommonClick "Nationality", [20,40], 5
+		CommonMoveTo "Afghan"
+		CommonScroll "Down", nationality
+		ValidatePage nationality
+		CommonClick nationality, , 5
+		CommonClick gender, , 5
+		CommonScroll "Down", "Save"
+		CommonClick "Save"
+		put ImageLocation(Text:"Other Id", WaitFor:5) into anchorLocation
+		put anchorLocation + [-20,10] into topLeft
+		put anchorLocation + [330,45] into bottomRight
+		put ReadText(topLeft, bottomRight, ValidPattern:"ORH-UPDATED-[0-9][0-9][0-9]") into savedOtherID
+		Log "Verified Other Id: " & savedOtherID
+		if savedOtherID is not newOtherID then
+			throw "UpdateError", "Other Id verification failed"
+		end if
+		Log "Employee details updated successfully"
+	catch anException
+		LogError "UpdateEmployee failed for " & employeeName & ": " & anException.reason
+		throw anException
+	end try
+end UpdateEmployee
+------------------------------------------------------------------------------------------------------------------------------
+to handle EmployeeDeletion(employeeID, employeeName)
+	try
+		CommonClick "PIM", , 30, "LeftNavigation", 0,"PIM", on
+		ValidatePage "Employee Information"
+		EnterTextInField "Employee ID", employeeID, true
+		CommonClick "Search", , 5, "RightHalf"
+		ValidatePage employeeID,"BottomLeftQuadrant"
+		CommonClick employeeID, [-30,0], , "BottomLeftQuadrant"
+		CommonClick "Delete Selected", , 5
+		CommonClick "Yes, Delete", , 5
+		// Verify employee deletion
+		ValidatePage "Employee Information"
+		EnterTextInField "Employee ID", employeeID, true
+		CommonClick "Search", , 5, "RightHalf"
+		ValidatePage "No Records Found"
+		Log "Employee deleted successfully"
+	catch anException
+		LogError "EmployeeDeletion failed for ID " & employeeID & ": " & anException.reason
+		throw anException
+	end try
+end EmployeeDeletion

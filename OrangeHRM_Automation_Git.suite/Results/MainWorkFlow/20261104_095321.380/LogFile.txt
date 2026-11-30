@@ -1,0 +1,8 @@
+﻿2026-11-04 09:53:21.386 +0530	START		Running MainWorkFlow.script
+2026-11-04 09:53:21.523 +0530	typetext		[windowsAltKey][F4]	3	on_launchapplication	LaunchApplication.script
+2026-11-04 09:53:23.575 +0530	typetext		[windowsKey]r	7	on_launchapplication	LaunchApplication.script
+2026-11-04 09:53:27.494 +0530	typetext		chrome --incognito https://opensource-demo.orangehrmlive.com/	11	on_launchapplication	LaunchApplication.script
+2026-11-04 09:53:28.241 +0530	typetext		[return]	12	on_launchapplication	LaunchApplication.script
+2026-11-04 09:54:39.422 +0530	Exception	Username	Unable To Find Any Image On Screen "Username" within 30.00 seconds	15	on_launchapplication	LaunchApplication.script
+2026-11-04 09:54:39.492 +0530	EndTestCase		(Duration:"78.102", Errors:"1", Exceptions:"1", StartTime:"2026-11-04 09:53:21 +0530", Successes:"0", TestCase:"MainWorkFlow.script", Warnings:"0")
+2026-11-04 09:54:39.500 +0530	ABORTED		Execution Time 0:01:18 MainWorkFlow.script

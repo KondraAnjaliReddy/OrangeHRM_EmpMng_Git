@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="MainScript_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-20 09:52:26.102 +0530"
+ tests="1"  failures="2" errors="2" time="616.361000">
+  <properties>
+   <property name="RunDate" value="2026-11-20 09:52:26.102 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="MainScript.script" assertions="16" status="error"  time="616.357">
+    <failure type="LogError" message="EmployeeDeletion failed for ID 505: WaitFor Error - Unable To Find Any Image On Screen &quot;(TEXT:&quot;Aaryahi&quot;)&quot; within 30.00 seconds. Text not found." />
+    <failure type="FAILURE" message="Image Not Found: WaitFor Error - Unable To Find Any Image On Screen &quot;(TEXT:&quot;Aaryahi&quot;)&quot; within 30.00 seconds. Text not found. -- Execution Time 0:10:16 MainScript.script" />
+    <error type="Throw" message="Image Not Found - WaitFor Error - Unable To Find Any Image On Screen &quot;(TEXT:&quot;Aaryahi&quot;)&quot; within 30.00 seconds. Text not found." />
+  </testcase>
+ </testsuite>
+</testsuites>

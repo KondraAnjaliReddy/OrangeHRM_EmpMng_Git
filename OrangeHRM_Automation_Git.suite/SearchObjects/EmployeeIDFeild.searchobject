@@ -1,0 +1,49 @@
+{
+	"originalcapturelocation": [
+		724,
+		412,
+		409,
+		66
+	],
+	"lastmodifieddate": 1793708906.1469998,
+	"createddate": 1793708882.3559999,
+	"name": "EmployeeIDFeild",
+	"lastfounddate": 1793708883.6659999,
+	"ocrcapturestring": "0390",
+	"lastfoundlocation": [
+		724,
+		412,
+		409,
+		66
+	],
+	"testlocationdata": [
+		{
+				"connectionportnum": 49262,
+				"properties": {
+					"CropRectangle": "[0,0,0,0]",
+					"Rotate": 0,
+					"Scale": "    1",
+					"HotSpot": "[204,33]",
+					"Tolerance": "_45",
+					"Discrepancy": "_0",
+					"SearchType": "Smoothed for Text"
+				},
+				"sutinfo": {
+					"Type": "Single System",
+					"epgw_path": "C:\\Program Files\\Eggplant\\Eggplant.app\\Resources\\epgw\\x64\\bin\\epgw.exe"
+				},
+				"name": "EmployeeIDField.png",
+				"connectionname": "Single System",
+				"type": 1,
+				"connectionserverid": "127.0.0.1",
+				"capturerect": [
+					724,
+					412,
+					409,
+					66
+				],
+				"connectiontype": "Single System",
+				"capturedocrtext": "0390"
+			}
+	]
+}

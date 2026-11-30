@@ -1,0 +1,8 @@
+﻿2026-11-03 17:24:31.477 +0530	START		Running MainWorkFlow.script
+2026-11-03 17:24:31.604 +0530	typetext		[windowsKey]r	4	on_launchapplication	LaunchApplication.script
+2026-11-03 17:24:35.182 +0530	typetext		chrome https://opensource-demo.orangehrmlive.com/	8	on_launchapplication	LaunchApplication.script
+2026-11-03 17:24:35.929 +0530	typetext		[return]	9	on_launchapplication	LaunchApplication.script
+2026-11-03 17:24:35.933 +0530	Exception		Too Few Parameters, please use waitfor time, image1[, imageX]	12	on_launchapplication	LaunchApplication.script
+2026-11-03 17:24:35.980 +0530	EndTestCase		(Duration:"4.499", Errors:"1", Exceptions:"1", StartTime:"2026-11-03 17:24:31 +0530", Successes:"0", TestCase:"MainWorkFlow.script", Warnings:"0")
+2026-11-03 17:24:36.338 +0530	Error Screen	C:/Users/anjali.kondra/OneDrive - Ideabytes/Desktop/Eggplant/OrangeHRM_Automation.suite/Results/MainWorkFlow/20261103_172431.468/Screen_Error.png	CapturedErrorScreenshot	FDDD29A9-0B7B-E505-6775-397221CB4930
+2026-11-03 17:24:36.343 +0530	FAILURE	Screen_Error.png	Error Running Script Command: WaitFor Error - Too Few Parameters, please use waitfor time, image1[, imageX] -- Execution Time 0:00:04 MainWorkFlow.script

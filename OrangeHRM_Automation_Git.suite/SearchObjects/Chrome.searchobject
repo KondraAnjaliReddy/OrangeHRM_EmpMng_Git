@@ -1,0 +1,43 @@
+{
+	"lastmodifieddate": 1795173980.9089999,
+	"ocrcapturestring": ".O|",
+	"originalcapturelocation": [
+		101,
+		17,
+		30,
+		29
+	],
+	"createddate": 1795062589.4920001,
+	"testlocationdata": [
+		{
+				"connectionportnum": 54593,
+				"deleted": true,
+				"properties": {
+					"CropRectangle": "[0,0,0,0]",
+					"Rotate": 0,
+					"Scale": "    1",
+					"HotSpot": "[15,14]",
+					"Tolerance": "_45",
+					"Discrepancy": "_0",
+					"SearchType": "Tolerant of Background"
+				},
+				"sutinfo": {
+					"Type": "Single System",
+					"epgw_path": "C:\\Program Files\\Eggplant\\Eggplant.app\\Resources\\epgw\\x64\\bin\\epgw.exe"
+				},
+				"name": "Chrome.png",
+				"connectionname": "Single System",
+				"type": 1,
+				"connectionserverid": "127.0.0.1",
+				"capturerect": [
+					101,
+					17,
+					30,
+					29
+				],
+				"connectiontype": "Single System",
+				"capturedocrtext": ".O|"
+			}
+	],
+	"name": "Chrome"
+}

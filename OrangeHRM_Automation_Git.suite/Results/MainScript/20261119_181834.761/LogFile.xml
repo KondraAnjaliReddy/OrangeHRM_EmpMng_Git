@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="MainScript_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-19 18:18:34.761 +0530"
+ tests="1"  failures="2" errors="2" time="574.458000">
+  <properties>
+   <property name="RunDate" value="2026-11-19 18:18:34.761 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="MainScript.script" assertions="15" status="error"  time="574.445">
+    <failure type="LogError" message="UpdateEmployee failed for Aaryahi: Other Id verification failed" />
+    <failure type="FAILURE" message="UpdateError: Other Id verification failed -- Execution Time 0:09:34 MainScript.script" />
+    <error type="Throw" message="UpdateError - Other Id verification failed" />
+  </testcase>
+ </testsuite>
+</testsuites>

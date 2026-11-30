@@ -1,0 +1,4 @@
+﻿2026-11-03 16:00:47.166 +0530	START		Running AddEmployee.script
+2026-11-03 16:00:48.960 +0530	Exception		Searching For Image: OCR Error: Operation was aborted	2	on_addemployee	AddEmployee.script
+2026-11-03 16:00:48.987 +0530	EndTestCase		(Duration:"1.817", Errors:"1", Exceptions:"1", StartTime:"2026-11-03 16:00:47 +0530", Successes:"0", TestCase:"AddEmployee.script", Warnings:"0")
+2026-11-03 16:00:48.997 +0530	ABORTED		Execution Time 0:00:01 AddEmployee.script

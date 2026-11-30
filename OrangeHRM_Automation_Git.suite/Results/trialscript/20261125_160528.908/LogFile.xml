@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="trialscript_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-25 16:05:28.908 +0530"
+ tests="1"  failures="1" errors="0" time="0.087000">
+  <properties>
+   <property name="RunDate" value="2026-11-25 16:05:28.908 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="trialscript.script" assertions="1" status="failure"  time="0.071">
+    <failure type="FAILURE" message="STUnknownMessage: ERROR: No Such Command: &apos;launchapplication&apos; -- Execution Time 0:00:00 trialscript.script" />
+  </testcase>
+ </testsuite>
+</testsuites>

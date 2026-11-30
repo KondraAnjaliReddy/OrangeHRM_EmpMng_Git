@@ -1,0 +1,20 @@
+{
+	"entries": [
+		{
+				"message": "Running MainScript.script",
+				"identifier": "START",
+				"timestamp": "2026-11-18 14:17:08.368 +0530"
+			},
+		{
+				"message": "(Duration:\"0.202\", Errors:\"1\", Exceptions:\"0\", StartTime:\"2026-11-18 14:17:08 +0530\", Successes:\"0\", TestCase:\"MainScript.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-18 14:17:08.584 +0530"
+			},
+		{
+				"message": "Execution Time 0:00:00 MainScript.script",
+				"identifier": "ABORTED",
+				"timestamp": "2026-11-18 14:17:08.595 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-18 14:17:08.380 +0530"
+}

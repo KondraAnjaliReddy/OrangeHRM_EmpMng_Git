@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="MainWorkFlow_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-09 16:25:45.668 +0530"
+ tests="1"  failures="1" errors="1" time="29.551000">
+  <properties>
+   <property name="RunDate" value="2026-11-09 16:25:45.668 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="MainWorkFlow.script" assertions="3" status="error"  time="29.544">
+    <failure type="FAILURE" message="File Not Found: click Error - Could Not Open Image: 13 -- Execution Time 0:00:29 MainWorkFlow.script" />
+    <error type="Exception" message="Could Not Open Image: 13" />
+  </testcase>
+ </testsuite>
+</testsuites>

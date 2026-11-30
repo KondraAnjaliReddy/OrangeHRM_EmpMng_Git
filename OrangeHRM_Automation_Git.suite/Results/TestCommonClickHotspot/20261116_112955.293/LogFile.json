@@ -1,0 +1,20 @@
+{
+	"entries": [
+		{
+				"message": "Running TestCommonClick.script",
+				"identifier": "START",
+				"timestamp": "2026-11-16 11:29:55.311 +0530"
+			},
+		{
+				"message": "(Duration:\"0.001\", Errors:\"0\", Exceptions:\"0\", StartTime:\"2026-11-16 11:29:55 +0530\", Successes:\"1\", TestCase:\"TestCommonClick.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-16 11:29:55.319 +0530"
+			},
+		{
+				"message": "Execution Time 0:00:00 TestCommonClick.script",
+				"identifier": "SUCCESS",
+				"timestamp": "2026-11-16 11:29:55.412 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-16 11:29:55.316 +0530"
+}

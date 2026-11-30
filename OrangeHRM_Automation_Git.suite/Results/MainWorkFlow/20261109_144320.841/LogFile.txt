@@ -1,0 +1,14 @@
+﻿2026-11-09 14:43:20.859 +0530	START		Running MainWorkFlow.script
+2026-11-09 14:43:21.019 +0530	typetext		[windowsAltKey][F4]	3	on_launchapplication	LaunchApplication.script
+2026-11-09 14:43:23.076 +0530	typetext		[windowsKey]r	7	on_launchapplication	LaunchApplication.script
+2026-11-09 14:43:27.050 +0530	typetext		chrome --incognito https://opensource-demo.orangehrmlive.com/	11	on_launchapplication	LaunchApplication.script
+2026-11-09 14:43:27.801 +0530	typetext		[return]	12	on_launchapplication	LaunchApplication.script
+2026-11-09 14:43:32.847 +0530	typetext		[windowsKey][upArrow]	15	on_launchapplication	LaunchApplication.script
+2026-11-09 14:43:37.175 +0530	waitfor	(TEXT:"Username")	found at (586, 495)	19	on_launchapplication	LaunchApplication.script
+2026-11-09 14:43:38.364 +0530	ImageFound	(TEXT:"Username")	found at (586, 495)	22	on_launchapplication	LaunchApplication.script
+2026-11-09 14:43:38.370 +0530	LogSuccess		Assertion Succeeded: OrangeHRM login page not loaded(true: ImageFound(Text:"Username"))	22	on_launchapplication	LaunchApplication.script
+2026-11-09 14:43:40.981 +0530	EveryImageLocation	(TEXT:"Username")	found 2 images	3	on_login	Login.script
+2026-11-09 14:43:41.093 +0530	click		at current mouse point (773, 780)	4	on_login	Login.script
+2026-11-09 14:43:43.218 +0530	typetext		Admin	6	on_login	Login.script
+2026-11-09 14:43:44.040 +0530	EndTestCase		(Duration:"23.177", Errors:"1", Exceptions:"0", StartTime:"2026-11-09 14:43:20 +0530", Successes:"1", TestCase:"MainWorkFlow.script", Warnings:"0")
+2026-11-09 14:43:44.049 +0530	ABORTED		Execution Time 0:00:23 MainWorkFlow.script

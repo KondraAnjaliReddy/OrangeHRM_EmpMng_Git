@@ -1,0 +1,50 @@
+{
+	"originalcapturelocation": [
+		366,
+		672,
+		124,
+		32
+	],
+	"lastmodifieddate": 1793791969.3150001,
+	"createddate": 1793700720.0339999,
+	"name": "RecordsFound",
+	"lastfounddate": 1793768629.2849998,
+	"ocrcapturestring": "Records Found",
+	"lastfoundlocation": [
+		366,
+		672,
+		124,
+		32
+	],
+	"testlocationdata": [
+		{
+				"connectionportnum": 60849,
+				"deleted": true,
+				"properties": {
+					"CropRectangle": "[0,0,0,0]",
+					"Rotate": 0,
+					"Scale": "    1",
+					"HotSpot": "[62,16]",
+					"Tolerance": "_45",
+					"Discrepancy": "_0",
+					"SearchType": "Smoothed for Text"
+				},
+				"sutinfo": {
+					"Type": "Single System",
+					"epgw_path": "C:\\Program Files\\Eggplant\\Eggplant.app\\Resources\\epgw\\x64\\bin\\epgw.exe"
+				},
+				"name": "RecordsFound.png",
+				"connectionname": "Single System",
+				"type": 1,
+				"connectionserverid": "127.0.0.1",
+				"capturerect": [
+					366,
+					672,
+					124,
+					32
+				],
+				"connectiontype": "Single System",
+				"capturedocrtext": "Records Found"
+			}
+	]
+}

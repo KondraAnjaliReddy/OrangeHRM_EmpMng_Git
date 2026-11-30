@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<statistics>
+ <script name="trialscript">
+  <LastStatus>Success</LastStatus>
+  <NumberOfRuns>8</NumberOfRuns>
+  <NumberOfFails>7</NumberOfFails>
+  <FirstRun>2026-11-25 16:05:28 +0530</FirstRun>
+  <LastRun>2026-11-25 16:16:51 +0530</LastRun>
+  <TotalTimeOnSuccess>47.468000</TotalTimeOnSuccess>
+ </script>
+ <script name="MainScript">
+  <LastStatus>Success</LastStatus>
+  <NumberOfRuns>98</NumberOfRuns>
+  <NumberOfFails>97</NumberOfFails>
+  <FirstRun>2026-11-16 12:02:38 +0530</FirstRun>
+  <LastRun>2026-11-20 15:00:10 +0530</LastRun>
+  <TotalTimeOnSuccess>535.192000</TotalTimeOnSuccess>
+ </script>
+ <script name="CommonHandlers">
+  <LastStatus>Success</LastStatus>
+  <NumberOfRuns>3</NumberOfRuns>
+  <NumberOfFails>0</NumberOfFails>
+  <FirstRun>2026-11-12 12:25:24 +0530</FirstRun>
+  <LastRun>2026-11-19 18:12:20 +0530</LastRun>
+  <TotalTimeOnSuccess>0.235000</TotalTimeOnSuccess>
+ </script>
+ <script name="EmployeeManagement">
+  <LastStatus>Success</LastStatus>
+  <NumberOfRuns>5</NumberOfRuns>
+  <NumberOfFails>0</NumberOfFails>
+  <FirstRun>2026-11-16 12:01:14 +0530</FirstRun>
+  <LastRun>2026-11-25 15:47:59 +0530</LastRun>
+  <TotalTimeOnSuccess>0.240000</TotalTimeOnSuccess>
+ </script>
+ <script name="LeaveManagement">
+  <LastStatus>Success</LastStatus>
+  <NumberOfRuns>1</NumberOfRuns>
+  <NumberOfFails>0</NumberOfFails>
+  <FirstRun>2026-11-18 15:45:11 +0530</FirstRun>
+  <LastRun>2026-11-18 15:45:11 +0530</LastRun>
+  <TotalTimeOnSuccess>0.016000</TotalTimeOnSuccess>
+ </script>
+</statistics>

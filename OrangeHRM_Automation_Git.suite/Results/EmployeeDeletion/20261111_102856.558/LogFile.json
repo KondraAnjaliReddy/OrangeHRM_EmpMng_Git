@@ -1,0 +1,113 @@
+{
+	"entries": [
+		{
+				"message": "Running EmployeeDeletion.script",
+				"identifier": "START",
+				"timestamp": "2026-11-11 10:28:56.564 +0530"
+			},
+		{
+				"handlerName": "on_employeedeletion",
+				"timestamp": "2026-11-11 10:29:00.511 +0530",
+				"scriptName": "EmployeeDeletion.script",
+				"message": "at (72, 301)",
+				"image": "(TEXT:\"PIM\")",
+				"handlerLine": 3,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_employeedeletion",
+				"timestamp": "2026-11-11 10:29:10.274 +0530",
+				"scriptName": "EmployeeDeletion.script",
+				"message": "found at (400, 280)",
+				"image": "(TEXT:\"Employee Information\")",
+				"handlerLine": 5,
+				"identifier": "waitfor"
+			},
+		{
+				"handlerName": "on_employeedeletion",
+				"timestamp": "2026-11-11 10:29:12.907 +0530",
+				"scriptName": "EmployeeDeletion.script",
+				"message": "found at (400, 280)",
+				"image": "(TEXT:\"Employee Information\")",
+				"handlerLine": 6,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_employeedeletion",
+				"timestamp": "2026-11-11 10:29:12.910 +0530",
+				"message": "Assertion Succeeded: Employee List page not displayed(true: ImageFound(Text:\"Employee Information\"))",
+				"scriptName": "EmployeeDeletion.script",
+				"handlerLine": 6,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_employeedeletion",
+				"timestamp": "2026-11-11 10:29:15.744 +0530",
+				"scriptName": "EmployeeDeletion.script",
+				"message": "at (733, 352)",
+				"image": "(TEXT:\"Employee ID\")",
+				"handlerLine": 8,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_employeedeletion",
+				"timestamp": "2026-11-11 10:29:16.504 +0530",
+				"message": "[controlKey]a",
+				"scriptName": "EmployeeDeletion.script",
+				"handlerLine": 9,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_employeedeletion",
+				"timestamp": "2026-11-11 10:29:17.253 +0530",
+				"message": "[backspace]",
+				"scriptName": "EmployeeDeletion.script",
+				"handlerLine": 10,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_employeedeletion",
+				"timestamp": "2026-11-11 10:29:17.971 +0530",
+				"scriptName": "EmployeeDeletion.script",
+				"identifier": "typetext",
+				"handlerLine": 11
+			},
+		{
+				"handlerName": "on_employeedeletion",
+				"timestamp": "2026-11-11 10:29:21.038 +0530",
+				"scriptName": "EmployeeDeletion.script",
+				"message": "at (81, 214)",
+				"image": "(TEXT:\"Search\")",
+				"handlerLine": 13,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_employeedeletion",
+				"timestamp": "2026-11-11 10:29:21.182 +0530",
+				"message": "at (81, 214)",
+				"scriptName": "EmployeeDeletion.script",
+				"handlerLine": 14,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_employeedeletion",
+				"timestamp": "2026-11-11 10:29:21.189 +0530",
+				"message": "Image Property List did not contain \"ImageName\" property",
+				"scriptName": "EmployeeDeletion.script",
+				"handlerLine": 16,
+				"identifier": "Exception"
+			},
+		{
+				"message": "(Duration:\"24.658\", Errors:\"1\", Exceptions:\"1\", StartTime:\"2026-11-11 10:28:56 +0530\", Successes:\"1\", TestCase:\"EmployeeDeletion.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-11 10:29:21.225 +0530"
+			},
+		{
+				"image": "Screen_Error.png",
+				"message": "Image Not Found: WaitFor Error - Image Property List did not contain \"ImageName\" property -- Execution Time 0:00:24 EmployeeDeletion.script",
+				"identifier": "FAILURE",
+				"timestamp": "2026-11-11 10:29:21.511 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-11 10:28:56.566 +0530"
+}

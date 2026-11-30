@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="MainScript_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-17 16:11:48.163 +0530"
+ tests="1"  failures="3" errors="0" time="293.910000">
+  <properties>
+   <property name="RunDate" value="2026-11-17 16:11:48.163 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="MainScript.script" assertions="14" status="failure"  time="293.902">
+    <failure type="LogError" message="E2E workflow failed" />
+    <failure type="LogError" message="Syntax Error at line 70 (line 71 of script): can&apos;t understand &quot;else&quot; at character 1" />
+    <failure type="FAILURE" message="Script Error: Number of Errors logged: 2 -- Execution Time 0:04:53 MainScript.script" />
+  </testcase>
+ </testsuite>
+</testsuites>

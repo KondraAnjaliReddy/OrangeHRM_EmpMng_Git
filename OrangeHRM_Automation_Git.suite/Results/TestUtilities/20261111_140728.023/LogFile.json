@@ -1,0 +1,44 @@
+{
+	"entries": [
+		{
+				"message": "Running TestUtilities.script",
+				"identifier": "START",
+				"timestamp": "2026-11-11 14:07:28.040 +0530"
+			},
+		{
+				"handlerName": "on_testutilities",
+				"timestamp": "2026-11-11 14:07:28.111 +0530",
+				"message": "Testing CommonUtilities loading",
+				"scriptName": "TestUtilities.script",
+				"handlerLine": 5,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_captureevidence",
+				"timestamp": "2026-11-11 14:07:28.386 +0530",
+				"scriptName": "CommonUtilities.script",
+				"image": "C:/Users/anjali.kondra/OneDrive - Ideabytes/Desktop/Eggplant/OrangeHRM_Automation.suite/Screenshots/UtilityTest.png",
+				"handlerLine": 7,
+				"identifier": "capturescreen"
+			},
+		{
+				"handlerName": "on_captureevidence",
+				"timestamp": "2026-11-11 14:07:28.395 +0530",
+				"message": "Screenshot saved: C:/Users/anjali.kondra/OneDrive - Ideabytes/Desktop/Eggplant/OrangeHRM_Automation.suite/Screenshots/UtilityTest",
+				"scriptName": "CommonUtilities.script",
+				"handlerLine": 9,
+				"identifier": "Log"
+			},
+		{
+				"message": "(Duration:\"0.377\", Errors:\"0\", Exceptions:\"0\", StartTime:\"2026-11-11 14:07:28 +0530\", Successes:\"1\", TestCase:\"TestUtilities.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-11 14:07:28.424 +0530"
+			},
+		{
+				"message": "Execution Time 0:00:00 TestUtilities.script",
+				"identifier": "SUCCESS",
+				"timestamp": "2026-11-11 14:07:28.523 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-11 14:07:28.045 +0530"
+}

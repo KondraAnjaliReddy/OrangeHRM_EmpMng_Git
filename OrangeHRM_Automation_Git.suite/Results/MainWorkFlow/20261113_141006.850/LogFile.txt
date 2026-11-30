@@ -1,0 +1,13 @@
+﻿2026-11-13 14:10:06.860 +0530	START		Running MainWorkFlow.script
+2026-11-13 14:10:07.212 +0530	typetext		[windowsAltKey][F4]	5	on_launchapplication	ApplicationHandlers.script
+2026-11-13 14:10:30.286 +0530	ImageFound	(TEXT:"Postman")	Unable to Find Image (TEXT:"Postman"). Text not found.	8	on_launchapplication	ApplicationHandlers.script
+2026-11-13 14:10:30.372 +0530	typetext		[windowsAltKey][F4]	5	on_launchapplication	ApplicationHandlers.script
+2026-11-13 14:10:56.328 +0530	ImageFound	(TEXT:"Postman")	Unable to Find Image (TEXT:"Postman"). Text not found.	8	on_launchapplication	ApplicationHandlers.script
+2026-11-13 14:11:05.517 +0530	typetext		[windowsAltKey][F4]	5	on_launchapplication	ApplicationHandlers.script
+2026-11-13 14:11:36.380 +0530	ImageFound	(TEXT:"Postman")	Unable to Find Image (TEXT:"Postman"). Text not found.	8	on_launchapplication	ApplicationHandlers.script
+2026-11-13 14:11:36.475 +0530	typetext		[windowsAltKey][F4]	5	on_launchapplication	ApplicationHandlers.script
+2026-11-13 14:12:03.613 +0530	ImageFound	(TEXT:"Postman")	Unable to Find Image (TEXT:"Postman"). Text not found.	8	on_launchapplication	ApplicationHandlers.script
+2026-11-13 14:12:03.703 +0530	typetext		[windowsAltKey][F4]	5	on_launchapplication	ApplicationHandlers.script
+2026-11-13 14:12:19.957 +0530	Exception		Searching For Image: OCR Error: Operation was aborted	8	on_launchapplication	ApplicationHandlers.script
+2026-11-13 14:12:20.006 +0530	EndTestCase		(Duration:"133.146", Errors:"1", Exceptions:"1", StartTime:"2026-11-13 14:10:06 +0530", Successes:"0", TestCase:"MainWorkFlow.script", Warnings:"0")
+2026-11-13 14:12:20.015 +0530	ABORTED		Execution Time 0:02:13 MainWorkFlow.script

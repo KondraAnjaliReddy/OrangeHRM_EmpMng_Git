@@ -1,0 +1,15 @@
+﻿Date Run,Status,Time,# of Errors,# of Warnings,# of Exceptions,Log File,Return Value,Error Message,# of Successes
+2026-11-10 15:37:29.325 +0530,"Aborted",0:00:23,1,0,0,"20261110_153729.325/LogFile.txt","","",0
+2026-11-11 16:22:01.851 +0530,"Aborted",0:00:23,1,0,1,"20261111_162201.851/LogFile.txt","","",0
+2026-11-11 16:22:39.507 +0530,"Aborted",0:00:31,1,0,1,"20261111_162239.507/LogFile.txt","","",0
+2026-11-11 16:24:53.833 +0530,"Failure",0:00:32,1,0,1,"20261111_162453.833/LogFile.txt","","Leave Type option US was not found uniquely -- (no reason given)",0
+2026-11-11 16:26:29.231 +0530,"Aborted",0:06:30,1,0,0,"20261111_162629.231/LogFile.txt","","",0
+2026-11-11 16:38:17.453 +0530,"Failure",0:00:16,1,0,0,"20261111_163817.453/LogFile.txt","","STUnknownMessage -- ERROR: No Such Function: 'screenpart'",0
+2026-11-11 16:40:18.656 +0530,"Aborted",0:00:13,1,0,1,"20261111_164018.656/LogFile.txt","","",0
+2026-11-11 16:40:43.349 +0530,"Aborted",0:00:02,1,0,1,"20261111_164043.349/LogFile.txt","","",0
+2026-11-11 16:40:55.117 +0530,"Aborted",0:00:22,1,0,1,"20261111_164055.117/LogFile.txt","","",0
+2026-11-11 16:41:38.362 +0530,"Aborted",0:00:56,1,0,1,"20261111_164138.362/LogFile.txt","","",0
+2026-11-11 16:43:04.940 +0530,"Aborted",0:00:32,1,0,1,"20261111_164304.940/LogFile.txt","","",0
+2026-11-11 16:44:43.487 +0530,"Aborted",0:00:51,1,0,1,"20261111_164443.487/LogFile.txt","","",0
+2026-11-11 16:52:27.301 +0530,"Aborted",0:00:33,1,0,1,"20261111_165227.301/LogFile.txt","","",0
+2026-11-11 16:53:43.470 +0530,"Failure",0:00:42,1,0,1,"20261111_165343.470/LogFile.txt","","Image Not Found -- ImageFound Error - Image Property List did not contain ""ImageName"" property",0

@@ -1,0 +1,76 @@
+{
+	"entries": [
+		{
+				"message": "Running MainWorkFlow.script",
+				"identifier": "START",
+				"timestamp": "2026-11-11 12:57:41.517 +0530"
+			},
+		{
+				"handlerName": "on_captureevidence",
+				"timestamp": "2026-11-11 12:57:41.923 +0530",
+				"scriptName": "CommonUtilities.script",
+				"image": "C:/Users/anjali.kondra/OneDrive - Ideabytes/Desktop/Eggplant/OrangeHRM_Automation.suite/Screenshots/UtilityTest.png",
+				"handlerLine": 7,
+				"identifier": "capturescreen"
+			},
+		{
+				"handlerName": "on_captureevidence",
+				"timestamp": "2026-11-11 12:57:41.930 +0530",
+				"message": "Screenshot saved: C:/Users/anjali.kondra/OneDrive - Ideabytes/Desktop/Eggplant/OrangeHRM_Automation.suite/Screenshots/UtilityTest",
+				"scriptName": "CommonUtilities.script",
+				"handlerLine": 9,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-11 12:57:42.044 +0530",
+				"message": "[windowsAltKey][F4]",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 4,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-11 12:57:44.102 +0530",
+				"message": "[windowsKey]r",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 8,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-11 12:57:48.113 +0530",
+				"message": "chrome --incognito  https://opensource-demo.orangehrmlive.com/",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 12,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-11 12:57:48.851 +0530",
+				"message": "[return]",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 13,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-11 12:58:00.694 +0530",
+				"message": "Searching For Image: OCR Error: Operation was aborted",
+				"scriptName": "LaunchApplication.script",
+				"handlerLine": 16,
+				"identifier": "Exception"
+			},
+		{
+				"message": "(Duration:\"19.214\", Errors:\"1\", Exceptions:\"1\", StartTime:\"2026-11-11 12:57:41 +0530\", Successes:\"0\", TestCase:\"MainWorkFlow.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-11 12:58:00.734 +0530"
+			},
+		{
+				"message": "Execution Time 0:00:19 MainWorkFlow.script",
+				"identifier": "ABORTED",
+				"timestamp": "2026-11-11 12:58:00.744 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-11 12:57:41.519 +0530"
+}

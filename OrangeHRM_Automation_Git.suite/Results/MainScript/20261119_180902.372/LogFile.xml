@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="MainScript_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-19 18:09:02.372 +0530"
+ tests="1"  failures="2" errors="2" time="94.027000">
+  <properties>
+   <property name="RunDate" value="2026-11-19 18:09:02.372 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="MainScript.script" assertions="6" status="error"  time="94.011">
+    <failure type="LogError" message="Login failed: WaitFor Error - Unable To Find Any Image On Screen &quot;(TEXT:&quot;Dashboard&quot;)&quot; within 30.00 seconds. Text not found." />
+    <failure type="FAILURE" message="Image Not Found: WaitFor Error - Unable To Find Any Image On Screen &quot;(TEXT:&quot;Dashboard&quot;)&quot; within 30.00 seconds. Text not found. -- Execution Time 0:01:34 MainScript.script" />
+    <error type="Throw" message="Image Not Found - WaitFor Error - Unable To Find Any Image On Screen &quot;(TEXT:&quot;Dashboard&quot;)&quot; within 30.00 seconds. Text not found." />
+  </testcase>
+ </testsuite>
+</testsuites>

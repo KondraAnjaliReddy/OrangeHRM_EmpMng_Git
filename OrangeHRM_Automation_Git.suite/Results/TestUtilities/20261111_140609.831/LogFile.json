@@ -1,0 +1,38 @@
+{
+	"entries": [
+		{
+				"message": "Running TestUtilities.script",
+				"identifier": "START",
+				"timestamp": "2026-11-11 14:06:09.843 +0530"
+			},
+		{
+				"handlerName": "on_testutilities",
+				"timestamp": "2026-11-11 14:06:09.912 +0530",
+				"message": "Testing CommonUtilities loading",
+				"scriptName": "TestUtilities.script",
+				"handlerLine": 5,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_validatepage",
+				"timestamp": "2026-11-11 14:06:51.825 +0530",
+				"scriptName": "CommonUtilities.script",
+				"message": "Unable To Find Any Image On Screen \"(TEXT:\"Dashboard\")\" within 20.00 seconds. Text not found.",
+				"image": "(TEXT:\"Dashboard\")",
+				"handlerLine": 3,
+				"identifier": "Exception"
+			},
+		{
+				"message": "(Duration:\"42.047\", Errors:\"1\", Exceptions:\"1\", StartTime:\"2026-11-11 14:06:09 +0530\", Successes:\"0\", TestCase:\"TestUtilities.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-11 14:06:51.896 +0530"
+			},
+		{
+				"image": "Screen_Error.png",
+				"message": "Image Not Found: WaitFor Error - Unable To Find Any Image On Screen \"(TEXT:\"Dashboard\")\" within 20.00 seconds. Text not found. -- Execution Time 0:00:42 TestUtilities.script",
+				"identifier": "FAILURE",
+				"timestamp": "2026-11-11 14:06:52.130 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-11 14:06:09.847 +0530"
+}

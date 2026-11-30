@@ -1,0 +1,1 @@
+2026-11-11 17:08:33.936 +0530,Failure,0:06:59,1,0,0,20261111_170833.936/LogFile.txt,"","AssertionFailed -- Employee details update failed(false: ImageFound(Text:""Successfully Updated"", WaitFor:10))",10

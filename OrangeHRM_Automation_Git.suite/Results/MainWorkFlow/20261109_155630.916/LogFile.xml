@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="MainWorkFlow_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-09 15:56:30.916 +0530"
+ tests="1"  failures="0" errors="0" time="207.040000">
+  <properties>
+   <property name="RunDate" value="2026-11-09 15:56:30.916 +0530"/>
+   <property name="Status" value="Aborted"/>
+  </properties>
+  <testcase name="MainWorkFlow.script" assertions="4" status="error"  time="207.023">
+    <error type="Exception" message="Unable To Find Any Image On Screen &quot;(TEXT:&quot;Personal Details&quot;)&quot; within 15.00 seconds. Text not found." />
+  </testcase>
+ </testsuite>
+</testsuites>

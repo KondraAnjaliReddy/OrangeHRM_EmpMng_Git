@@ -1,0 +1,55 @@
+{
+	"entries": [
+		{
+				"message": "Running AddEmployee.script",
+				"identifier": "START",
+				"timestamp": "2026-11-04 15:29:31.766 +0530"
+			},
+		{
+				"handlerName": "on_addemployee",
+				"timestamp": "2026-11-04 15:29:33.828 +0530",
+				"scriptName": "AddEmployee.script",
+				"message": "at (536, 62)",
+				"image": "(TEXT:\"Add\")",
+				"handlerLine": 3,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_addemployee",
+				"timestamp": "2026-11-04 15:29:35.605 +0530",
+				"scriptName": "AddEmployee.script",
+				"message": "found at (382, 279)",
+				"image": "(TEXT:\"Add Employee\")",
+				"handlerLine": 4,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_addemployee",
+				"timestamp": "2026-11-04 15:29:35.608 +0530",
+				"message": "Assertion Succeeded: (true: ImageFound(Text:\"Add Employee\", WaitFor:5))",
+				"scriptName": "AddEmployee.script",
+				"handlerLine": 4,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_addemployee",
+				"timestamp": "2026-11-04 15:29:59.140 +0530",
+				"scriptName": "AddEmployee.script",
+				"message": "No Text Found On Screen: \"(TEXT:\"First Name\")\". Text not found.",
+				"image": "(TEXT:\"First Name\")",
+				"handlerLine": 7,
+				"identifier": "Exception"
+			},
+		{
+				"message": "(Duration:\"27.449\", Errors:\"1\", Exceptions:\"1\", StartTime:\"2026-11-04 15:29:31 +0530\", Successes:\"1\", TestCase:\"AddEmployee.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-04 15:29:59.220 +0530"
+			},
+		{
+				"message": "Execution Time 0:00:27 AddEmployee.script",
+				"identifier": "ABORTED",
+				"timestamp": "2026-11-04 15:29:59.239 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-04 15:29:31.770 +0530"
+}

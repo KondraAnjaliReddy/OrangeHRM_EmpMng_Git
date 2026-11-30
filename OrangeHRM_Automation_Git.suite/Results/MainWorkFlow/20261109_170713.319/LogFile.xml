@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="MainWorkFlow_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-09 17:07:13.319 +0530"
+ tests="1"  failures="1" errors="1" time="55.410000">
+  <properties>
+   <property name="RunDate" value="2026-11-09 17:07:13.319 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="MainWorkFlow.script" assertions="3" status="error"  time="55.398">
+    <failure type="FAILURE" message="Image Not Found: ImageLocation Error - Unable To Find Image &quot;(TEXT:&quot;PIM&quot;)&quot;. Text not found.  Restricted Search Rectangle ((25,335),(155,370))\n -- Execution Time 0:00:55 MainWorkFlow.script" />
+    <error type="Exception" message="Unable To Find Image &quot;(TEXT:&quot;PIM&quot;)&quot;. Text not found." />
+  </testcase>
+ </testsuite>
+</testsuites>

@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="MainScript_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-17 15:19:49.194 +0530"
+ tests="1"  failures="3" errors="0" time="424.836000">
+  <properties>
+   <property name="RunDate" value="2026-11-17 15:19:49.194 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="MainScript.script" assertions="15" status="failure"  time="424.816">
+    <failure type="LogError" message="E2E workflow failed" />
+    <failure type="LogError" message="Runtime Error at line 2 (line 3 of script): AssertionFailed - Success not displayed(false: ImageFound(Text:pageElement))" />
+    <failure type="FAILURE" message="Script Error: Number of Errors logged: 2 -- Execution Time 0:07:04 MainScript.script" />
+  </testcase>
+ </testsuite>
+</testsuites>

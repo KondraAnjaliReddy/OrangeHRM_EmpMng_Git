@@ -1,0 +1,21 @@
+﻿2026-11-11 16:52:27.309 +0530	START		Running LeaveApproval.script
+2026-11-11 16:52:30.260 +0530	click	(TEXT:"Leave List")	at (831, 178)	7	on_leaveapproval	LeaveApproval.script
+2026-11-11 16:52:34.145 +0530	click	(TEXT:"From Date")	at (351, 352)	10	on_leaveapproval	LeaveApproval.script
+2026-11-11 16:52:34.914 +0530	typetext		[controlKey]a[backspace]	11	on_leaveapproval	LeaveApproval.script
+2026-11-11 16:52:35.937 +0530	typetext		2026-11-25	12	on_leaveapproval	LeaveApproval.script
+2026-11-11 16:52:40.153 +0530	click	(TEXT:"To Date")	at (732, 352)	16	on_leaveapproval	LeaveApproval.script
+2026-11-11 16:52:40.942 +0530	typetext		[controlKey]a[backspace]	17	on_leaveapproval	LeaveApproval.script
+2026-11-11 16:52:41.969 +0530	typetext		2026-11-25	19	on_leaveapproval	LeaveApproval.script
+2026-11-11 16:52:43.303 +0530	ImageLocation	(TEXT:"Leave Type")	at (1497, 352)	24	on_leaveapproval	LeaveApproval.script
+2026-11-11 16:52:43.448 +0530	click		at (1497, 352)	26	on_leaveapproval	LeaveApproval.script
+2026-11-11 16:52:47.068 +0530	ImageFound	(TEXT:"selectedLeaveType")	Unable to Find Image (TEXT:"selectedLeaveType"). Text not found.	31	on_leaveapproval	LeaveApproval.script
+2026-11-11 16:52:47.090 +0530	scrollwheeldown		moved 1	36	on_leaveapproval	LeaveApproval.script
+2026-11-11 16:52:50.597 +0530	ImageFound	(TEXT:"selectedLeaveType")	Unable to Find Image (TEXT:"selectedLeaveType"). Text not found.	31	on_leaveapproval	LeaveApproval.script
+2026-11-11 16:52:50.606 +0530	scrollwheeldown		moved 1	36	on_leaveapproval	LeaveApproval.script
+2026-11-11 16:52:54.359 +0530	ImageFound	(TEXT:"selectedLeaveType")	Unable to Find Image (TEXT:"selectedLeaveType"). Text not found.	31	on_leaveapproval	LeaveApproval.script
+2026-11-11 16:52:54.370 +0530	scrollwheeldown		moved 1	36	on_leaveapproval	LeaveApproval.script
+2026-11-11 16:52:57.946 +0530	ImageFound	(TEXT:"selectedLeaveType")	Unable to Find Image (TEXT:"selectedLeaveType"). Text not found.	31	on_leaveapproval	LeaveApproval.script
+2026-11-11 16:52:57.956 +0530	scrollwheeldown		moved 1	36	on_leaveapproval	LeaveApproval.script
+2026-11-11 16:53:00.643 +0530	Exception		Searching For Image: OCR Error: Operation was aborted	31	on_leaveapproval	LeaveApproval.script
+2026-11-11 16:53:00.677 +0530	EndTestCase		(Duration:"33.361", Errors:"1", Exceptions:"1", StartTime:"2026-11-11 16:52:27 +0530", Successes:"0", TestCase:"LeaveApproval.script", Warnings:"0")
+2026-11-11 16:53:00.687 +0530	ABORTED		Execution Time 0:00:33 LeaveApproval.script

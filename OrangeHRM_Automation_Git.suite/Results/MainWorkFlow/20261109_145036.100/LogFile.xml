@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="MainWorkFlow_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-09 14:50:36.100 +0530"
+ tests="1"  failures="1" errors="1" time="24.948000">
+  <properties>
+   <property name="RunDate" value="2026-11-09 14:50:36.100 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="MainWorkFlow.script" assertions="2" status="error"  time="24.929">
+    <failure type="FAILURE" message="Username field not found: (no reason given) -- Execution Time 0:00:24 MainWorkFlow.script" />
+    <error type="Throw" message="Username field not found - (no reason given)" />
+  </testcase>
+ </testsuite>
+</testsuites>

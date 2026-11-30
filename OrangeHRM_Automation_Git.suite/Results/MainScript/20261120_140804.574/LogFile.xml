@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="MainScript_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-20 14:08:04.574 +0530"
+ tests="1"  failures="2" errors="2" time="360.285000">
+  <properties>
+   <property name="RunDate" value="2026-11-20 14:08:04.574 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="MainScript.script" assertions="14" status="error"  time="360.259">
+    <failure type="LogError" message="UpdateEmployee failed for Aaryahi: ImageFound Error - Searching For Image: [TSCasePreservingDictionary-countByEnumeratingWithState:objects:count:] should be overridden by subclass" />
+    <failure type="FAILURE" message="Image Search Error: ImageFound Error - Searching For Image: [TSCasePreservingDictionary-countByEnumeratingWithState:objects:count:] should be overridden by subclass -- Execution Time 0:06:00 MainScript.script" />
+    <error type="Throw" message="Image Search Error - ImageFound Error - Searching For Image: [TSCasePreservingDictionary-countByEnumeratingWithState:objects:count:] should be overridden by subclass" />
+  </testcase>
+ </testsuite>
+</testsuites>

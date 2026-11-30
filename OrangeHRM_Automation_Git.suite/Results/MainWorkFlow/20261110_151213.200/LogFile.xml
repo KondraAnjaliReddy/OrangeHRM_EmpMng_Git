@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="MainWorkFlow_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-10 15:12:13.200 +0530"
+ tests="1"  failures="1" errors="0" time="266.410000">
+  <properties>
+   <property name="RunDate" value="2026-11-10 15:12:13.200 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="MainWorkFlow.script" assertions="10" status="failure"  time="266.4">
+    <failure type="FAILURE" message="AssertionFailed: Trouble applying leave(false: ImageFound(Text:&quot;Success&quot;)) -- Execution Time 0:04:26 MainWorkFlow.script" />
+  </testcase>
+ </testsuite>
+</testsuites>

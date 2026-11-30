@@ -1,0 +1,123 @@
+﻿2026-11-11 14:34:26.868 +0530	START		Running MainWorkFlow.script
+2026-11-11 14:34:27.149 +0530	typetext		[windowsAltKey][F4]	4	on_launchapplication	LaunchApplication.script
+2026-11-11 14:34:29.207 +0530	typetext		[windowsKey]r	8	on_launchapplication	LaunchApplication.script
+2026-11-11 14:34:33.170 +0530	typetext		chrome --incognito  https://opensource-demo.orangehrmlive.com/	12	on_launchapplication	LaunchApplication.script
+2026-11-11 14:34:33.917 +0530	typetext		[return]	13	on_launchapplication	LaunchApplication.script
+2026-11-11 14:34:49.175 +0530	waitfor	(TEXT:"Username")	found at (586, 472)	16	on_launchapplication	LaunchApplication.script
+2026-11-11 14:34:50.247 +0530	ImageFound	(TEXT:"OrangeHRM")	found at (103, 21)	19	on_launchapplication	LaunchApplication.script
+2026-11-11 14:34:50.250 +0530	LogSuccess		Assertion Succeeded: OrangeHRM login page not loaded(true: ImageFound(Text:"OrangeHRM"))	19	on_launchapplication	LaunchApplication.script
+2026-11-11 14:34:51.782 +0530	waitfor	(TEXT:"Username")	found at (586, 472)	5	on_login	Login.script
+2026-11-11 14:34:52.008 +0530	capturescreen	LoginScreen.png		7	on_login	Login.script
+2026-11-11 14:34:54.806 +0530	EveryImageLocation	(TEXT:"Username")	found 3 images	9	on_login	Login.script
+2026-11-11 14:34:57.690 +0530	EveryImageLocation	(TEXT:"Username")	found 3 images	13	on_login	Login.script
+2026-11-11 14:34:57.821 +0530	click		at (561, 594)	14	on_login	Login.script
+2026-11-11 14:34:58.707 +0530	typetext		Admin	15	on_login	Login.script
+2026-11-11 14:35:00.031 +0530	waitfor	(TEXT:"Password")	found at (585, 494)	17	on_login	Login.script
+2026-11-11 14:35:02.845 +0530	EveryImageLocation	(TEXT:"Password")	found 3 images	18	on_login	Login.script
+2026-11-11 14:35:05.397 +0530	EveryImageLocation	(TEXT:"Password")	found 3 images	22	on_login	Login.script
+2026-11-11 14:35:05.529 +0530	click		at (560, 680)	23	on_login	Login.script
+2026-11-11 14:35:06.494 +0530	typetext		admin123	24	on_login	Login.script
+2026-11-11 14:35:07.317 +0530	click		at (773, 780)	26	on_login	Login.script
+2026-11-11 14:35:12.163 +0530	waitfor	(TEXT:"Dashboard")	found at (338, 119)	3	on_validatepage	CommonUtilities.script
+2026-11-11 14:35:13.996 +0530	ImageFound	(TEXT:"Dashboard")	found at (338, 119)	5	on_validatepage	CommonUtilities.script
+2026-11-11 14:35:13.999 +0530	LogSuccess		Assertion Succeeded: Dashboard not displayed(true: ImageFound(Text:pageElement))	5	on_validatepage	CommonUtilities.script
+2026-11-11 14:35:14.309 +0530	capturescreen	C:/Users/anjali.kondra/OneDrive - Ideabytes/Desktop/Eggplant/OrangeHRM_Automation.suite/Screenshots/Dashboard.png		7	on_captureevidence	CommonUtilities.script
+2026-11-11 14:35:14.314 +0530	Log		Screenshot saved: C:/Users/anjali.kondra/OneDrive - Ideabytes/Desktop/Eggplant/OrangeHRM_Automation.suite/Screenshots/Dashboard	9	on_captureevidence	CommonUtilities.script
+2026-11-11 14:35:14.349 +0530	Log		Login successful	31	on_login	Login.script
+2026-11-11 14:35:14.581 +0530	ImageLocation	(TEXT:"PIM")	at (72, 301)	6	on_addemployee	AddEmployee.script
+2026-11-11 14:35:14.752 +0530	click		at (72, 301)	7	on_addemployee	AddEmployee.script
+2026-11-11 14:35:23.229 +0530	waitfor	(TEXT:"Add Employee")	found at (597, 179)	9	on_addemployee	AddEmployee.script
+2026-11-11 14:35:25.744 +0530	ImageLocation	(TEXT:"Add Employee")	at (597, 179)	10	on_addemployee	AddEmployee.script
+2026-11-11 14:35:25.877 +0530	click		at (597, 179)	11	on_addemployee	AddEmployee.script
+2026-11-11 14:35:32.726 +0530	ImageFound	(TEXT:"Add Employee")	found at (382, 279)	13	on_addemployee	AddEmployee.script
+2026-11-11 14:35:32.731 +0530	LogSuccess		Assertion Succeeded: (true: ImageFound(Text:"Add Employee", WaitFor:5))	13	on_addemployee	AddEmployee.script
+2026-11-11 14:35:34.776 +0530	click	(TEXT:"First Name")	at (769, 357)	16	on_addemployee	AddEmployee.script
+2026-11-11 14:35:35.678 +0530	typetext		Rohith	17	on_addemployee	AddEmployee.script
+2026-11-11 14:35:38.682 +0530	click	(TEXT:"Middle Name")	at (1143, 357)	19	on_addemployee	AddEmployee.script
+2026-11-11 14:35:39.553 +0530	typetext		Reddy	20	on_addemployee	AddEmployee.script
+2026-11-11 14:35:42.456 +0530	click	(TEXT:"Last Name")	at (1504, 357)	22	on_addemployee	AddEmployee.script
+2026-11-11 14:35:43.370 +0530	typetext		Kondra	23	on_addemployee	AddEmployee.script
+2026-11-11 14:35:46.375 +0530	click	(TEXT:"Employee ID")	at (752, 440)	26	on_addemployee	AddEmployee.script
+2026-11-11 14:35:47.134 +0530	typetext		[controlKey]a	27	on_addemployee	AddEmployee.script
+2026-11-11 14:35:47.883 +0530	typetext		[controlKey]c	28	on_addemployee	AddEmployee.script
+2026-11-11 14:35:48.210 +0530	Log		0516	31	on_addemployee	AddEmployee.script
+2026-11-11 14:35:48.247 +0530	Log		616	34	on_addemployee	AddEmployee.script
+2026-11-11 14:35:48.643 +0530	typetext		[controlKey]a	37	on_addemployee	AddEmployee.script
+2026-11-11 14:35:49.383 +0530	typetext		[backspace]	38	on_addemployee	AddEmployee.script
+2026-11-11 14:35:50.188 +0530	typetext		616	39	on_addemployee	AddEmployee.script
+2026-11-11 14:35:50.391 +0530	capturescreen	EmployeeID.png		41	on_addemployee	AddEmployee.script
+2026-11-11 14:35:51.012 +0530	click		at (873, 521)	44	on_addemployee	AddEmployee.script
+2026-11-11 14:35:55.377 +0530	ImageLocation	(TEXT:"username")	at (759, 554)	47	on_addemployee	AddEmployee.script
+2026-11-11 14:35:55.515 +0530	click		at (879, 599)	48	on_addemployee	AddEmployee.script
+2026-11-11 14:35:56.551 +0530	typetext		Rohith 616	51	on_addemployee	AddEmployee.script
+2026-11-11 14:35:59.718 +0530	ImageLocation	(TEXT:"password")	at (768, 648)	53	on_addemployee	AddEmployee.script
+2026-11-11 14:35:59.857 +0530	click		at (888, 693)	54	on_addemployee	AddEmployee.script
+2026-11-11 14:36:00.847 +0530	typetext		Test@123	57	on_addemployee	AddEmployee.script
+2026-11-11 14:36:03.701 +0530	ImageLocation	(TEXT:"Confirm Password")	at (1344, 648)	59	on_addemployee	AddEmployee.script
+2026-11-11 14:36:03.845 +0530	click		at (1464, 693)	60	on_addemployee	AddEmployee.script
+2026-11-11 14:36:04.832 +0530	typetext		Test@123	61	on_addemployee	AddEmployee.script
+2026-11-11 14:36:08.042 +0530	click	(TEXT:"Save")	at (1786, 797)	64	on_addemployee	AddEmployee.script
+2026-11-11 14:36:19.519 +0530	waitfor	(TEXT:"Personal Details")	found at (610, 277)	66	on_addemployee	AddEmployee.script
+2026-11-11 14:36:21.311 +0530	ImageFound	(TEXT:"Personal Details")	found at (610, 277)	67	on_addemployee	AddEmployee.script
+2026-11-11 14:36:21.314 +0530	LogSuccess		Assertion Succeeded: Employee details page not displayed(true: ImageFound(Text:"Personal Details"))	67	on_addemployee	AddEmployee.script
+2026-11-11 14:36:21.343 +0530	Log		Employee created successfully	69	on_addemployee	AddEmployee.script
+2026-11-11 14:36:21.591 +0530	ImageLocation	(TEXT:"PIM")	at (72, 301)	4	on_employeesearch	EmployeeSearch.script
+2026-11-11 14:36:21.728 +0530	click		at (72, 301)	5	on_employeesearch	EmployeeSearch.script
+2026-11-11 14:36:29.631 +0530	ImageFound	(TEXT:"Employee Information")	found at (400, 280)	8	on_employeesearch	EmployeeSearch.script
+2026-11-11 14:36:29.637 +0530	LogSuccess		Assertion Succeeded: Employee List page is not available(true: ImageFound(Text:"Employee Information", WaitFor:10))	8	on_employeesearch	EmployeeSearch.script
+2026-11-11 14:36:32.327 +0530	ImageFound	(TEXT:"Reset")	found at (1668, 507)	9	on_employeesearch	EmployeeSearch.script
+2026-11-11 14:36:32.330 +0530	LogSuccess		Assertion Succeeded: Search Form not displayed(true: ImageFound(Text:"Reset", WaitFor:10))	9	on_employeesearch	EmployeeSearch.script
+2026-11-11 14:36:32.350 +0530	Log		616	12	on_employeesearch	EmployeeSearch.script
+2026-11-11 14:36:34.944 +0530	click	(TEXT:"Employee ID")	at (733, 352)	14	on_employeesearch	EmployeeSearch.script
+2026-11-11 14:36:35.707 +0530	typetext		[controlKey]a	15	on_employeesearch	EmployeeSearch.script
+2026-11-11 14:36:36.442 +0530	typetext		[backspace]	16	on_employeesearch	EmployeeSearch.script
+2026-11-11 14:36:37.249 +0530	typetext		616	17	on_employeesearch	EmployeeSearch.script
+2026-11-11 14:36:38.147 +0530	ImageLocation	(TEXT:"Search")	at (1782, 507)	20	on_employeesearch	EmployeeSearch.script
+2026-11-11 14:36:38.291 +0530	click		at (1782, 507)	21	on_employeesearch	EmployeeSearch.script
+2026-11-11 14:36:46.294 +0530	waitfor	(TEXT:"Rohith")	found at (571, 780)	24	on_employeesearch	EmployeeSearch.script
+2026-11-11 14:36:48.895 +0530	ImageFound	(TEXT:"Rohith")	found at (571, 780)	25	on_employeesearch	EmployeeSearch.script
+2026-11-11 14:36:48.897 +0530	LogSuccess		Assertion Succeeded: Employee not found(true: ImageFound(Text:employeeName))	25	on_employeesearch	EmployeeSearch.script
+2026-11-11 14:36:48.916 +0530	Log		Employee search successful	27	on_employeesearch	EmployeeSearch.script
+2026-11-11 14:36:51.590 +0530	click	(TEXT:"Rohith")	at (571, 780)	4	on_updateemployee	UpdateEmployee.script
+2026-11-11 14:36:58.601 +0530	waitfor	(TEXT:"Personal Details")	found at (610, 277)	7	on_updateemployee	UpdateEmployee.script
+2026-11-11 14:37:00.622 +0530	ImageFound	(TEXT:"Personal Details")	found at (610, 277)	8	on_updateemployee	UpdateEmployee.script
+2026-11-11 14:37:00.627 +0530	LogSuccess		Assertion Succeeded: Employee profile not opened(true: ImageFound(Text:"Personal Details"))	8	on_updateemployee	UpdateEmployee.script
+2026-11-11 14:37:02.772 +0530	click	(TEXT:"Other Id")	at (1008, 457)	11	on_updateemployee	UpdateEmployee.script
+2026-11-11 14:37:03.533 +0530	typetext		[controlKey]a	12	on_updateemployee	UpdateEmployee.script
+2026-11-11 14:37:04.283 +0530	typetext		[backspace]	13	on_updateemployee	UpdateEmployee.script
+2026-11-11 14:37:05.621 +0530	typetext		ORH-UPDATED-001	14	on_updateemployee	UpdateEmployee.script
+2026-11-11 14:37:15.573 +0530	click	(TEXT:"Marital Status")	at (1009, 641)	17	on_updateemployee	UpdateEmployee.script
+2026-11-11 14:37:17.777 +0530	waitfor	(TEXT:"Single")	found at (1012, 728)	18	on_updateemployee	UpdateEmployee.script
+2026-11-11 14:37:20.085 +0530	click	(TEXT:"Single")	at (1012, 728)	19	on_updateemployee	UpdateEmployee.script
+2026-11-11 14:37:22.239 +0530	ImageFound	(TEXT:"Single")	found at (1012, 642)	20	on_updateemployee	UpdateEmployee.script
+2026-11-11 14:37:22.244 +0530	LogSuccess		Assertion Succeeded: Single is not Found(true: ImageFound(Text:"Single", WaitFor:5))	20	on_updateemployee	UpdateEmployee.script
+2026-11-11 14:37:24.379 +0530	click	(TEXT:"Date of Birth")	at (572, 724)	23	on_updateemployee	UpdateEmployee.script
+2026-11-11 14:37:25.128 +0530	typetext		[controlKey]a	24	on_updateemployee	UpdateEmployee.script
+2026-11-11 14:37:25.880 +0530	typetext		[backspace]	25	on_updateemployee	UpdateEmployee.script
+2026-11-11 14:37:26.907 +0530	typetext		2004-08-12	26	on_updateemployee	UpdateEmployee.script
+2026-11-11 14:37:31.297 +0530	click	(TEXT:"Nationality")	at (572, 641)	29	on_updateemployee	UpdateEmployee.script
+2026-11-11 14:37:34.390 +0530	ImageLocation	(TEXT:"Nationality")	at (581, 606)	31	on_updateemployee	UpdateEmployee.script
+2026-11-11 14:37:34.445 +0530	moveto		at (681, 686)	32	on_updateemployee	UpdateEmployee.script
+2026-11-11 14:37:44.077 +0530	ImageFound	(TEXT:"Indian")	Unable to Find Image (TEXT:"Indian"). Text not found.	34	on_updateemployee	UpdateEmployee.script
+2026-11-11 14:37:44.091 +0530	scrollwheeldown		moved 4	37	on_updateemployee	UpdateEmployee.script
+2026-11-11 14:37:55.639 +0530	ImageFound	(TEXT:"Indian")	Unable to Find Image (TEXT:"Indian"). Text not found.	34	on_updateemployee	UpdateEmployee.script
+2026-11-11 14:37:55.655 +0530	scrollwheeldown		moved 4	37	on_updateemployee	UpdateEmployee.script
+2026-11-11 14:38:05.940 +0530	ImageFound	(TEXT:"Indian")	Unable to Find Image (TEXT:"Indian"). Text not found.	34	on_updateemployee	UpdateEmployee.script
+2026-11-11 14:38:05.954 +0530	scrollwheeldown		moved 4	37	on_updateemployee	UpdateEmployee.script
+2026-11-11 14:38:17.641 +0530	ImageFound	(TEXT:"Indian")	Unable to Find Image (TEXT:"Indian"). Text not found.	34	on_updateemployee	UpdateEmployee.script
+2026-11-11 14:38:17.655 +0530	scrollwheeldown		moved 4	37	on_updateemployee	UpdateEmployee.script
+2026-11-11 14:38:28.081 +0530	ImageFound	(TEXT:"Indian")	Unable to Find Image (TEXT:"Indian"). Text not found.	34	on_updateemployee	UpdateEmployee.script
+2026-11-11 14:38:28.097 +0530	scrollwheeldown		moved 4	37	on_updateemployee	UpdateEmployee.script
+2026-11-11 14:38:38.578 +0530	ImageFound	(TEXT:"Indian")	Unable to Find Image (TEXT:"Indian"). Text not found.	34	on_updateemployee	UpdateEmployee.script
+2026-11-11 14:38:38.593 +0530	scrollwheeldown		moved 4	37	on_updateemployee	UpdateEmployee.script
+2026-11-11 14:38:49.294 +0530	ImageFound	(TEXT:"Indian")	Unable to Find Image (TEXT:"Indian"). Text not found.	34	on_updateemployee	UpdateEmployee.script
+2026-11-11 14:38:49.309 +0530	scrollwheeldown		moved 4	37	on_updateemployee	UpdateEmployee.script
+2026-11-11 14:39:00.356 +0530	ImageFound	(TEXT:"Indian")	Unable to Find Image (TEXT:"Indian"). Text not found.	34	on_updateemployee	UpdateEmployee.script
+2026-11-11 14:39:00.371 +0530	scrollwheeldown		moved 4	37	on_updateemployee	UpdateEmployee.script
+2026-11-11 14:39:12.645 +0530	ImageFound	(TEXT:"Indian")	Unable to Find Image (TEXT:"Indian"). Text not found.	34	on_updateemployee	UpdateEmployee.script
+2026-11-11 14:39:12.662 +0530	scrollwheeldown		moved 4	37	on_updateemployee	UpdateEmployee.script
+2026-11-11 14:39:22.962 +0530	ImageFound	(TEXT:"Indian")	Unable to Find Image (TEXT:"Indian"). Text not found.	34	on_updateemployee	UpdateEmployee.script
+2026-11-11 14:39:22.977 +0530	scrollwheeldown		moved 4	37	on_updateemployee	UpdateEmployee.script
+2026-11-11 14:39:33.287 +0530	ImageFound	(TEXT:"Indian")	Unable to Find Image (TEXT:"Indian"). Text not found.	40	on_updateemployee	UpdateEmployee.script
+2026-11-11 14:39:33.350 +0530	EndTestCase		(Duration:"306.475", Errors:"1", Exceptions:"0", StartTime:"2026-11-11 14:34:26 +0530", Successes:"9", TestCase:"MainWorkFlow.script", Warnings:"0")
+2026-11-11 14:39:33.559 +0530	FAILURE	Screen_Error.png	AssertionFailed: Indian nationality not found(false: ImageFound(Text:"Indian", WaitFor:2)) -- Execution Time 0:05:06 MainWorkFlow.script

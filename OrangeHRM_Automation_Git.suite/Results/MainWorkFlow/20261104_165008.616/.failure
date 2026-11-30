@@ -1,0 +1,1 @@
+2026-11-04 16:50:08.616 +0530,Failure,0:00:56,1,0,0,20261104_165008.616/LogFile.txt,"","AssertionFailed -- (false: ImageFound(text:""Records Found"", waitFor:10))",2

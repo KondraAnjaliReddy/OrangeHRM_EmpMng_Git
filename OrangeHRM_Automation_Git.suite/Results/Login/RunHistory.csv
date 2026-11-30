@@ -1,0 +1,16 @@
+﻿Date Run,Status,Time,# of Errors,# of Warnings,# of Exceptions,Log File,Return Value,Error Message,# of Successes
+2026-11-03 16:09:32.260 +0530,"Aborted",0:00:26,1,0,0,"20261103_160932.260/LogFile.txt","","",0
+2026-11-03 17:17:15.551 +0530,"Aborted",0:00:29,1,0,0,"20261103_171715.551/LogFile.txt","","",0
+2026-11-03 17:17:46.951 +0530,"Aborted",0:00:02,1,0,0,"20261103_171746.951/LogFile.txt","","",0
+2026-11-09 15:11:39.652 +0530,"Aborted",0:00:33,1,0,0,"20261109_151139.652/LogFile.txt","","",0
+2026-11-09 16:09:26.522 +0530,"Aborted",0:00:12,1,0,1,"20261109_160926.522/LogFile.txt","","",0
+2026-11-09 16:11:30.763 +0530,"Aborted",0:00:12,1,0,0,"20261109_161130.763/LogFile.txt","","",0
+2026-11-11 13:00:54.245 +0530,"Failure",0:00:17,1,0,0,"20261111_130054.245/LogFile.txt","","STUnknownMessage -- ERROR: No Such Command: 'validatepage'",0
+2026-11-11 13:01:59.617 +0530,"Failure",0:00:17,1,0,0,"20261111_130159.617/LogFile.txt","","STUnknownMessage -- ERROR: No Such Command: 'validatepage'",0
+2026-11-11 14:09:18.923 +0530,"Failure",0:00:59,1,0,1,"20261111_140918.923/LogFile.txt","","Image Not Found -- WaitFor Error - Unable To Find Any Image On Screen ""(TEXT:""Dashboard"")"" within 20.00 seconds. Text not found.",0
+2026-11-11 14:14:14.416 +0530,"Aborted",0:00:16,1,0,1,"20261111_141414.416/LogFile.txt","","",0
+2026-11-11 14:14:31.861 +0530,"Aborted",0:00:22,1,0,1,"20261111_141431.861/LogFile.txt","","",0
+2026-11-11 15:10:16.972 +0530,"Aborted",0:00:18,1,0,1,"20261111_151016.972/LogFile.txt","","",0
+2026-11-11 15:10:36.059 +0530,"Aborted",0:00:06,1,0,1,"20261111_151036.059/LogFile.txt","","",0
+2026-11-11 15:10:43.176 +0530,"Aborted",0:00:19,1,0,1,"20261111_151043.176/LogFile.txt","","",0
+2026-11-11 15:11:09.976 +0530,"Aborted",0:00:20,1,0,1,"20261111_151109.976/LogFile.txt","","",0

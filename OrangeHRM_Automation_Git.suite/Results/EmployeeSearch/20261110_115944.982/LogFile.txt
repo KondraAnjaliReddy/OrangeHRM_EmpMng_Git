@@ -1,0 +1,17 @@
+﻿2026-11-10 11:59:44.991 +0530	START		Running EmployeeSearch.script
+2026-11-10 11:59:45.324 +0530	ImageLocation	(TEXT:"PIM")	at (72, 301)	4	on_employeesearch	EmployeeSearch.script
+2026-11-10 11:59:45.433 +0530	click		at (72, 301)	5	on_employeesearch	EmployeeSearch.script
+2026-11-10 11:59:48.500 +0530	ImageFound	(TEXT:"Employee Information")	found at (400, 280)	8	on_employeesearch	EmployeeSearch.script
+2026-11-10 11:59:48.507 +0530	LogSuccess		Assertion Succeeded: Employee List page is not available(true: ImageFound(Text:"Employee Information", WaitFor:10))	8	on_employeesearch	EmployeeSearch.script
+2026-11-10 11:59:50.861 +0530	ImageFound	(TEXT:"Reset")	found at (1668, 507)	9	on_employeesearch	EmployeeSearch.script
+2026-11-10 11:59:50.866 +0530	LogSuccess		Assertion Succeeded: Search Form not displayed(true: ImageFound(Text:"Reset", WaitFor:10))	9	on_employeesearch	EmployeeSearch.script
+2026-11-10 11:59:50.872 +0530	Log			12	on_employeesearch	EmployeeSearch.script
+2026-11-10 11:59:53.906 +0530	click	(TEXT:"Employee ID")	at (733, 352)	14	on_employeesearch	EmployeeSearch.script
+2026-11-10 11:59:54.656 +0530	typetext		[controlKey]a	15	on_employeesearch	EmployeeSearch.script
+2026-11-10 11:59:55.404 +0530	typetext		[backspace]	16	on_employeesearch	EmployeeSearch.script
+2026-11-10 11:59:56.119 +0530	typetext			17	on_employeesearch	EmployeeSearch.script
+2026-11-10 11:59:57.111 +0530	ImageLocation	(TEXT:"Search")	at (1782, 507)	20	on_employeesearch	EmployeeSearch.script
+2026-11-10 11:59:57.223 +0530	click		at (1782, 507)	21	on_employeesearch	EmployeeSearch.script
+2026-11-10 11:59:57.229 +0530	Exception		Image Property List did not contain "ImageName" property	24	on_employeesearch	EmployeeSearch.script
+2026-11-10 11:59:57.310 +0530	EndTestCase		(Duration:"12.314", Errors:"1", Exceptions:"1", StartTime:"2026-11-10 11:59:44 +0530", Successes:"2", TestCase:"EmployeeSearch.script", Warnings:"0")
+2026-11-10 11:59:57.679 +0530	FAILURE	Screen_Error.png	Image Not Found: WaitFor Error - Image Property List did not contain "ImageName" property -- Execution Time 0:00:12 EmployeeSearch.script

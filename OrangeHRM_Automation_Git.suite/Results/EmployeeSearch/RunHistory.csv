@@ -1,0 +1,7 @@
+﻿Date Run,Status,Time,# of Errors,# of Warnings,# of Exceptions,Log File,Return Value,Error Message,# of Successes
+2026-11-09 14:38:47.090 +0530,"Failure",0:00:15,1,0,1,"20261109_143847.090/LogFile.txt","","Image Search Error -- click Error - Searching For Image: [TSCasePreservingDictionary-countByEnumeratingWithState:objects:count:] should be overridden by subclass",0
+2026-11-09 15:36:16.019 +0530,"Aborted",0:00:18,1,0,1,"20261109_153616.019/LogFile.txt","","",0
+2026-11-09 15:54:48.151 +0530,"Aborted",0:00:09,1,0,1,"20261109_155448.151/LogFile.txt","","",0
+2026-11-09 18:07:15.876 +0530,"Aborted",0:00:02,1,0,1,"20261109_180715.876/LogFile.txt","","",0
+2026-11-10 11:17:04.473 +0530,"Aborted",0:00:39,1,0,0,"20261110_111704.473/LogFile.txt","","",0
+2026-11-10 11:59:44.982 +0530,"Failure",0:00:12,1,0,1,"20261110_115944.982/LogFile.txt","","Image Not Found -- WaitFor Error - Image Property List did not contain ""ImageName"" property",2

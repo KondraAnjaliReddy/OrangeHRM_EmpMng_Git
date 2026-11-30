@@ -1,0 +1,6 @@
+﻿2026-11-10 14:31:55.321 +0530	START		Running ApplyLeave.script
+2026-11-10 14:31:59.319 +0530	click	(TEXT:"Leave")	at (512, 62)	2	on_applyleave	ApplyLeave.script
+2026-11-10 14:32:04.071 +0530	click	(TEXT:"Apply")	at (563, 63)	3	on_applyleave	ApplyLeave.script
+2026-11-10 14:32:05.211 +0530	Exception		Searching For Image: OCR Error: Operation was aborted	5	on_applyleave	ApplyLeave.script
+2026-11-10 14:32:05.254 +0530	EndTestCase		(Duration:"9.925", Errors:"1", Exceptions:"1", StartTime:"2026-11-10 14:31:55 +0530", Successes:"0", TestCase:"ApplyLeave.script", Warnings:"0")
+2026-11-10 14:32:05.265 +0530	ABORTED		Execution Time 0:00:09 ApplyLeave.script

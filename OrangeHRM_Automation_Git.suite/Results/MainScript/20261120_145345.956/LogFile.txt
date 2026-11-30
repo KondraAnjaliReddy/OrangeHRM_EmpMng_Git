@@ -1,0 +1,16 @@
+﻿2026-11-20 14:53:45.972 +0530	START		Running MainScript.script
+2026-11-20 14:53:46.133 +0530	Log		Reading external JSON test data	8	on_mainscript	MainScript.script
+2026-11-20 14:53:46.183 +0530	Log		Loaded username: Admin	5	on_readtestdata	CommonHandlers.script
+2026-11-20 14:53:46.206 +0530	Log		Test data loaded successfully	10	on_mainscript	MainScript.script
+2026-11-20 14:53:46.217 +0530	Log		Launching OrangeHRM	13	on_mainscript	MainScript.script
+2026-11-20 14:53:47.397 +0530	ImageFound	Recycle Bin	Unable to Find Image Recycle Bin	4	on_launchapplication	OrangeHRMAccess.script
+2026-11-20 14:53:47.602 +0530	typetext		[windowsAltKey][F4]	5	on_launchapplication	OrangeHRMAccess.script
+2026-11-20 14:53:49.803 +0530	ImageFound	Recycle Bin	found at (37, 32)	8	on_launchapplication	OrangeHRMAccess.script
+2026-11-20 14:53:49.986 +0530	ImageFound	Recycle Bin	found at (37, 32)	9	on_launchapplication	OrangeHRMAccess.script
+2026-11-20 14:53:49.991 +0530	LogSuccess		Assertion Succeeded: Browser windows could not be closed(true: ImageFound(Image:"Recycle Bin"))	9	on_launchapplication	OrangeHRMAccess.script
+2026-11-20 14:53:50.093 +0530	typetext		[windowsKey]r	10	on_launchapplication	OrangeHRMAccess.script
+2026-11-20 14:53:54.129 +0530	waitfor	(TEXT:"Run")	found at (54, 829)	2	on_validatepage	CommonHandlers.script
+2026-11-20 14:53:56.996 +0530	ImageFound	(TEXT:"Run")	found at (54, 829)	3	on_validatepage	CommonHandlers.script
+2026-11-20 14:53:57.000 +0530	LogSuccess		Assertion Succeeded: Run not displayed(true: ImageFound(Text:pageElement))	3	on_validatepage	CommonHandlers.script
+2026-11-20 14:53:57.077 +0530	EndTestCase		(Duration:"11.104", Errors:"1", Exceptions:"0", StartTime:"2026-11-20 14:53:45 +0530", Successes:"2", TestCase:"MainScript.script", Warnings:"0")
+2026-11-20 14:53:57.087 +0530	ABORTED		Execution Time 0:00:11 MainScript.script

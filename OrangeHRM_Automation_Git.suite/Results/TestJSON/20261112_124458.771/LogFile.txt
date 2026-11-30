@@ -1,0 +1,13 @@
+﻿2026-11-12 12:44:58.783 +0530	START		Running TestJSON.script
+2026-11-12 12:44:59.058 +0530	Log			27	on_testjson	TestJSON.script
+2026-11-12 12:44:59.067 +0530	Log			28	on_testjson	TestJSON.script
+2026-11-12 12:44:59.075 +0530	Log		Rohith	29	on_testjson	TestJSON.script
+2026-11-12 12:44:59.083 +0530	Log		ORH-UPDATED-001	30	on_testjson	TestJSON.script
+2026-11-12 12:44:59.092 +0530	Log		Indian	31	on_testjson	TestJSON.script
+2026-11-12 12:44:59.098 +0530	Log		Male	32	on_testjson	TestJSON.script
+2026-11-12 12:44:59.107 +0530	Log		LeaveFromDate	33	on_testjson	TestJSON.script
+2026-11-12 12:44:59.115 +0530	Log		Half Day - Morning	34	on_testjson	TestJSON.script
+2026-11-12 12:44:59.125 +0530	Log		2026-11-25	35	on_testjson	TestJSON.script
+2026-11-12 12:44:59.136 +0530	Log			36	on_testjson	TestJSON.script
+2026-11-12 12:44:59.164 +0530	EndTestCase		(Duration:"0.375", Errors:"0", Exceptions:"0", StartTime:"2026-11-12 12:44:58 +0530", Successes:"1", TestCase:"TestJSON.script", Warnings:"0")
+2026-11-12 12:44:59.226 +0530	SUCCESS		Execution Time 0:00:00 TestJSON.script

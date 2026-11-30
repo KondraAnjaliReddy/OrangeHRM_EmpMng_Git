@@ -1,0 +1,136 @@
+{
+	"entries": [
+		{
+				"message": "Running EmployeeSearch.script",
+				"identifier": "START",
+				"timestamp": "2026-11-10 11:59:44.991 +0530"
+			},
+		{
+				"handlerName": "on_employeesearch",
+				"timestamp": "2026-11-10 11:59:45.324 +0530",
+				"scriptName": "EmployeeSearch.script",
+				"message": "at (72, 301)",
+				"image": "(TEXT:\"PIM\")",
+				"handlerLine": 4,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_employeesearch",
+				"timestamp": "2026-11-10 11:59:45.433 +0530",
+				"message": "at (72, 301)",
+				"scriptName": "EmployeeSearch.script",
+				"handlerLine": 5,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_employeesearch",
+				"timestamp": "2026-11-10 11:59:48.500 +0530",
+				"scriptName": "EmployeeSearch.script",
+				"message": "found at (400, 280)",
+				"image": "(TEXT:\"Employee Information\")",
+				"handlerLine": 8,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_employeesearch",
+				"timestamp": "2026-11-10 11:59:48.507 +0530",
+				"message": "Assertion Succeeded: Employee List page is not available(true: ImageFound(Text:\"Employee Information\", WaitFor:10))",
+				"scriptName": "EmployeeSearch.script",
+				"handlerLine": 8,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_employeesearch",
+				"timestamp": "2026-11-10 11:59:50.861 +0530",
+				"scriptName": "EmployeeSearch.script",
+				"message": "found at (1668, 507)",
+				"image": "(TEXT:\"Reset\")",
+				"handlerLine": 9,
+				"identifier": "ImageFound"
+			},
+		{
+				"handlerName": "on_employeesearch",
+				"timestamp": "2026-11-10 11:59:50.866 +0530",
+				"message": "Assertion Succeeded: Search Form not displayed(true: ImageFound(Text:\"Reset\", WaitFor:10))",
+				"scriptName": "EmployeeSearch.script",
+				"handlerLine": 9,
+				"identifier": "LogSuccess"
+			},
+		{
+				"handlerName": "on_employeesearch",
+				"timestamp": "2026-11-10 11:59:50.872 +0530",
+				"scriptName": "EmployeeSearch.script",
+				"identifier": "Log",
+				"handlerLine": 12
+			},
+		{
+				"handlerName": "on_employeesearch",
+				"timestamp": "2026-11-10 11:59:53.906 +0530",
+				"scriptName": "EmployeeSearch.script",
+				"message": "at (733, 352)",
+				"image": "(TEXT:\"Employee ID\")",
+				"handlerLine": 14,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_employeesearch",
+				"timestamp": "2026-11-10 11:59:54.656 +0530",
+				"message": "[controlKey]a",
+				"scriptName": "EmployeeSearch.script",
+				"handlerLine": 15,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_employeesearch",
+				"timestamp": "2026-11-10 11:59:55.404 +0530",
+				"message": "[backspace]",
+				"scriptName": "EmployeeSearch.script",
+				"handlerLine": 16,
+				"identifier": "typetext"
+			},
+		{
+				"handlerName": "on_employeesearch",
+				"timestamp": "2026-11-10 11:59:56.119 +0530",
+				"scriptName": "EmployeeSearch.script",
+				"identifier": "typetext",
+				"handlerLine": 17
+			},
+		{
+				"handlerName": "on_employeesearch",
+				"timestamp": "2026-11-10 11:59:57.111 +0530",
+				"scriptName": "EmployeeSearch.script",
+				"message": "at (1782, 507)",
+				"image": "(TEXT:\"Search\")",
+				"handlerLine": 20,
+				"identifier": "ImageLocation"
+			},
+		{
+				"handlerName": "on_employeesearch",
+				"timestamp": "2026-11-10 11:59:57.223 +0530",
+				"message": "at (1782, 507)",
+				"scriptName": "EmployeeSearch.script",
+				"handlerLine": 21,
+				"identifier": "click"
+			},
+		{
+				"handlerName": "on_employeesearch",
+				"timestamp": "2026-11-10 11:59:57.229 +0530",
+				"message": "Image Property List did not contain \"ImageName\" property",
+				"scriptName": "EmployeeSearch.script",
+				"handlerLine": 24,
+				"identifier": "Exception"
+			},
+		{
+				"message": "(Duration:\"12.314\", Errors:\"1\", Exceptions:\"1\", StartTime:\"2026-11-10 11:59:44 +0530\", Successes:\"2\", TestCase:\"EmployeeSearch.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-10 11:59:57.310 +0530"
+			},
+		{
+				"image": "Screen_Error.png",
+				"message": "Image Not Found: WaitFor Error - Image Property List did not contain \"ImageName\" property -- Execution Time 0:00:12 EmployeeSearch.script",
+				"identifier": "FAILURE",
+				"timestamp": "2026-11-10 11:59:57.679 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-10 11:59:44.994 +0530"
+}

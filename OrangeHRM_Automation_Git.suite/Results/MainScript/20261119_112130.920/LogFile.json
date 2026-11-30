@@ -1,0 +1,77 @@
+{
+	"entries": [
+		{
+				"message": "Running MainScript.script",
+				"identifier": "START",
+				"timestamp": "2026-11-19 11:21:30.942 +0530"
+			},
+		{
+				"handlerName": "on_mainscript",
+				"timestamp": "2026-11-19 11:21:31.112 +0530",
+				"message": "Reading external JSON test data",
+				"scriptName": "MainScript.script",
+				"handlerLine": 7,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_mainscript",
+				"timestamp": "2026-11-19 11:21:31.282 +0530",
+				"message": "Test data loaded successfully",
+				"scriptName": "MainScript.script",
+				"handlerLine": 13,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_mainscript",
+				"timestamp": "2026-11-19 11:21:31.303 +0530",
+				"message": "Launching OrangeHRM",
+				"scriptName": "MainScript.script",
+				"handlerLine": 16,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-19 11:21:38.338 +0530",
+				"message": "(0,0,1920,1080)",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 3,
+				"identifier": "readtext"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-19 11:21:38.349 +0530",
+				"message": "Visible screen text: AWim a&*\\nk\\n\\nlfcki<nM»>\\nnfr\\n￼\\n3\\n(rfcr.ffrfrr.idii\\t￼\\n■«)r-ln»j4>Hii>,.,\\nF\\nl?fcfc>3\\nIwhllUlfafoifoi\\ng*J»|«lh||ii\\n*\\nISlfrfcXtfrX-\\nX\\nX\\t￼\\nX\\t￼\\nX\\t￼\\nevie?\\na«fcifrja\\n\\n\\n\\ni8»UHfr]|t-ll\\n\\nlyjtefrhps\\n(St ■\\.ffr..hg\\n￼\\nifrl IfeVfilgi^-u\\n\\nQI\\nAU'J2AUU A&W\\niWijAMMSU\\nQi\\nFm\\n^aa\\n(38j*j*lh|iii\\nlanidfrlifap\\n|if^«j«lhUfi\\nIS*udfr]«hp\\n\\n(3\\n^mukd\\niMItfefrw\\n\\nQI\\nrntms-\\nla&viittiiim.\\nfepl^Lui'\\nla»lidiI»lir.lLrr. Ifcdfriflfrrn,\\nQ|\\nAWMALU A&u.\\nAuwiwiw\\n￼\\nQ Search\\n\\n￼\\nL. Q — Bl 3? V\\nENG\\t4») @3\\t11:21\\nIN\\t'\\t19-11-2026",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 5,
+				"identifier": "Log"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-19 11:21:38.396 +0530",
+				"message": "LaunchApplication failed: ERROR: 'imagefound' was called as a Command, but is only available as a Function",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 13,
+				"identifier": "LogError"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-19 11:21:38.422 +0530",
+				"message": "STUnknownMessage - ERROR: 'imagefound' was called as a Command, but is only available as a Function",
+				"scriptName": "OrangeHRMAccess.script",
+				"handlerLine": 14,
+				"identifier": "Throw"
+			},
+		{
+				"message": "(Duration:\"7.546\", Errors:\"2\", Exceptions:\"1\", StartTime:\"2026-11-19 11:21:30 +0530\", Successes:\"0\", TestCase:\"MainScript.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-19 11:21:38.494 +0530"
+			},
+		{
+				"image": "Screen_Error.png",
+				"message": "STUnknownMessage: ERROR: 'imagefound' was called as a Command, but is only available as a Function -- Execution Time 0:00:07 MainScript.script",
+				"identifier": "FAILURE",
+				"timestamp": "2026-11-19 11:21:39.207 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-19 11:21:30.948 +0530"
+}

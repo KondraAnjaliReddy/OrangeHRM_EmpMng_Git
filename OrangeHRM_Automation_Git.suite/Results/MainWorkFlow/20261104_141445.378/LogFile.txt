@@ -1,0 +1,10 @@
+﻿2026-11-04 14:14:45.383 +0530	START		Running MainWorkFlow.script
+2026-11-04 14:14:45.503 +0530	typetext		[windowsAltKey][F4]	3	on_launchapplication	LaunchApplication.script
+2026-11-04 14:14:47.562 +0530	typetext		[windowsKey]r	7	on_launchapplication	LaunchApplication.script
+2026-11-04 14:14:51.489 +0530	typetext		chrome --incognito https://opensource-demo.orangehrmlive.com/	11	on_launchapplication	LaunchApplication.script
+2026-11-04 14:14:52.231 +0530	typetext		[return]	12	on_launchapplication	LaunchApplication.script
+2026-11-04 14:15:06.058 +0530	waitfor	Username	found at (770, 619)	15	on_launchapplication	LaunchApplication.script
+2026-11-04 14:15:06.239 +0530	ImageFound	Username	found at (770, 619)	19	on_launchapplication	LaunchApplication.script
+2026-11-04 14:15:06.243 +0530	LogSuccess		Assertion Succeeded: OrangeHRM login page not loaded(true: ImageFound("Username"))	19	on_launchapplication	LaunchApplication.script
+2026-11-04 14:15:06.293 +0530	EndTestCase		(Duration:"20.906", Errors:"1", Exceptions:"0", StartTime:"2026-11-04 14:14:45 +0530", Successes:"1", TestCase:"MainWorkFlow.script", Warnings:"0")
+2026-11-04 14:15:06.492 +0530	FAILURE	Screen_Error.png	SenseTalk Compiler Exception: in login:\nSyntax Error at line 11: can't understand [end of block comment without matching start] at character 35 -- Execution Time 0:00:20 MainWorkFlow.script

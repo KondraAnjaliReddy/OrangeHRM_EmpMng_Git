@@ -1,0 +1,50 @@
+{
+	"originalcapturelocation": [
+		515,
+		565,
+		510,
+		63
+	],
+	"lastmodifieddate": 1793791997.316,
+	"createddate": 1793698769.8280001,
+	"name": "Username2",
+	"lastfounddate": 1793784270.0679998,
+	"ocrcapturestring": "Username",
+	"lastfoundlocation": [
+		515,
+		588,
+		510,
+		63
+	],
+	"testlocationdata": [
+		{
+				"connectionportnum": 60849,
+				"deleted": true,
+				"properties": {
+					"CropRectangle": "[0,0,0,0]",
+					"Rotate": 0,
+					"Scale": "    1",
+					"HotSpot": "[255,31]",
+					"Tolerance": "_40",
+					"Discrepancy": "_0",
+					"SearchType": "Smoothed for Text"
+				},
+				"sutinfo": {
+					"Type": "Single System",
+					"epgw_path": "C:\\Program Files\\Eggplant\\Eggplant.app\\Resources\\epgw\\x64\\bin\\epgw.exe"
+				},
+				"name": "Username.png",
+				"connectionname": "Single System",
+				"type": 1,
+				"connectionserverid": "127.0.0.1",
+				"capturerect": [
+					515,
+					565,
+					510,
+					63
+				],
+				"connectiontype": "Single System",
+				"capturedocrtext": "Username"
+			}
+	]
+}

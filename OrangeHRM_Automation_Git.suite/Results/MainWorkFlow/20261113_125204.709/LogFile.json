@@ -1,0 +1,28 @@
+{
+	"entries": [
+		{
+				"message": "Running MainWorkFlow.script",
+				"identifier": "START",
+				"timestamp": "2026-11-13 12:52:04.720 +0530"
+			},
+		{
+				"handlerName": "on_launchapplication",
+				"timestamp": "2026-11-13 12:52:21.191 +0530",
+				"message": "Searching For Image: OCR Error: Operation was aborted",
+				"scriptName": "ApplicationHandlers.script",
+				"handlerLine": 4,
+				"identifier": "Exception"
+			},
+		{
+				"message": "(Duration:\"16.502\", Errors:\"1\", Exceptions:\"1\", StartTime:\"2026-11-13 12:52:04 +0530\", Successes:\"0\", TestCase:\"MainWorkFlow.script\", Warnings:\"0\")",
+				"identifier": "EndTestCase",
+				"timestamp": "2026-11-13 12:52:21.229 +0530"
+			},
+		{
+				"message": "Execution Time 0:00:16 MainWorkFlow.script",
+				"identifier": "ABORTED",
+				"timestamp": "2026-11-13 12:52:21.250 +0530"
+			}
+	],
+	"createdTimestamp": "2026-11-13 12:52:04.723 +0530"
+}

@@ -1,0 +1,29 @@
+﻿2026-11-16 17:30:24.565 +0530	START		Running MainScript.script
+2026-11-16 17:30:24.823 +0530	Log		Reading external JSON test data	11	on_mainscript	MainScript.script
+2026-11-16 17:30:24.902 +0530	Log		Test data loaded successfully	13	on_mainscript	MainScript.script
+2026-11-16 17:30:24.918 +0530	Log		Launching OrangeHRM	19	on_mainscript	MainScript.script
+2026-11-16 17:30:27.653 +0530	ImageFound	Postman	Unable to Find Image Postman	4	on_launchapplication	OrangeHRMAccess.script
+2026-11-16 17:30:27.720 +0530	typetext		[windowsAltKey][F4]	8	on_launchapplication	OrangeHRMAccess.script
+2026-11-16 17:30:29.875 +0530	ImageFound	Postman	found at (270, 131)	4	on_launchapplication	OrangeHRMAccess.script
+2026-11-16 17:30:30.015 +0530	ImageFound	Postman	found at (270, 131)	12	on_launchapplication	OrangeHRMAccess.script
+2026-11-16 17:30:30.022 +0530	LogSuccess		Assertion Succeeded: Browser windows could not be closed(true: ImageFound(Image:"Postman"))	12	on_launchapplication	OrangeHRMAccess.script
+2026-11-16 17:30:30.094 +0530	typetext		[windowsKey]r	15	on_launchapplication	OrangeHRMAccess.script
+2026-11-16 17:30:33.356 +0530	ImageFound	(TEXT:"Run")	found at (54, 829)	3	on_validatepage	CommonHandlers.script
+2026-11-16 17:30:33.356 +0530	LogSuccess		Assertion Succeeded: Run not displayed(true: ImageFound(Text:pageElement))	3	on_validatepage	CommonHandlers.script
+2026-11-16 17:30:35.865 +0530	typetext		chrome --incognito  https://opensource-demo.orangehrmlive.com/[return]	19	on_launchapplication	OrangeHRMAccess.script
+2026-11-16 17:31:02.693 +0530	ImageFound	(TEXT:"Username")	found at (586, 472)	22	on_launchapplication	OrangeHRMAccess.script
+2026-11-16 17:31:02.700 +0530	LogSuccess		Assertion Succeeded: OrangeHRM login page not loaded(true: ImageFound(Text:"Username"))	22	on_launchapplication	OrangeHRMAccess.script
+2026-11-16 17:31:02.771 +0530	Log		Performing admin login	23	on_mainscript	MainScript.script
+2026-11-16 17:31:03.977 +0530	waitfor	(TEXT:"Username")	found at (586, 472)	3	on_login	OrangeHRMAccess.script
+2026-11-16 17:31:04.215 +0530	capturescreen	LoginScreen.png		5	on_login	OrangeHRMAccess.script
+2026-11-16 17:31:08.615 +0530	EveryImageLocation	(TEXT:"Username")	found 2 images	9	on_login	OrangeHRMAccess.script
+2026-11-16 17:31:13.938 +0530	EveryImageLocation	(TEXT:"Username")	found 3 images	14	on_login	OrangeHRMAccess.script
+2026-11-16 17:31:14.120 +0530	click		at (561, 594)	22	on_login	OrangeHRMAccess.script
+2026-11-16 17:31:14.972 +0530	typetext		Admin	23	on_login	OrangeHRMAccess.script
+2026-11-16 17:31:19.080 +0530	EveryImageLocation	(TEXT:"Password")	found 3 images	27	on_login	OrangeHRMAccess.script
+2026-11-16 17:31:19.281 +0530	click		at (560, 680)	40	on_login	OrangeHRMAccess.script
+2026-11-16 17:31:20.234 +0530	typetext		admin123	41	on_login	OrangeHRMAccess.script
+2026-11-16 17:31:20.275 +0530	LogError		E2E workflow failed	61	on_mainscript	MainScript.script
+2026-11-16 17:31:20.308 +0530	LogError		Runtime Error at line 44 (line 70 of script): STUnknownMessage - ERROR: No Such Command: 'setsearcharea'	62	on_mainscript	MainScript.script
+2026-11-16 17:31:20.461 +0530	EndTestCase		(Duration:"55.888", Errors:"2", Exceptions:"0", StartTime:"2026-11-16 17:30:24 +0530", Successes:"3", TestCase:"MainScript.script", Warnings:"0")
+2026-11-16 17:31:20.848 +0530	FAILURE	Screen_Error.png	Script Error: Number of Errors logged: 2 -- Execution Time 0:00:55 MainScript.script

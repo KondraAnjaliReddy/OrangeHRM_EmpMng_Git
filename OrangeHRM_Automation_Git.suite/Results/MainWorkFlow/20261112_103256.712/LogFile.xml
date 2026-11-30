@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="MainWorkFlow_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-12 10:32:56.712 +0530"
+ tests="1"  failures="3" errors="0" time="150.995000">
+  <properties>
+   <property name="RunDate" value="2026-11-12 10:32:56.712 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="MainWorkFlow.script" assertions="7" status="failure"  time="150.984">
+    <failure type="LogError" message="Workflow failed at: Employee Search" />
+    <failure type="LogError" message="Runtime Error at line 9 (line 137 of script): AssertionFailed - Employee List page is not available(false: ImageFound(Text:&quot;Employee Information&quot;, WaitFor:10))" />
+    <failure type="FAILURE" message="Script Error: Number of Errors logged: 2 -- Execution Time 0:02:30 MainWorkFlow.script" />
+  </testcase>
+ </testsuite>
+</testsuites>

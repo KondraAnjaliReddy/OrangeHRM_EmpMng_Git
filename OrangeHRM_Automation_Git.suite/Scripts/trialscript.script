@@ -1,0 +1,7 @@
+﻿to handle CommonHandlersScript
+	Log "TrialScript started"
+	
+	start using "CommonHandlers"
+	
+	Log "CommonHandlers loaded through TrialScript"
+end CommonHandlersScript

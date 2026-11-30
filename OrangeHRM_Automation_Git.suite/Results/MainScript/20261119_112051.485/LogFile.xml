@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+ <testsuite name="MainScript_script" package="OrangeHRM_Automation.suite" timestamp="2026-11-19 11:20:51.485 +0530"
+ tests="1"  failures="2" errors="2" time="0.499000">
+  <properties>
+   <property name="RunDate" value="2026-11-19 11:20:51.485 +0530"/>
+   <property name="Status" value="Failure"/>
+  </properties>
+  <testcase name="MainScript.script" assertions="2" status="error"  time="0.48">
+    <failure type="LogError" message="LaunchApplication failed: readtext Error - Parameter Error - readtext called with absolute point (0, 0) and other parameters" />
+    <failure type="FAILURE" message="File Not Found: readtext Error - Parameter Error - readtext called with absolute point (0, 0) and other parameters -- Execution Time 0:00:00 MainScript.script" />
+    <error type="Throw" message="File Not Found - readtext Error - Parameter Error - readtext called with absolute point (0, 0) and other parameters" />
+  </testcase>
+ </testsuite>
+</testsuites>

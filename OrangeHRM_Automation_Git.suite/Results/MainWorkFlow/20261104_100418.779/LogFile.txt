@@ -1,0 +1,40 @@
+﻿2026-11-04 10:04:18.786 +0530	START		Running MainWorkFlow.script
+2026-11-04 10:04:18.912 +0530	typetext		[windowsAltKey][F4]	3	on_launchapplication	LaunchApplication.script
+2026-11-04 10:04:20.973 +0530	typetext		[windowsKey]r	7	on_launchapplication	LaunchApplication.script
+2026-11-04 10:04:24.907 +0530	typetext		chrome --incognito https://opensource-demo.orangehrmlive.com/	11	on_launchapplication	LaunchApplication.script
+2026-11-04 10:04:25.655 +0530	typetext		[return]	12	on_launchapplication	LaunchApplication.script
+2026-11-04 10:04:54.181 +0530	waitfor	Username	found at (770, 619)	15	on_launchapplication	LaunchApplication.script
+2026-11-04 10:04:54.342 +0530	ImageFound	Username	found at (770, 619)	19	on_launchapplication	LaunchApplication.script
+2026-11-04 10:04:54.345 +0530	LogSuccess		Assertion Succeeded: OrangeHRM login page not loaded(true: ImageFound("Username"))	19	on_launchapplication	LaunchApplication.script
+2026-11-04 10:04:54.600 +0530	click	Username	at (770, 619)	2	on_login	Login.script
+2026-11-04 10:04:55.483 +0530	typetext		Admin	3	on_login	Login.script
+2026-11-04 10:04:56.227 +0530	typetext		[escape]	5	on_login	Login.script
+2026-11-04 10:04:57.158 +0530	click	Password	at (763, 701)	7	on_login	Login.script
+2026-11-04 10:04:58.118 +0530	typetext		admin123	8	on_login	Login.script
+2026-11-04 10:04:59.049 +0530	click	Login	at (768, 780)	10	on_login	Login.script
+2026-11-04 10:05:01.407 +0530	waitfor	Dashboard	found at (337, 122)	12	on_login	Login.script
+2026-11-04 10:05:01.545 +0530	ImageFound	Dashboard	found at (337, 122)	14	on_login	Login.script
+2026-11-04 10:05:01.549 +0530	LogSuccess		Assertion Succeeded: Login Failed(true: ImageFound("Dashboard"))	14	on_login	Login.script
+2026-11-04 10:05:04.340 +0530	click	(TEXT:"PIM")	at (72, 301)	2	on_pimnavigation	PIMNavigation.script
+2026-11-04 10:05:05.896 +0530	ImageFound	EmployeeList	found at (485, 180)	4	on_pimnavigation	PIMNavigation.script
+2026-11-04 10:05:05.901 +0530	Log		Employee List page loaded successfully	6	on_pimnavigation	PIMNavigation.script
+2026-11-04 10:05:06.459 +0530	ImageFound	RecordsFound	found at (428, 688)	11	on_pimnavigation	PIMNavigation.script
+2026-11-04 10:05:06.463 +0530	LogSuccess		Assertion Succeeded: (true: ImageFound(Image:"RecordsFound", WaitFor:5))	11	on_pimnavigation	PIMNavigation.script
+2026-11-04 10:05:09.009 +0530	click	(TEXT:"Add")	at (569, 178)	2	on_addemployee	AddEmployee.script
+2026-11-04 10:05:11.064 +0530	ImageFound	(TEXT:"Add Employee")	found at (597, 179)	3	on_addemployee	AddEmployee.script
+2026-11-04 10:05:11.068 +0530	LogSuccess		Assertion Succeeded: (true: ImageFound(Text: "Add Employee", waitFor:5))	3	on_addemployee	AddEmployee.script
+2026-11-04 10:05:13.251 +0530	click	(TEXT:"First Name")	at (769, 357)	5	on_addemployee	AddEmployee.script
+2026-11-04 10:05:14.164 +0530	typetext		Anjali	6	on_addemployee	AddEmployee.script
+2026-11-04 10:05:17.873 +0530	click	(TEXT:"Middle Name")	at (1143, 357)	7	on_addemployee	AddEmployee.script
+2026-11-04 10:05:18.756 +0530	typetext		Reddy	8	on_addemployee	AddEmployee.script
+2026-11-04 10:05:21.764 +0530	click	(TEXT:"Last Name")	at (1504, 357)	9	on_addemployee	AddEmployee.script
+2026-11-04 10:05:22.666 +0530	typetext		Kondra	10	on_addemployee	AddEmployee.script
+2026-11-04 10:05:23.417 +0530	readtext		(630,425,1090,465)	20	on_addemployee	AddEmployee.script
+2026-11-04 10:05:23.420 +0530	Log		0439	21	on_addemployee	AddEmployee.script
+2026-11-04 10:05:23.474 +0530	typetext		[controlKey]a	23	on_addemployee	AddEmployee.script
+2026-11-04 10:05:24.222 +0530	typetext		[backspace]	24	on_addemployee	AddEmployee.script
+2026-11-04 10:05:25.016 +0530	typetext		440	25	on_addemployee	AddEmployee.script
+2026-11-04 10:05:28.056 +0530	click	(TEXT:"Save")	at (1786, 578)	26	on_addemployee	AddEmployee.script
+2026-11-04 10:06:02.717 +0530	Exception	LoginCredentialsBtn	No Image Found On Screen: "LoginCredentialsBtn"	28	on_addemployee	AddEmployee.script
+2026-11-04 10:06:02.799 +0530	EndTestCase		(Duration:"104.009", Errors:"1", Exceptions:"1", StartTime:"2026-11-04 10:04:18 +0530", Successes:"4", TestCase:"MainWorkFlow.script", Warnings:"0")
+2026-11-04 10:06:02.807 +0530	ABORTED		Execution Time 0:01:44 MainWorkFlow.script

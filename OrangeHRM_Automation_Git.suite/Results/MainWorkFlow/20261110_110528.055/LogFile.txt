@@ -1,0 +1,17 @@
+﻿2026-11-10 11:05:28.074 +0530	START		Running MainWorkFlow.script
+2026-11-10 11:05:28.232 +0530	typetext		[windowsAltKey][F4]	4	on_launchapplication	LaunchApplication.script
+2026-11-10 11:05:30.293 +0530	typetext		[windowsKey]r	8	on_launchapplication	LaunchApplication.script
+2026-11-10 11:05:34.292 +0530	typetext		chrome --incognito  https://opensource-demo.orangehrmlive.com/	12	on_launchapplication	LaunchApplication.script
+2026-11-10 11:05:35.038 +0530	typetext		[return]	13	on_launchapplication	LaunchApplication.script
+2026-11-10 11:05:35.797 +0530	typetext		[windowsKey][upArrow]	15	on_launchapplication	LaunchApplication.script
+2026-11-10 11:05:36.546 +0530	typetext		[windowsKey][upArrow]	16	on_launchapplication	LaunchApplication.script
+2026-11-10 11:05:37.301 +0530	typetext		[windowsKey][upArrow]	17	on_launchapplication	LaunchApplication.script
+2026-11-10 11:05:38.057 +0530	typetext		[windowsKey][downArrow]	18	on_launchapplication	LaunchApplication.script
+2026-11-10 11:05:38.809 +0530	typetext		[windowsKey][upArrow]	19	on_launchapplication	LaunchApplication.script
+2026-11-10 11:06:30.962 +0530	waitfor	(TEXT:"Username")	found at (587, 481)	23	on_launchapplication	LaunchApplication.script
+2026-11-10 11:06:31.854 +0530	ImageFound	(TEXT:"OrangeHRM")	found at (103, 21)	26	on_launchapplication	LaunchApplication.script
+2026-11-10 11:06:31.859 +0530	LogSuccess		Assertion Succeeded: OrangeHRM login page not loaded(true: ImageFound(Text:"OrangeHRM"))	26	on_launchapplication	LaunchApplication.script
+2026-11-10 11:06:32.741 +0530	waitfor	(TEXT:"Username")	found at (574, 581)	3	on_login	Login.script
+2026-11-10 11:06:33.019 +0530	Exception		Searching For Image: OCR Error: Operation was aborted	4	on_login	Login.script
+2026-11-10 11:06:33.066 +0530	EndTestCase		(Duration:"64.992", Errors:"1", Exceptions:"1", StartTime:"2026-11-10 11:05:28 +0530", Successes:"1", TestCase:"MainWorkFlow.script", Warnings:"0")
+2026-11-10 11:06:33.082 +0530	ABORTED		Execution Time 0:01:05 MainWorkFlow.script

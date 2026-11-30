@@ -1,0 +1,23 @@
+﻿2026-11-03 17:58:56.131 +0530	START		Running MainWorkFlow.script
+2026-11-03 17:58:56.249 +0530	typetext		[windowsAltKey][F4]	3	on_launchapplication	LaunchApplication.script
+2026-11-03 17:58:58.313 +0530	typetext		[windowsKey]r	7	on_launchapplication	LaunchApplication.script
+2026-11-03 17:59:02.248 +0530	typetext		chrome --incognito https://opensource-demo.orangehrmlive.com/	11	on_launchapplication	LaunchApplication.script
+2026-11-03 17:59:02.990 +0530	typetext		[return]	12	on_launchapplication	LaunchApplication.script
+2026-11-03 17:59:15.772 +0530	waitfor	Username	found at (770, 596)	15	on_launchapplication	LaunchApplication.script
+2026-11-03 17:59:15.953 +0530	ImageFound	Username	found at (770, 596)	19	on_launchapplication	LaunchApplication.script
+2026-11-03 17:59:15.957 +0530	LogSuccess		Assertion Succeeded: OrangeHRM login page not loaded(true: ImageFound("Username"))	19	on_launchapplication	LaunchApplication.script
+2026-11-03 17:59:16.755 +0530	click	Username	at (770, 596)	2	on_login	Login.script
+2026-11-03 17:59:17.643 +0530	typetext		Admin	3	on_login	Login.script
+2026-11-03 17:59:18.386 +0530	typetext		[escape]	5	on_login	Login.script
+2026-11-03 17:59:19.320 +0530	click	Password	at (763, 678)	7	on_login	Login.script
+2026-11-03 17:59:20.283 +0530	typetext		admin123	8	on_login	Login.script
+2026-11-03 17:59:21.214 +0530	click	Login	at (768, 757)	10	on_login	Login.script
+2026-11-03 17:59:23.266 +0530	waitfor	Dashboard	found at (337, 122)	12	on_login	Login.script
+2026-11-03 17:59:23.434 +0530	ImageFound	Dashboard	found at (337, 122)	14	on_login	Login.script
+2026-11-03 17:59:23.440 +0530	LogSuccess		Assertion Succeeded: Login Failed(true: ImageFound("Dashboard"))	14	on_login	Login.script
+2026-11-03 17:59:26.710 +0530	click	(TEXT:"PIM")	at (72, 301)	2	on_pimnavigation	PIMNavigation.script
+2026-11-03 17:59:38.496 +0530	ImageFound	EmployeeIDField	Unable to Find Image EmployeeIDField	4	on_pimnavigation	PIMNavigation.script
+2026-11-03 17:59:38.501 +0530	Throw		Employee List page not found - (no reason given)	8	on_pimnavigation	PIMNavigation.script
+2026-11-03 17:59:38.528 +0530	EndTestCase		(Duration:"42.393", Errors:"1", Exceptions:"1", StartTime:"2026-11-03 17:58:56 +0530", Successes:"2", TestCase:"MainWorkFlow.script", Warnings:"0")
+2026-11-03 17:59:38.675 +0530	Error Screen	C:/Users/anjali.kondra/OneDrive - Ideabytes/Desktop/Eggplant/OrangeHRM_Automation.suite/Results/MainWorkFlow/20261103_175856.125/Screen_Error.png	CapturedErrorScreenshot	79F6AC63-0CE1-A606-6339-B11C208131B2
+2026-11-03 17:59:38.681 +0530	FAILURE	Screen_Error.png	Employee List page not found: (no reason given) -- Execution Time 0:00:42 MainWorkFlow.script

@@ -2,10 +2,22 @@
 pipeline {
     agent any
 
+    environment {
+        DAI_CLIENT_SECRET = credentials('eggplant-runner-client-secret')
+    }
+
     stages {
-        stage('GitHub SCM Test') {
+        stage('GitHub SCM Checkout') {
             steps {
                 echo 'Successfully fetched Jenkinsfile from GitHub!'
+            }
+        }
+
+        stage('Eggplant Runner') {
+            steps {
+                eggplantRunner serverURL: 'YOUR_DAI_SERVER_URL',
+                    testConfigId: 'YOUR_TEST_CONFIG_ID',
+                    clientId: 'YOUR_DAI_CLIENT_ID'
             }
         }
     }

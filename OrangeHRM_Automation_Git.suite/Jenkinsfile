@@ -1,0 +1,12 @@
+
+pipeline {
+    agent any
+
+    stages {
+        stage('GitHub SCM Test') {
+            steps {
+                echo 'Successfully fetched Jenkinsfile from GitHub!'
+            }
+        }
+    }
+}

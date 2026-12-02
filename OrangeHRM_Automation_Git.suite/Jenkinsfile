@@ -15,9 +15,9 @@ pipeline {
 
         stage('Eggplant Runner') {
             steps {
-                eggplantRunner serverURL: 'YOUR_DAI_SERVER_URL',
-                    testConfigId: 'YOUR_TEST_CONFIG_ID',
-                    clientId: 'YOUR_DAI_CLIENT_ID'
+                eggplantRunner serverURL: 'https://eggplant-partners.dai.eggplant.cloud/',
+                    testConfigId: '8e07d3c1-20f6-4300-a997-cd0c645fc8dc',
+                    clientId: 'client:dai:api:integration:c3771ed6-3ba8-4c6c-b58c-ef132f2051cc'
             }
         }
     }
